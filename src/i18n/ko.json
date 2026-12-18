@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, WHO ATC, CVX, UCUM.",
   "f.demo.t": "합성 데모 데이터",
   "f.demo.b": "HL7 공식 검증기로 확인한 FHIR 트랜잭션 Bundle.",
-  "f.ozone.t": "먼저 Ozone HIS",
-  "f.ozone.b": "처음 계획한 참조 연동은 OpenMRS 3 기반의 Ozone HIS입니다.",
   "f.stack.t": "기술 스택",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query, Vite.",
   "f.design.t": "열린 디자인",

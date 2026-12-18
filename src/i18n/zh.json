@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT、LOINC、WHO ATC、CVX 和 UCUM。",
   "f.demo.t": "合成演示数据",
   "f.demo.b": "FHIR 事务 Bundle，已通过 HL7 官方验证器检查。",
-  "f.ozone.t": "首先对接 Ozone HIS",
-  "f.ozone.b": "计划中的第一个参考集成是基于 OpenMRS 3 的 Ozone HIS。",
   "f.stack.t": "技术栈",
   "f.stack.b": "React、TypeScript、Material Design 3、TanStack Query 和 Vite。",
   "f.design.t": "开放设计",

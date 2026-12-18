@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, WHO ATC, CVX na UCUM.",
   "f.demo.t": "Data ya onyesho ya kutengenezwa",
   "f.demo.b": "Bundle za muamala za FHIR, zilizokaguliwa kwa kithibitishaji rasmi cha HL7.",
-  "f.ozone.t": "Ozone HIS kwanza",
-  "f.ozone.b": "Muunganiko wa kwanza wa marejeo uliopangwa ni Ozone HIS, uliojengwa juu ya OpenMRS 3.",
   "f.stack.t": "Teknolojia",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query na Vite.",
   "f.design.t": "Usanifu huria",

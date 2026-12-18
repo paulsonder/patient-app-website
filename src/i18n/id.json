@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, WHO ATC, CVX, dan UCUM.",
   "f.demo.t": "Data demo sintetis",
   "f.demo.b": "Bundle transaksi FHIR, diperiksa dengan validator resmi HL7.",
-  "f.ozone.t": "Ozone HIS lebih dulu",
-  "f.ozone.b": "Integrasi referensi pertama yang direncanakan adalah Ozone HIS, yang dibangun di atas OpenMRS 3.",
   "f.stack.t": "Teknologi",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query, dan Vite.",
   "f.design.t": "Desain terbuka",

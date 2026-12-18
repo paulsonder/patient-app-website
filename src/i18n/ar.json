@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT وLOINC وWHO ATC وCVX وUCUM.",
   "f.demo.t": "بيانات تجريبية مصطنعة",
   "f.demo.b": "حِزم معاملات FHIR مُتحقَّق منها بأداة التحقق الرسمية من HL7.",
-  "f.ozone.t": "Ozone HIS أولًا",
-  "f.ozone.b": "أول تكامل مرجعي مخطط له هو Ozone HIS المبني على OpenMRS 3.",
   "f.stack.t": "التقنيات",
   "f.stack.b": "React وTypeScript وMaterial Design 3 وTanStack Query وVite.",
   "f.design.t": "تصميم مفتوح",

@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT、LOINC、WHO ATC、CVX、UCUM。",
   "f.demo.t": "合成デモデータ",
   "f.demo.b": "公式の HL7 バリデーターで検証済みの FHIR トランザクション Bundle。",
-  "f.ozone.t": "まずは Ozone HIS",
-  "f.ozone.b": "最初に予定しているリファレンス連携は、OpenMRS 3 をベースにした Ozone HIS です。",
   "f.stack.t": "技術スタック",
   "f.stack.b": "React、TypeScript、Material Design 3、TanStack Query、Vite。",
   "f.design.t": "オープンなデザイン",

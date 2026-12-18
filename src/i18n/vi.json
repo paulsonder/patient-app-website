@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, WHO ATC, CVX và UCUM.",
   "f.demo.t": "Dữ liệu dùng thử tổng hợp",
   "f.demo.b": "Các FHIR Bundle dạng transaction, được kiểm tra bằng công cụ xác thực chính thức của HL7.",
-  "f.ozone.t": "Ozone HIS trước tiên",
-  "f.ozone.b": "Tích hợp tham chiếu đầu tiên theo kế hoạch là Ozone HIS, xây dựng trên OpenMRS 3.",
   "f.stack.t": "Công nghệ",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query và Vite.",
   "f.design.t": "Thiết kế mở",

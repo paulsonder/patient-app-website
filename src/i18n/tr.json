@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, DSÖ ATC, CVX ve UCUM.",
   "f.demo.t": "Sentetik demo verisi",
   "f.demo.b": "Resmi HL7 doğrulayıcısıyla denetlenmiş FHIR transaction Bundle'ları.",
-  "f.ozone.t": "Önce Ozone HIS",
-  "f.ozone.b": "Planlanan ilk referans entegrasyon, OpenMRS 3 üzerine kurulu Ozone HIS'tir.",
   "f.stack.t": "Teknoloji",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query ve Vite.",
   "f.design.t": "Açık tasarım",
