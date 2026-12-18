@@ -262,5 +262,6 @@
   "in.closing.t": "Застряли или подключаете новый тип сервера?",
   "in.closing.lead": "Откройте issue и опишите, что вы пробовали. В README каждый шаг описан подробнее.",
   "in.closing.issue": "Открыть issue",
-  "in.closing.readme": "Читать README"
+  "in.closing.readme": "Читать README",
+  "a11y.newTab": "откроется в новой вкладке"
 }

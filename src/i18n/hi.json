@@ -262,5 +262,6 @@
   "in.closing.t": "अटक गए, या नए तरह का सर्वर जोड़ रहे हैं?",
   "in.closing.lead": "आपने जो आज़माया, उसके साथ एक issue खोलें। README में हर चरण का ज़्यादा विवरण है।",
   "in.closing.issue": "issue खोलें",
-  "in.closing.readme": "README पढ़ें"
+  "in.closing.readme": "README पढ़ें",
+  "a11y.newTab": "नए टैब में खुलता है"
 }

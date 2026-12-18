@@ -262,5 +262,6 @@
   "in.closing.t": "واجهت مشكلة، أو تربط نوعًا جديدًا من الخوادم؟",
   "in.closing.lead": "افتح issue واذكر ما جرّبته. يشرح ملف README كل خطوة بتفصيل أكبر.",
   "in.closing.issue": "افتح issue",
-  "in.closing.readme": "اقرأ README"
+  "in.closing.readme": "اقرأ README",
+  "a11y.newTab": "يُفتح في علامة تبويب جديدة"
 }

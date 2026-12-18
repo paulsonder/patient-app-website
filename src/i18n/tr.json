@@ -262,5 +262,6 @@
   "in.closing.t": "Takıldınız mı, yoksa yeni bir sunucu türü mü bağlıyorsunuz?",
   "in.closing.lead": "Ne denediğinizi anlatan bir issue açın. README her adımı daha ayrıntılı anlatır.",
   "in.closing.issue": "Issue açın",
-  "in.closing.readme": "README'yi okuyun"
+  "in.closing.readme": "README'yi okuyun",
+  "a11y.newTab": "yeni sekmede açılır"
 }

@@ -262,5 +262,6 @@
   "in.closing.t": "막혔거나, 새로운 종류의 서버를 연결하고 있나요?",
   "in.closing.lead": "시도한 내용을 적어 issue를 열어 주세요. README에 각 단계가 더 자세히 나와 있습니다.",
   "in.closing.issue": "issue 열기",
-  "in.closing.readme": "README 읽기"
+  "in.closing.readme": "README 읽기",
+  "a11y.newTab": "새 탭에서 열림"
 }

@@ -262,5 +262,6 @@
   "in.closing.t": "Bloqué, ou vous connectez un nouveau type de serveur ?",
   "in.closing.lead": "Ouvrez une issue en décrivant ce que vous avez essayé. Le README détaille chaque étape.",
   "in.closing.issue": "Ouvrir une issue",
-  "in.closing.readme": "Lire le README"
+  "in.closing.readme": "Lire le README",
+  "a11y.newTab": "s’ouvre dans un nouvel onglet"
 }
