@@ -263,5 +263,7 @@
   "in.closing.lead": "Fungua issue ukieleza ulichojaribu. README inaeleza kila hatua kwa undani zaidi.",
   "in.closing.issue": "Fungua issue",
   "in.closing.readme": "Soma README",
-  "a11y.newTab": "hufunguka kwenye kichupo kipya"
+  "a11y.newTab": "hufunguka kwenye kichupo kipya",
+  "js.enterValid": "Andika rangi ya hex yenye tarakimu 6 ili kusasisha hakikisho na upakuaji.",
+  "js.primaryNote": "Rangi kuu kwenye programu: {light} angavu, {dark} meusi."
 }

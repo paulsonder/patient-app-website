@@ -10,6 +10,15 @@ const roleNames = [
   "surfaceContainerHigh", "surfaceContainerHighest", "outline", "outlineVariant",
 ];
 const HEX = /^#?[0-9a-f]{6}$/i;
+// "#7b1fa2", "7B1FA2" and the CSS shorthand "#7b1" all mean a colour; anything else doesn't.
+const parseHex = (raw) => {
+  const m = String(raw).trim().replace(/^#/, "").toLowerCase();
+  if (/^[0-9a-f]{6}$/.test(m)) return `#${m}`;
+  if (/^[0-9a-f]{3}$/.test(m)) return `#${[...m].map((c) => c + c).join("")}`;
+  return null;
+};
+// Up to five hex digits could still become a colour, so it isn't an error yet.
+const stillTyping = (raw) => /^#?[0-9a-f]{0,5}$/i.test(String(raw).trim());
 const SUCCESS_GREEN = argbFromHex("#2e7d32");
 const LEVELS = [[0, "standard"], [0.5, "medium"], [1, "high"]];
 
@@ -157,14 +166,23 @@ function renderChecks(el, checks) {
   }).join("");
 }
 
-function renderVerdict(checks, levelName, source) {
+function renderVerdict(checks, levelName, source, themes) {
   const failed = checks.filter((c) => !c.pass).length;
   const v = $("#verdict");
   v.className = `verdict ${failed ? "fail" : "pass"}`;
   const where = source === "upload" ? T("js.yourFile") : T("js.builtAt", { level: T(`js.level.${levelName}`) });
   const title = failed ? T("js.failTitle", { failed, n: checks.length }) : T("js.passTitle", { n: checks.length });
   const body = failed ? T(source === "upload" ? "js.failUpload" : "js.failGenerated") : T("js.passBody");
-  v.innerHTML = `<strong>${esc(title)}</strong><span>${esc(where)} ${esc(body)}</span>`;
+  // Material 3 tones the brand colour so text on it stays readable; say what it became.
+  const swatch = (hex) => `<span class="mini-swatch" style="background:${hex}"></span><span dir="ltr">${hex}</span>`;
+  const primary = source === "upload" ? "" : `<span class="primary-note">${esc(T("js.primaryNote", { light: "\u0001", dark: "\u0002" })).replace("\u0001", swatch(themes.light.primary)).replace("\u0002", swatch(themes.dark.primary))}</span>`;
+  v.innerHTML = `<strong>${esc(title)}</strong><span>${esc(where)} ${esc(body)}</span>${primary}`;
+}
+
+function renderPending() {
+  const v = $("#verdict");
+  v.className = "verdict pending";
+  v.innerHTML = `<span>${esc(T("js.enterValid"))}</span>`;
 }
 
 const swatchPairs = [
@@ -201,16 +219,23 @@ async function main() {
     renderPreview($('[data-preview="light"]'), themes.light, avatars.light);
     renderPreview($('[data-preview="dark"]'), themes.dark, avatars.dark);
     renderChecks($("#checks"), checks);
-    renderVerdict(checks, levelName, source);
+    renderVerdict(checks, levelName, source, themes);
   };
-  const generate = (raw) => {
-    const hexIn = $("#seed-hex");
-    if (!HEX.test(raw.trim())) { hexIn.setAttribute("aria-invalid", "true"); $("#seed-hint").textContent = hintInvalid; return; }
-    const seed = `#${raw.trim().replace("#", "").toLowerCase()}`;
+  const hexIn = $("#seed-hex");
+  // A value that isn't a colour (yet): keep the last preview, but don't offer a stale download.
+  const unsettled = (isError) => {
+    if (isError) { hexIn.setAttribute("aria-invalid", "true"); $("#seed-hint").textContent = hintInvalid; }
+    else { hexIn.removeAttribute("aria-invalid"); $("#seed-hint").textContent = hint; }
+    $("#download").disabled = true;
+    latest = null;
+    renderPending();
+  };
+  const generate = (seed) => {
     hexIn.removeAttribute("aria-invalid");
     $("#seed-hint").textContent = hint;
     $("#seed-picker").value = seed;
     $("#cmd-seed").textContent = seed;
+    $("#upload-hint").textContent = uploadHint;
     document.querySelectorAll(".presets button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.seed === seed)));
     const { file, checks, levelName } = generateFile(seed, current, rules);
     latest = { file, seed };
@@ -218,11 +243,25 @@ async function main() {
     show(t.themes, t.avatars, checks, levelName, "generator");
     $("#download").disabled = false;
   };
-  $("#seed-picker").addEventListener("input", (e) => { $("#seed-hex").value = e.target.value; generate(e.target.value); });
-  $("#seed-hex").addEventListener("input", (e) => { if (HEX.test(e.target.value.trim())) generate(e.target.value); });
-  $("#seed-hex").addEventListener("change", (e) => generate(e.target.value));
-  $("#tool-form").addEventListener("submit", (e) => { e.preventDefault(); generate($("#seed-hex").value); });
-  document.querySelectorAll(".presets button").forEach((b) => b.addEventListener("click", () => { $("#seed-hex").value = b.dataset.seed; generate(b.dataset.seed); }));
+  const uploadHint = $("#upload-hint").textContent;
+  // While typing: update as soon as there are six digits, flag only what can't become a colour.
+  hexIn.addEventListener("input", () => {
+    const v = hexIn.value;
+    if (HEX.test(v.trim())) generate(parseHex(v));
+    else unsettled(!stillTyping(v));
+  });
+  // On leaving the field or pressing Enter: accept the 3-digit shorthand, flag anything else.
+  const commit = () => {
+    const seed = parseHex(hexIn.value);
+    if (seed) { hexIn.value = seed; generate(seed); } else unsettled(true);
+  };
+  hexIn.addEventListener("change", commit);
+  $("#tool-form").addEventListener("submit", (e) => { e.preventDefault(); commit(); });
+  // Some browsers only fire "change" from the native colour picker, others "input" as you drag.
+  for (const type of ["input", "change"]) {
+    $("#seed-picker").addEventListener(type, (e) => { hexIn.value = e.target.value; generate(e.target.value.toLowerCase()); });
+  }
+  document.querySelectorAll(".presets button").forEach((b) => b.addEventListener("click", () => { hexIn.value = b.dataset.seed; generate(b.dataset.seed); }));
   $("#download").addEventListener("click", () => {
     if (!latest) return;
     const url = URL.createObjectURL(new Blob([JSON.stringify(latest.file, null, 2) + "\n"], { type: "application/json" }));
@@ -248,7 +287,7 @@ async function main() {
     }
   });
 
-  generate($("#seed-hex").value);
+  generate(parseHex(hexIn.value) ?? "#005eb8");
 }
 
 if (typeof document !== "undefined") {

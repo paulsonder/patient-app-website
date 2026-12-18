@@ -263,5 +263,7 @@
   "in.closing.lead": "提交一个 issue，说明您尝试过的步骤。README 对每一步都有更详细的说明。",
   "in.closing.issue": "提交 issue",
   "in.closing.readme": "阅读 README",
-  "a11y.newTab": "在新标签页中打开"
+  "a11y.newTab": "在新标签页中打开",
+  "js.enterValid": "输入 6 位十六进制颜色以更新预览和下载。",
+  "js.primaryNote": "应用中的主色：浅色 {light}，深色 {dark}。"
 }

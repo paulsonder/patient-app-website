@@ -263,5 +263,7 @@
   "in.closing.lead": "Mở một issue và mô tả những gì bạn đã thử. README giải thích chi tiết từng bước.",
   "in.closing.issue": "Mở issue",
   "in.closing.readme": "Đọc README",
-  "a11y.newTab": "mở trong thẻ mới"
+  "a11y.newTab": "mở trong thẻ mới",
+  "js.enterValid": "Nhập mã màu hex 6 chữ số để cập nhật bản xem trước và tệp tải xuống.",
+  "js.primaryNote": "Màu chính trong ứng dụng: {light} khi sáng, {dark} khi tối."
 }

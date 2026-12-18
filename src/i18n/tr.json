@@ -263,5 +263,7 @@
   "in.closing.lead": "Ne denediğinizi anlatan bir issue açın. README her adımı daha ayrıntılı anlatır.",
   "in.closing.issue": "Issue açın",
   "in.closing.readme": "README'yi okuyun",
-  "a11y.newTab": "yeni sekmede açılır"
+  "a11y.newTab": "yeni sekmede açılır",
+  "js.enterValid": "Önizlemeyi ve indirmeyi güncellemek için 6 haneli bir hex renk girin.",
+  "js.primaryNote": "Uygulamadaki ana renk: açıkta {light}, koyuda {dark}."
 }
