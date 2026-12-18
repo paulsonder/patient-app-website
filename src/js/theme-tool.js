@@ -173,10 +173,37 @@ function renderVerdict(checks, levelName, source, themes) {
   const where = source === "upload" ? T("js.yourFile") : T("js.builtAt", { level: T(`js.level.${levelName}`) });
   const title = failed ? T("js.failTitle", { failed, n: checks.length }) : T("js.passTitle", { n: checks.length });
   const body = failed ? T(source === "upload" ? "js.failUpload" : "js.failGenerated") : T("js.passBody");
-  // Material 3 tones the brand colour so text on it stays readable; say what it became.
-  const swatch = (hex) => `<span class="mini-swatch" style="background:${hex}"></span><span dir="ltr">${hex}</span>`;
-  const primary = source === "upload" ? "" : `<span class="primary-note">${esc(T("js.primaryNote", { light: "\u0001", dark: "\u0002" })).replace("\u0001", swatch(themes.light.primary)).replace("\u0002", swatch(themes.dark.primary))}</span>`;
-  v.innerHTML = `<strong>${esc(title)}</strong><span>${esc(where)} ${esc(body)}</span>${primary}`;
+  v.innerHTML = `<strong>${esc(title)}</strong><span>${esc(where)} ${esc(body)}</span>`;
+}
+
+// Your colour next to the colours the app will use, with contrast against each theme's background,
+// so it's clear the brand colour is adjusted rather than used as typed.
+function renderAdjust(seed, themes) {
+  const box = $("#adjust");
+  if (!seed) { box.hidden = true; return; }
+  const lightBg = themes.light.surfaceContainer, darkBg = themes.dark.surface;
+  const fill = (key, vars) => {
+    const marks = {}; let i = 1;
+    const plain = Object.fromEntries(Object.entries(vars).map(([k, v]) => { const m = String.fromCharCode(i++); marks[m] = v; return [k, m]; }));
+    let out = esc(T(key, plain));
+    for (const [m, html] of Object.entries(marks)) out = out.replace(m, html);
+    return out;
+  };
+  const note = (key, fg, bg) => {
+    const r = contrast(fg, bg);
+    return fill(key, { ratio: `<span dir="ltr">${r.toFixed(1)}:1</span>` }) + (r < 4.5 ? `, <em class="low">${esc(T("js.adjust.low"))}</em>` : "");
+  };
+  const row = (hex, label, notes) => `<div class="adjust-row">
+      <span class="adjust-swatch" style="background:${hex}"></span>
+      <div><b>${esc(T(label))}</b> <span dir="ltr" class="mono-hex">${hex}</span>${notes.map((n) => `<span class="adjust-note">${n}</span>`).join("")}</div>
+    </div>`;
+  const same = seed === themes.light.primary && seed === themes.dark.primary;
+  box.hidden = false;
+  box.innerHTML = `<h3 class="adjust-title">${esc(T(same ? "js.adjust.titleSame" : "js.adjust.title"))}</h3>
+    <p class="adjust-body">${esc(T("js.adjust.body"))}</p>
+    ${row(seed, "js.adjust.yours", [note("js.adjust.onLight", seed, lightBg), note("js.adjust.onDark", seed, darkBg)])}
+    ${row(themes.light.primary, "js.adjust.light", [note("js.adjust.onLight", themes.light.primary, lightBg)])}
+    ${row(themes.dark.primary, "js.adjust.dark", [note("js.adjust.onDark", themes.dark.primary, darkBg)])}`;
 }
 
 function renderPending() {
@@ -229,6 +256,7 @@ async function main() {
     $("#download").disabled = true;
     latest = null;
     renderPending();
+    renderAdjust(null);
   };
   const generate = (seed) => {
     hexIn.removeAttribute("aria-invalid");
@@ -241,6 +269,7 @@ async function main() {
     latest = { file, seed };
     const t = readTheme(file);
     show(t.themes, t.avatars, checks, levelName, "generator");
+    renderAdjust(seed, t.themes);
     $("#download").disabled = false;
   };
   const uploadHint = $("#upload-hint").textContent;
@@ -282,6 +311,7 @@ async function main() {
       document.querySelectorAll(".presets button").forEach((b) => b.setAttribute("aria-pressed", "false"));
       $("#upload-hint").textContent = T("js.showing", { file: f.name });
       show(t.themes, t.avatars, checks, "", "upload");
+      renderAdjust(null);
     } catch (err) {
       $("#upload-hint").textContent = err instanceof SyntaxError ? T("js.notJson", { file: f.name }) : T("js.cantRead", { file: f.name, error: err.message });
     }

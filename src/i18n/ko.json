@@ -265,5 +265,13 @@
   "in.closing.readme": "README 읽기",
   "a11y.newTab": "새 탭에서 열림",
   "js.enterValid": "미리보기와 내려받기를 업데이트하려면 6자리 16진수 색을 입력하세요.",
-  "js.primaryNote": "앱의 주 색상: 밝게 {light}, 어둡게 {dark}."
+  "js.adjust.title": "브랜드 색상은 명암비에 맞게 조정됩니다",
+  "js.adjust.titleSame": "브랜드 색상이 그대로 사용됩니다",
+  "js.adjust.body": "Material 3는 색상의 색조는 유지하고 테마마다 밝기를 조정해 글자와 버튼이 잘 읽히도록 합니다. 글자는 배경과 4.5:1 이상의 명암비가 필요합니다.",
+  "js.adjust.yours": "입력한 색상",
+  "js.adjust.light": "라이트 테마에서 사용",
+  "js.adjust.dark": "다크 테마에서 사용",
+  "js.adjust.onLight": "밝은 배경에서 {ratio}",
+  "js.adjust.onDark": "어두운 배경에서 {ratio}",
+  "js.adjust.low": "글자에는 부족함"
 }

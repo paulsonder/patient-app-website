@@ -265,5 +265,13 @@
   "in.closing.readme": "Soma README",
   "a11y.newTab": "hufunguka kwenye kichupo kipya",
   "js.enterValid": "Andika rangi ya hex yenye tarakimu 6 ili kusasisha hakikisho na upakuaji.",
-  "js.primaryNote": "Rangi kuu kwenye programu: {light} angavu, {dark} meusi."
+  "js.adjust.title": "Rangi yako inarekebishwa kwa ajili ya utofautishaji",
+  "js.adjust.titleSame": "Rangi yako inatumika kama ilivyo",
+  "js.adjust.body": "Material 3 inahifadhi aina ya rangi yako na kubadilisha uangavu au weusi wake katika kila mandhari, ili maandishi na vitufe visomeke. Maandishi yanahitaji angalau 4.5:1 dhidi ya mandharinyuma yake.",
+  "js.adjust.yours": "Rangi yako",
+  "js.adjust.light": "Katika mandhari angavu",
+  "js.adjust.dark": "Katika mandhari meusi",
+  "js.adjust.onLight": "{ratio} kwenye mandharinyuma angavu",
+  "js.adjust.onDark": "{ratio} kwenye mandharinyuma meusi",
+  "js.adjust.low": "ni ndogo mno kwa maandishi"
 }

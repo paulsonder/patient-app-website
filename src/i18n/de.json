@@ -265,5 +265,13 @@
   "in.closing.readme": "README lesen",
   "a11y.newTab": "öffnet in einem neuen Tab",
   "js.enterValid": "Geben Sie eine 6-stellige Hex-Farbe ein, um Vorschau und Download zu aktualisieren.",
-  "js.primaryNote": "Primärfarbe in der App: {light} hell, {dark} dunkel."
+  "js.adjust.title": "Ihre Farbe wird für den Kontrast angepasst",
+  "js.adjust.titleSame": "Ihre Farbe wird unverändert verwendet",
+  "js.adjust.body": "Material 3 behält den Farbton Ihrer Farbe bei und ändert in jedem Design, wie hell oder dunkel sie ist, damit Text und Schaltflächen lesbar bleiben. Text braucht mindestens 4,5:1 zu seinem Hintergrund.",
+  "js.adjust.yours": "Ihre Farbe",
+  "js.adjust.light": "Im hellen Design",
+  "js.adjust.dark": "Im dunklen Design",
+  "js.adjust.onLight": "{ratio} auf hellem Hintergrund",
+  "js.adjust.onDark": "{ratio} auf dunklem Hintergrund",
+  "js.adjust.low": "zu gering für Text"
 }

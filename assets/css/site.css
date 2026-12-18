@@ -391,7 +391,15 @@ body, .btn, .seg button, .text-input:not([id="seed-hex"]) { font-family: var(--f
 pre, code { direction: ltr; unicode-bidi: isolate; }
 picture { display: block; }
 .verdict.pending { background: var(--surface-container-high); color: var(--on-surface-variant); }
-.verdict .primary-note { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; font-size: var(--t-small); }
 .mini-swatch { display: inline-block; width: 16px; height: 16px; border-radius: 4px; outline: 1px solid color-mix(in srgb, currentColor 35%, transparent); vertical-align: -3px; }
 .text-input[aria-invalid="true"], .text-input[aria-invalid="true"]:focus { border-color: var(--error); outline-color: var(--error); }
 .field:has(.text-input[aria-invalid="true"]) .hint { color: var(--error); font-weight: 500; }
+.adjust { display: grid; gap: 12px; padding: 20px 24px; border: 1px solid var(--outline-variant); border-radius: 12px; }
+.adjust-title { font-size: var(--t-body); font-weight: 600; margin: 0; }
+.adjust-body { margin: 0; font-size: var(--t-small); color: var(--on-surface-variant); }
+.adjust-row { display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start; }
+.adjust-swatch { width: 40px; height: 40px; border-radius: 8px; outline: 1px solid color-mix(in srgb, var(--on-surface) 20%, transparent); }
+.adjust-row .mono-hex { color: var(--on-surface-variant); }
+.adjust-note { display: block; font-size: var(--t-small); color: var(--on-surface-variant); }
+.adjust-note .low { font-style: normal; font-weight: 600; color: var(--error); }
+.adjust[hidden] { display: none; }

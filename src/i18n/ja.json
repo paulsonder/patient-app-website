@@ -265,5 +265,13 @@
   "in.closing.readme": "README を読む",
   "a11y.newTab": "新しいタブで開きます",
   "js.enterValid": "プレビューとダウンロードを更新するには、6 桁の16 進数カラーを入力してください。",
-  "js.primaryNote": "アプリのメインカラー：ライト {light}、ダーク {dark}。"
+  "js.adjust.title": "ブランドカラーはコントラストに合わせて調整されます",
+  "js.adjust.titleSame": "ブランドカラーはそのまま使われます",
+  "js.adjust.body": "Material 3 は色相を保ったまま、テーマごとに明るさを調整し、文字やボタンを読みやすく保ちます。文字には背景に対して 4.5:1 以上のコントラストが必要です。",
+  "js.adjust.yours": "入力した色",
+  "js.adjust.light": "ライトテーマで使う色",
+  "js.adjust.dark": "ダークテーマで使う色",
+  "js.adjust.onLight": "明るい背景で {ratio}",
+  "js.adjust.onDark": "暗い背景で {ratio}",
+  "js.adjust.low": "文字には不十分"
 }

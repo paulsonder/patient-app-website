@@ -265,5 +265,13 @@
   "in.closing.readme": "阅读 README",
   "a11y.newTab": "在新标签页中打开",
   "js.enterValid": "输入 6 位十六进制颜色以更新预览和下载。",
-  "js.primaryNote": "应用中的主色：浅色 {light}，深色 {dark}。"
+  "js.adjust.title": "你的颜色会为对比度而调整",
+  "js.adjust.titleSame": "你的颜色按原样使用",
+  "js.adjust.body": "Material 3 保留你的颜色的色相，并在每个主题中调整它的明暗，让文字和按钮保持清晰可读。文字与背景的对比度至少需要 4.5:1。",
+  "js.adjust.yours": "你的颜色",
+  "js.adjust.light": "用于浅色主题",
+  "js.adjust.dark": "用于深色主题",
+  "js.adjust.onLight": "在浅色背景上为 {ratio}",
+  "js.adjust.onDark": "在深色背景上为 {ratio}",
+  "js.adjust.low": "不足以用于文字"
 }

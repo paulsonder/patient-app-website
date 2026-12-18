@@ -265,5 +265,13 @@
   "in.closing.readme": "Ler o README",
   "a11y.newTab": "abre numa nova aba",
   "js.enterValid": "Digite uma cor hexadecimal de 6 dígitos para atualizar a prévia e o download.",
-  "js.primaryNote": "Cor principal no app: {light} no claro, {dark} no escuro."
+  "js.adjust.title": "A sua cor é ajustada para o contraste",
+  "js.adjust.titleSame": "A sua cor é usada tal como está",
+  "js.adjust.body": "O Material 3 mantém o matiz da sua cor e muda o quão clara ou escura ela é em cada tema, para que o texto e os botões continuem legíveis. O texto precisa de pelo menos 4,5:1 em relação ao fundo.",
+  "js.adjust.yours": "A sua cor",
+  "js.adjust.light": "No tema claro",
+  "js.adjust.dark": "No tema escuro",
+  "js.adjust.onLight": "{ratio} sobre fundo claro",
+  "js.adjust.onDark": "{ratio} sobre fundo escuro",
+  "js.adjust.low": "insuficiente para texto"
 }

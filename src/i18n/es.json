@@ -265,5 +265,13 @@
   "in.closing.readme": "Leer el README",
   "a11y.newTab": "se abre en una pestaña nueva",
   "js.enterValid": "Escribe un color hexadecimal de 6 dígitos para actualizar la vista previa y la descarga.",
-  "js.primaryNote": "Color principal en la app: {light} en claro, {dark} en oscuro."
+  "js.adjust.title": "Tu color se ajusta para el contraste",
+  "js.adjust.titleSame": "Tu color se usa tal cual",
+  "js.adjust.body": "Material 3 conserva el tono de tu color y cambia lo claro u oscuro que es en cada tema, para que el texto y los botones se lean bien. El texto necesita al menos 4,5:1 frente a su fondo.",
+  "js.adjust.yours": "Tu color",
+  "js.adjust.light": "En el tema claro",
+  "js.adjust.dark": "En el tema oscuro",
+  "js.adjust.onLight": "{ratio} sobre fondo claro",
+  "js.adjust.onDark": "{ratio} sobre fondo oscuro",
+  "js.adjust.low": "insuficiente para texto"
 }
