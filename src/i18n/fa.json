@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT، LOINC، WHO ATC، CVX و UCUM.",
   "f.demo.t": "داده نمایشی مصنوعی",
   "f.demo.b": "باندل‌های تراکنشی FHIR که با اعتبارسنج رسمی HL7 بررسی شده‌اند.",
-  "f.ozone.t": "نخست Ozone HIS",
-  "f.ozone.b": "نخستین یکپارچه‌سازی مرجع برنامه‌ریزی‌شده Ozone HIS است که بر پایه OpenMRS 3 ساخته شده.",
   "f.stack.t": "فناوری‌ها",
   "f.stack.b": "React، TypeScript، Material Design 3، TanStack Query و Vite.",
   "f.design.t": "طراحی باز",

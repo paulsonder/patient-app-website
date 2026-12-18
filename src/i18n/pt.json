@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, ATC da OMS, CVX e UCUM.",
   "f.demo.t": "Dados de demonstração sintéticos",
   "f.demo.b": "Bundles FHIR do tipo transaction, verificados com o validador oficial do HL7.",
-  "f.ozone.t": "Primeiro, o Ozone HIS",
-  "f.ozone.b": "A primeira integração de referência planejada é o Ozone HIS, baseado no OpenMRS 3.",
   "f.stack.t": "Tecnologia",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query e Vite.",
   "f.design.t": "Design aberto",

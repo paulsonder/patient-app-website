@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, АТХ ВОЗ, CVX и UCUM.",
   "f.demo.t": "Синтетические демо-данные",
   "f.demo.b": "Транзакционные FHIR-бандлы, проверенные официальным валидатором HL7.",
-  "f.ozone.t": "Сначала Ozone HIS",
-  "f.ozone.b": "Первая запланированная эталонная интеграция — Ozone HIS на базе OpenMRS 3.",
   "f.stack.t": "Технологии",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query и Vite.",
   "f.design.t": "Открытый дизайн",

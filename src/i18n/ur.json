@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT، LOINC، WHO ATC، CVX اور UCUM۔",
   "f.demo.t": "مصنوعی ڈیمو ڈیٹا",
   "f.demo.b": "FHIR ٹرانزیکشن بنڈلز، سرکاری HL7 ویلیڈیٹر سے جانچے گئے۔",
-  "f.ozone.t": "سب سے پہلے Ozone HIS",
-  "f.ozone.b": "پہلا منصوبہ بند حوالہ جاتی انٹیگریشن Ozone HIS ہے، جو OpenMRS 3 پر بنا ہے۔",
   "f.stack.t": "ٹیکنالوجی",
   "f.stack.b": "React، TypeScript، Material Design 3، TanStack Query اور Vite۔",
   "f.design.t": "کھلا ڈیزائن",

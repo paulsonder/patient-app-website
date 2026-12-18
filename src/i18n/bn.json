@@ -120,8 +120,6 @@
   "f.terms.b": "SNOMED CT, LOINC, WHO ATC, CVX ও UCUM।",
   "f.demo.t": "কৃত্রিম ডেমো তথ্য",
   "f.demo.b": "FHIR ট্রানজ্যাকশন বান্ডেল, অফিসিয়াল HL7 ভ্যালিডেটর দিয়ে যাচাই করা।",
-  "f.ozone.t": "প্রথমে Ozone HIS",
-  "f.ozone.b": "প্রথম পরিকল্পিত রেফারেন্স ইন্টিগ্রেশন হলো Ozone HIS, যা OpenMRS 3-এর ওপর তৈরি।",
   "f.stack.t": "প্রযুক্তি",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query ও Vite।",
   "f.design.t": "উন্মুক্ত ডিজাইন",
