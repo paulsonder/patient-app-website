@@ -170,6 +170,7 @@ pre { background: var(--surface-container-high); padding: 20px 24px; overflow-x:
   .phone:nth-child(n) { margin-top: 0; }
 }
 @media (min-width: 600px) and (max-width: 960px) { .phones { grid-template-columns: repeat(3, 44%); } }
+@media (max-width: 599px) { .hero-intro .actions { flex-direction: column; align-items: stretch; } .hero-intro .actions .btn { width: 100%; } }
 
 /* Ruled lists: title then text, separated by hairlines ------------------ */
 .ruled { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); }
