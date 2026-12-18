@@ -1,0 +1,114 @@
+{
+  "$description": "Accessibility rules every theme must pass (WCAG 2.2 contrast ratios). Shared by the app's tests, `npm run contrast`, the theme generator and any theme-editing tool.",
+  "text": {
+    "minimum": 4.5,
+    "description": "Text and icons on their background (WCAG AA)",
+    "pairs": [
+      [
+        "onSurface",
+        "surface"
+      ],
+      [
+        "onSurface",
+        "surfaceContainerLow"
+      ],
+      [
+        "onSurface",
+        "surfaceContainerHigh"
+      ],
+      [
+        "onSurfaceVariant",
+        "surface"
+      ],
+      [
+        "onSurfaceVariant",
+        "surfaceContainerLow"
+      ],
+      [
+        "onSurfaceVariant",
+        "surfaceContainerHigh"
+      ],
+      [
+        "onSurfaceVariant",
+        "surfaceContainerHighest"
+      ],
+      [
+        "onSurfaceVariant",
+        "secondaryContainer"
+      ],
+      [
+        "onPrimaryContainer",
+        "primaryContainer"
+      ],
+      [
+        "onSecondaryContainer",
+        "secondaryContainer"
+      ],
+      [
+        "onTertiaryContainer",
+        "tertiaryContainer"
+      ],
+      [
+        "onErrorContainer",
+        "errorContainer"
+      ],
+      [
+        "onSuccessContainer",
+        "successContainer"
+      ],
+      [
+        "primary",
+        "surface"
+      ],
+      [
+        "primary",
+        "surfaceContainerLow"
+      ],
+      [
+        "error",
+        "surfaceContainerLow"
+      ],
+      [
+        "onPrimary",
+        "primary"
+      ],
+      [
+        "primary",
+        "secondaryContainer"
+      ],
+      [
+        "onSecondary",
+        "secondary"
+      ],
+      [
+        "onPrimaryButton",
+        "primaryButton"
+      ]
+    ]
+  },
+  "nonText": {
+    "minimum": 3,
+    "description": "Outlines and the main button against the page (WCAG non-text contrast)",
+    "pairs": [
+      [
+        "outline",
+        "surface"
+      ],
+      [
+        "primaryButton",
+        "surface"
+      ]
+    ]
+  },
+  "avatar": {
+    "minimum": 7,
+    "description": "Avatar initials on their background (WCAG AAA); every avatar colour must differ and none may equal a container colour",
+    "distinctFrom": [
+      "primaryContainer",
+      "secondaryContainer",
+      "tertiaryContainer",
+      "successContainer",
+      "errorContainer"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "patient-app-website",
+  "version": "1.0.0",
+  "description": "Marketing website for Patient App, an open-source patient app for any FHIR server.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/tokens.mjs && node scripts/build.mjs && esbuild src/js/theme-tool.js --bundle --minify --format=esm --outfile=assets/js/theme-tool.js",
+    "tokens": "node scripts/tokens.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulsonder/patient-app-website.git"
+  },
+  "license": "MPL-2.0",
+  "bugs": {
+    "url": "https://github.com/paulsonder/patient-app-website/issues"
+  },
+  "homepage": "https://github.com/paulsonder/patient-app-website#readme",
+  "devDependencies": {
+    "@fontsource-variable/noto-sans": "^5.3.1",
+    "@fontsource/noto-sans-arabic": "^5.3.1",
+    "@material-symbols/svg-400": "^0.50.0",
+    "@material/material-color-utilities": "^0.4.0",
+    "esbuild": "^0.28.2"
+  },
+  "private": true,
+  "type": "module"
+}
