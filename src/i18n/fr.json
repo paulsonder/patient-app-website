@@ -273,5 +273,7 @@
   "js.adjust.dark": "Dans le thème sombre",
   "js.adjust.onLight": "{ratio} sur fond clair",
   "js.adjust.onDark": "{ratio} sur fond sombre",
-  "js.adjust.low": "insuffisant pour du texte"
+  "js.adjust.low": "insuffisant pour du texte",
+  "f.security.t": "Sécurisé par défaut",
+  "f.security.b": "La connexion utilise SMART on FHIR avec PKCE, et l’application ne se connecte qu’aux serveurs que vous configurez. Une Content Security Policy ne lui permet d’exécuter que ses propres scripts. Les données de session restent dans l’onglet du navigateur et sont effacées à la déconnexion ; par défaut, aucun jeton de longue durée, aucune mesure d’audience ni aucun appel à des tiers. Les données du serveur s’affichent toujours en texte, jamais en HTML."
 }

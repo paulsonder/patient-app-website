@@ -273,5 +273,7 @@
   "js.adjust.dark": "Used in the dark theme",
   "js.adjust.onLight": "{ratio} on the light background",
   "js.adjust.onDark": "{ratio} on the dark background",
-  "js.adjust.low": "too low for text"
+  "js.adjust.low": "too low for text",
+  "f.security.t": "Secure by default",
+  "f.security.b": "Sign-in uses SMART on FHIR with PKCE, and the app only connects to the servers you configure. A Content Security Policy lets it run only its own scripts. Session data stays in the browser tab and is cleared on sign-out, with no long-lived tokens, analytics or third-party calls by default. Data from the server is always shown as text, never as HTML."
 }

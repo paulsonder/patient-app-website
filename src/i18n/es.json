@@ -273,5 +273,7 @@
   "js.adjust.dark": "En el tema oscuro",
   "js.adjust.onLight": "{ratio} sobre fondo claro",
   "js.adjust.onDark": "{ratio} sobre fondo oscuro",
-  "js.adjust.low": "insuficiente para texto"
+  "js.adjust.low": "insuficiente para texto",
+  "f.security.t": "Seguro por defecto",
+  "f.security.b": "El inicio de sesión usa SMART on FHIR con PKCE, y la app solo se conecta a los servidores que configures. Una Content Security Policy le permite ejecutar solo sus propios scripts. Los datos de sesión se quedan en la pestaña del navegador y se borran al cerrar sesión; por defecto no hay tokens de larga duración, analítica ni llamadas a terceros. Los datos del servidor se muestran siempre como texto, nunca como HTML."
 }

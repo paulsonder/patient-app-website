@@ -403,3 +403,4 @@ picture { display: block; }
 .adjust-note { display: block; font-size: var(--t-small); color: var(--on-surface-variant); }
 .adjust-note .low { font-style: normal; font-weight: 600; color: var(--error); }
 .adjust[hidden] { display: none; }
+.block.w12 { grid-column: 1 / -1; }

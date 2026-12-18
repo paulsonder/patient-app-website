@@ -273,5 +273,7 @@
   "js.adjust.dark": "用于深色主题",
   "js.adjust.onLight": "在浅色背景上为 {ratio}",
   "js.adjust.onDark": "在深色背景上为 {ratio}",
-  "js.adjust.low": "不足以用于文字"
+  "js.adjust.low": "不足以用于文字",
+  "f.security.t": "默认安全",
+  "f.security.b": "登录使用带 PKCE 的 SMART on FHIR，应用只连接你配置的服务器。内容安全策略（CSP）只允许运行应用自己的脚本。会话数据只保存在浏览器标签页中，退出登录时清除；默认没有长期令牌、分析或第三方调用。服务器返回的数据始终以文本显示，绝不作为 HTML。"
 }
