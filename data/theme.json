@@ -1,0 +1,268 @@
+{
+  "$description": "Patient app colours, in the W3C Design Tokens format. Material 3 colour roles for the light and dark themes, plus avatar colours. Edit by hand, or generate from one brand colour with `npm run theme -- \"#005eb8\"`. Checked by `npm run contrast` and the test suite against src/theme/contrast-rules.json.",
+  "color": {
+    "$type": "color",
+    "light": {
+      "primary": {
+        "$value": "#005eb8"
+      },
+      "onPrimary": {
+        "$value": "#ffffff"
+      },
+      "primaryContainer": {
+        "$value": "#ccdff1"
+      },
+      "onPrimaryContainer": {
+        "$value": "#003087"
+      },
+      "secondary": {
+        "$value": "#4c6272"
+      },
+      "onSecondary": {
+        "$value": "#ffffff"
+      },
+      "secondaryContainer": {
+        "$value": "#ccdff1"
+      },
+      "onSecondaryContainer": {
+        "$value": "#003087"
+      },
+      "tertiaryContainer": {
+        "$value": "#fff1d2"
+      },
+      "onTertiaryContainer": {
+        "$value": "#664a0b"
+      },
+      "error": {
+        "$value": "#d5281b"
+      },
+      "errorContainer": {
+        "$value": "#f7d4d1"
+      },
+      "onErrorContainer": {
+        "$value": "#801810"
+      },
+      "successContainer": {
+        "$value": "#cce5d8"
+      },
+      "onSuccessContainer": {
+        "$value": "#004c23"
+      },
+      "primaryButton": {
+        "$value": "#007f3b"
+      },
+      "onPrimaryButton": {
+        "$value": "#ffffff"
+      },
+      "surface": {
+        "$value": "#f0f4f5"
+      },
+      "onSurface": {
+        "$value": "#212b32"
+      },
+      "onSurfaceVariant": {
+        "$value": "#4c6272"
+      },
+      "surfaceContainer": {
+        "$value": "#ffffff"
+      },
+      "surfaceContainerLow": {
+        "$value": "#ffffff"
+      },
+      "surfaceContainerHigh": {
+        "$value": "#e8edee"
+      },
+      "surfaceContainerHighest": {
+        "$value": "#d8dde0"
+      },
+      "outline": {
+        "$value": "#768692"
+      },
+      "outlineVariant": {
+        "$value": "#d8dde0"
+      }
+    },
+    "dark": {
+      "primary": {
+        "$value": "#9ccaff"
+      },
+      "onPrimary": {
+        "$value": "#00315f"
+      },
+      "primaryContainer": {
+        "$value": "#173e66"
+      },
+      "onPrimaryContainer": {
+        "$value": "#d3e5ff"
+      },
+      "secondary": {
+        "$value": "#b0c6d6"
+      },
+      "onSecondary": {
+        "$value": "#1b3442"
+      },
+      "secondaryContainer": {
+        "$value": "#1f3b58"
+      },
+      "onSecondaryContainer": {
+        "$value": "#d3e5ff"
+      },
+      "tertiaryContainer": {
+        "$value": "#4d3a0c"
+      },
+      "onTertiaryContainer": {
+        "$value": "#ffe08c"
+      },
+      "error": {
+        "$value": "#ffb4ab"
+      },
+      "errorContainer": {
+        "$value": "#6b1d16"
+      },
+      "onErrorContainer": {
+        "$value": "#ffdad5"
+      },
+      "successContainer": {
+        "$value": "#123f27"
+      },
+      "onSuccessContainer": {
+        "$value": "#b2ecc8"
+      },
+      "primaryButton": {
+        "$value": "#007f3b"
+      },
+      "onPrimaryButton": {
+        "$value": "#ffffff"
+      },
+      "surface": {
+        "$value": "#0f1417"
+      },
+      "onSurface": {
+        "$value": "#e2e7ea"
+      },
+      "onSurfaceVariant": {
+        "$value": "#b3c0c9"
+      },
+      "surfaceContainer": {
+        "$value": "#1a2125"
+      },
+      "surfaceContainerLow": {
+        "$value": "#1a2125"
+      },
+      "surfaceContainerHigh": {
+        "$value": "#263036"
+      },
+      "surfaceContainerHighest": {
+        "$value": "#323d44"
+      },
+      "outline": {
+        "$value": "#8a99a4"
+      },
+      "outlineVariant": {
+        "$value": "#3a464e"
+      }
+    },
+    "avatar": {
+      "light": {
+        "violet": {
+          "background": {
+            "$value": "#e9ddff"
+          },
+          "text": {
+            "$value": "#4a2a8a"
+          }
+        },
+        "teal": {
+          "background": {
+            "$value": "#c8ece9"
+          },
+          "text": {
+            "$value": "#00504b"
+          }
+        },
+        "magenta": {
+          "background": {
+            "$value": "#fbd7ec"
+          },
+          "text": {
+            "$value": "#7a1d58"
+          }
+        },
+        "orange": {
+          "background": {
+            "$value": "#ffdcc6"
+          },
+          "text": {
+            "$value": "#7a3300"
+          }
+        },
+        "lime": {
+          "background": {
+            "$value": "#e2eebb"
+          },
+          "text": {
+            "$value": "#3c4a00"
+          }
+        },
+        "indigo": {
+          "background": {
+            "$value": "#dde0ff"
+          },
+          "text": {
+            "$value": "#2f3b8f"
+          }
+        }
+      },
+      "dark": {
+        "violet": {
+          "background": {
+            "$value": "#4a3580"
+          },
+          "text": {
+            "$value": "#eadcff"
+          }
+        },
+        "teal": {
+          "background": {
+            "$value": "#0f4f4b"
+          },
+          "text": {
+            "$value": "#b8efe9"
+          }
+        },
+        "magenta": {
+          "background": {
+            "$value": "#6b2453"
+          },
+          "text": {
+            "$value": "#ffd8ee"
+          }
+        },
+        "orange": {
+          "background": {
+            "$value": "#6e3510"
+          },
+          "text": {
+            "$value": "#ffdbc8"
+          }
+        },
+        "lime": {
+          "background": {
+            "$value": "#3d4a0d"
+          },
+          "text": {
+            "$value": "#dcef9e"
+          }
+        },
+        "indigo": {
+          "background": {
+            "$value": "#313d85"
+          },
+          "text": {
+            "$value": "#dee0ff"
+          }
+        }
+      }
+    }
+  }
+}
