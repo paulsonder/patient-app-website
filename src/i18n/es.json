@@ -20,7 +20,7 @@
   "home.title": "Patient App: una app de pacientes de código abierto para cualquier servidor FHIR",
   "home.description": "Los pacientes inician sesión con su propia clínica u hospital y ven su historia clínica en cualquier teléfono u ordenador. Sin instalar nada, sin backend y sin depender de un proveedor.",
   "home.hero.title": "Una app de pacientes para cualquier servidor&nbsp;FHIR",
-  "home.hero.lead": "Los pacientes inician sesión con su propia clínica u hospital y ven su historia clínica en cualquier teléfono u ordenador. No hay nada que instalar, no hay backend y no dependes de ningún proveedor.",
+  "home.hero.lead": "Los pacientes son dueños de su historia clínica y la llevan consigo, de una clínica a otra y de un país a otro. No hay nada que instalar, ni backend, ni dependencia de un proveedor.",
   "alt.care": "Pantalla Mi atención: la próxima cita con indicaciones para llegar y opción de añadirla al calendario, y las recetas activas.",
   "alt.trend": "Un resultado de HbA1c de 7,2 %, marcado por encima del rango, con un gráfico de evolución de cinco resultados.",
   "alt.wallet": "La Cartera: resumen del paciente y tarjetas de vacunación de John Doe y sus dos hijas.",
