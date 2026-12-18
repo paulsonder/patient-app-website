@@ -273,5 +273,7 @@
   "js.adjust.dark": "Katika mandhari meusi",
   "js.adjust.onLight": "{ratio} kwenye mandharinyuma angavu",
   "js.adjust.onDark": "{ratio} kwenye mandharinyuma meusi",
-  "js.adjust.low": "ni ndogo mno kwa maandishi"
+  "js.adjust.low": "ni ndogo mno kwa maandishi",
+  "f.security.t": "Salama tangu mwanzo",
+  "f.security.b": "Kuingia kunatumia SMART on FHIR pamoja na PKCE, na programu huunganishwa tu na seva unazoweka. Content Security Policy huruhusu iendeshe hati zake pekee. Data ya kipindi hubaki kwenye kichupo cha kivinjari na hufutwa unapotoka; kwa chaguo-msingi hakuna tokeni za muda mrefu, uchanganuzi wala miito kwa wahusika wengine. Data kutoka seva huonyeshwa kama maandishi kila wakati, kamwe si kama HTML."
 }

@@ -273,5 +273,7 @@
   "js.adjust.dark": "Koyu temada",
   "js.adjust.onLight": "Açık arka planda {ratio}",
   "js.adjust.onDark": "Koyu arka planda {ratio}",
-  "js.adjust.low": "metin için çok düşük"
+  "js.adjust.low": "metin için çok düşük",
+  "f.security.t": "Varsayılan olarak güvenli",
+  "f.security.b": "Oturum açma PKCE ile SMART on FHIR kullanır ve uygulama yalnızca sizin yapılandırdığınız sunuculara bağlanır. Content Security Policy yalnızca uygulamanın kendi betiklerinin çalışmasına izin verir. Oturum verileri tarayıcı sekmesinde kalır ve çıkışta silinir; varsayılan olarak uzun ömürlü token, analiz ya da üçüncü taraf çağrısı yoktur. Sunucudan gelen veriler her zaman metin olarak gösterilir, asla HTML olarak değil."
 }
