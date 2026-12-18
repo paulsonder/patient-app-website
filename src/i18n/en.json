@@ -265,5 +265,13 @@
   "js.dark": "Dark",
   "a11y.newTab": "opens in a new tab",
   "js.enterValid": "Enter a 6-digit hex colour to update the preview and download.",
-  "js.primaryNote": "Primary colour in the app: {light} light, {dark} dark."
+  "js.adjust.title": "Your colour is adjusted for contrast",
+  "js.adjust.titleSame": "Your colour is used as it is",
+  "js.adjust.body": "Material 3 keeps your colour’s hue and changes how light or dark it is in each theme, so text and buttons stay readable. Text needs at least 4.5:1 against its background.",
+  "js.adjust.yours": "Your colour",
+  "js.adjust.light": "Used in the light theme",
+  "js.adjust.dark": "Used in the dark theme",
+  "js.adjust.onLight": "{ratio} on the light background",
+  "js.adjust.onDark": "{ratio} on the dark background",
+  "js.adjust.low": "too low for text"
 }

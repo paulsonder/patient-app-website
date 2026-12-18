@@ -265,5 +265,13 @@
   "in.closing.readme": "Baca README",
   "a11y.newTab": "terbuka di tab baru",
   "js.enterValid": "Masukkan warna heksadesimal 6 digit untuk memperbarui pratinjau dan unduhan.",
-  "js.primaryNote": "Warna utama di aplikasi: {light} terang, {dark} gelap."
+  "js.adjust.title": "Warna Anda disesuaikan untuk kontras",
+  "js.adjust.titleSame": "Warna Anda dipakai apa adanya",
+  "js.adjust.body": "Material 3 mempertahankan rona warna Anda dan mengubah tingkat terang atau gelapnya di tiap tema, agar teks dan tombol tetap terbaca. Teks memerlukan minimal 4,5:1 terhadap latarnya.",
+  "js.adjust.yours": "Warna Anda",
+  "js.adjust.light": "Di tema terang",
+  "js.adjust.dark": "Di tema gelap",
+  "js.adjust.onLight": "{ratio} di latar terang",
+  "js.adjust.onDark": "{ratio} di latar gelap",
+  "js.adjust.low": "terlalu rendah untuk teks"
 }

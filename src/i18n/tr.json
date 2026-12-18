@@ -265,5 +265,13 @@
   "in.closing.readme": "README'yi okuyun",
   "a11y.newTab": "yeni sekmede açılır",
   "js.enterValid": "Önizlemeyi ve indirmeyi güncellemek için 6 haneli bir hex renk girin.",
-  "js.primaryNote": "Uygulamadaki ana renk: açıkta {light}, koyuda {dark}."
+  "js.adjust.title": "Renginiz kontrast için ayarlanır",
+  "js.adjust.titleSame": "Renginiz olduğu gibi kullanılır",
+  "js.adjust.body": "Material 3 renginizin tonunu korur ve her temada ne kadar açık ya da koyu olacağını değiştirir; böylece metin ve düğmeler okunaklı kalır. Metnin arka planına karşı en az 4,5:1 olması gerekir.",
+  "js.adjust.yours": "Renginiz",
+  "js.adjust.light": "Açık temada",
+  "js.adjust.dark": "Koyu temada",
+  "js.adjust.onLight": "Açık arka planda {ratio}",
+  "js.adjust.onDark": "Koyu arka planda {ratio}",
+  "js.adjust.low": "metin için çok düşük"
 }

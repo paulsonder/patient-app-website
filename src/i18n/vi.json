@@ -265,5 +265,13 @@
   "in.closing.readme": "Đọc README",
   "a11y.newTab": "mở trong thẻ mới",
   "js.enterValid": "Nhập mã màu hex 6 chữ số để cập nhật bản xem trước và tệp tải xuống.",
-  "js.primaryNote": "Màu chính trong ứng dụng: {light} khi sáng, {dark} khi tối."
+  "js.adjust.title": "Màu của bạn được điều chỉnh để đủ tương phản",
+  "js.adjust.titleSame": "Màu của bạn được dùng nguyên bản",
+  "js.adjust.body": "Material 3 giữ sắc độ màu của bạn và thay đổi độ sáng tối trong từng chủ đề, để chữ và nút luôn dễ đọc. Chữ cần tối thiểu 4,5:1 so với nền.",
+  "js.adjust.yours": "Màu của bạn",
+  "js.adjust.light": "Dùng trong chủ đề sáng",
+  "js.adjust.dark": "Dùng trong chủ đề tối",
+  "js.adjust.onLight": "{ratio} trên nền sáng",
+  "js.adjust.onDark": "{ratio} trên nền tối",
+  "js.adjust.low": "quá thấp cho chữ"
 }

@@ -265,5 +265,13 @@
   "in.closing.readme": "README পড়ুন",
   "a11y.newTab": "নতুন ট্যাবে খোলে",
   "js.enterValid": "প্রিভিউ ও ডাউনলোড হালনাগাদ করতে ৬ অঙ্কের hex রং লিখুন।",
-  "js.primaryNote": "অ্যাপে প্রধান রং: লাইটে {light}, ডার্কে {dark}।"
+  "js.adjust.title": "কনট্রাস্টের জন্য আপনার রং বদলানো হয়",
+  "js.adjust.titleSame": "আপনার রং যেমন আছে তেমনই ব্যবহার হয়",
+  "js.adjust.body": "Material 3 আপনার রঙের আভা ঠিক রাখে এবং প্রতিটি থিমে সেটি কতটা হালকা বা গাঢ় হবে তা বদলায়, যাতে লেখা ও বোতাম পড়া যায়। লেখার জন্য পটভূমির সঙ্গে অন্তত 4.5:1 লাগে।",
+  "js.adjust.yours": "আপনার রং",
+  "js.adjust.light": "লাইট থিমে",
+  "js.adjust.dark": "ডার্ক থিমে",
+  "js.adjust.onLight": "হালকা পটভূমিতে {ratio}",
+  "js.adjust.onDark": "গাঢ় পটভূমিতে {ratio}",
+  "js.adjust.low": "লেখার জন্য খুব কম"
 }
