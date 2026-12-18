@@ -1,15 +1,37 @@
-<!-- Built from src/pages/design-system.html by scripts/build.mjs. Edit that file, then run npm run build. -->
+<!-- Built from src/pages/design-system.html and src/i18n/en.json by scripts/build.mjs. Edit those, then run npm run build. -->
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Design system · Patient App</title>
-  <meta name="description" content="Patient App's colours and type, and a tool to make your own theme from one colour and check it for accessibility.">
+  <meta name="description" content="Patient App’s colours and type, and a tool to make your own theme from one colour and check it for accessibility.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/design-system">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/design-system">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/design-system">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/design-system">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/design-system">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/design-system">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/design-system">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/design-system">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/design-system">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/design-system">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/design-system">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/design-system">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/design-system">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/design-system">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/design-system">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/design-system">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/design-system">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/design-system">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/design-system">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
   <script type="module" src="/assets/js/theme-tool.js"></script>
 </head>
 <body>
@@ -23,6 +45,13 @@
       <a href="/install" data-page="install">Install and connect</a>
       <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
     </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">Language: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>English</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/design-system" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="/de/design-system" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/design-system" lang="es" hreflang="es">Español</a></li><li><a href="/fr/design-system" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/design-system" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/design-system" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/design-system" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/design-system" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/design-system" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/design-system" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/design-system" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/design-system" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/design-system" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/design-system" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/design-system" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/design-system" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/design-system" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/design-system" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" data-to-dark="Switch to dark theme" data-to-light="Switch to light theme"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
   </div>
 </header>
 
@@ -38,12 +67,8 @@
   <section class="section" id="theme" aria-labelledby="tool-title">
     <div class="wrap">
       <div class="grid">
-        <div class="head">
-          <h2 class="h2" id="tool-title">Make a theme</h2>
-        </div>
-        <div class="body">
-          <p class="lead">Choose your organisation’s colour. The tool builds both themes with Material 3’s colour method, checks every pairing against the app’s accessibility rules, and gives you a file to drop into the app.</p>
-        </div>
+        <div class="head"><h2 class="h2" id="tool-title">Make a theme</h2></div>
+        <div class="body"><p class="lead">Choose your organisation’s colour. The tool builds both themes with Material 3’s colour method, checks every pairing against the app’s accessibility rules, and gives you a file to drop into the app.</p></div>
       </div>
 
       <div class="tool">
@@ -52,9 +77,9 @@
             <label for="seed-hex">Brand colour</label>
             <div class="colour-input">
               <input type="color" id="seed-picker" value="#005eb8" aria-label="Pick a brand colour">
-              <input class="text-input" id="seed-hex" value="#005eb8" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="seed-hint">
+              <input class="text-input" id="seed-hex" value="#005eb8" dir="ltr" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="seed-hint">
             </div>
-            <p class="hint" id="seed-hint">A hex colour, such as #005eb8.</p>
+            <p class="hint" id="seed-hint" data-invalid="Enter 6 hex digits, such as #005eb8.">A hex colour, such as #005eb8.</p>
           </div>
           <div class="field">
             <span id="presets-label" style="font-weight: 600">Or start from one of these</span>
@@ -69,7 +94,7 @@
           </div>
           <div id="verdict" class="verdict" role="status" aria-live="polite"></div>
           <div class="actions">
-            <button type="button" class="btn btn-filled" id="download"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-313 287-506l43-43 120 120v-371h60v371l120-120 43 43-193 193ZM220-160q-24 0-42-18t-18-42v-143h60v143h520v-143h60v143q0 24-18 42t-42 18H220Z"/></svg>Download theme.json</button>
+            <button type="button" class="btn btn-filled" id="download"><svg class="icon icon-download" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-313 287-506l43-43 120 120v-371h60v371l120-120 43 43-193 193ZM220-160q-24 0-42-18t-18-42v-143h60v143h520v-143h60v143q0 24-18 42t-42 18H220Z"/></svg>Download theme.json</button>
           </div>
           <p class="small muted">Save it as <code>src/theme/theme.json</code> in the app, then run <code>npm test</code>. The same file comes from <code>npm run theme -- "<span id="cmd-seed">#005eb8</span>"</code> in the app repository.</p>
           <div class="field" style="border-top: 1px solid var(--outline-variant); padding-top: 28px">
@@ -106,7 +131,7 @@
           </div>
         </div>
       </div>
-      <div class="swatches" id="swatches"></div>
+      <div class="swatches" id="swatches" dir="ltr"></div>
     </div>
   </section>
 
@@ -118,15 +143,15 @@
       </div>
       <div class="body">
         <ul class="type-specimen">
-          <li><span class="meta"><b>Display small</b>36 / 44, Regular</span><span style="font-size:36px;line-height:44px">Your health record</span></li>
-          <li><span class="meta"><b>Headline medium</b>28 / 36, Medium</span><span style="font-size:28px;line-height:36px;font-weight:500">Medical history</span></li>
-          <li><span class="meta"><b>Headline small</b>24 / 32, Medium</span><span style="font-size:24px;line-height:32px;font-weight:500">Mon, Dec 21 · 10:00 AM</span></li>
-          <li><span class="meta"><b>Title large</b>22 / 28, Medium</span><span style="font-size:22px;line-height:28px;font-weight:500">Next appointment</span></li>
-          <li><span class="meta"><b>Title medium</b>16 / 24, Medium</span><span style="font-size:16px;line-height:24px;font-weight:500">Metformin 500 mg tablets</span></li>
-          <li><span class="meta"><b>Body large</b>16 / 24, Regular</span><span style="font-size:16px;line-height:24px">Don’t stop a medicine without talking to your care team.</span></li>
-          <li><span class="meta"><b>Body medium</b>14 / 20, Regular</span><span style="font-size:14px;line-height:20px">5 repeats allowed, valid until May 17, 2027</span></li>
-          <li><span class="meta"><b>Label large</b>14 / 20, Medium</span><span style="font-size:14px;line-height:20px;font-weight:500">Share summary with provider</span></li>
-          <li><span class="meta"><b>Label small</b>11 / 16, Medium</span><span style="font-size:11px;line-height:16px;font-weight:500">In 3 days</span></li>
+          <li><span class="meta" dir="ltr"><b>Display small</b>36 / 44, Regular</span><span style="font-size:36px;line-height:44px">Your health record</span></li>
+          <li><span class="meta" dir="ltr"><b>Headline medium</b>28 / 36, Medium</span><span style="font-size:28px;line-height:36px;font-weight:500">Medical history</span></li>
+          <li><span class="meta" dir="ltr"><b>Headline small</b>24 / 32, Medium</span><span style="font-size:24px;line-height:32px;font-weight:500">Next appointment</span></li>
+          <li><span class="meta" dir="ltr"><b>Title large</b>22 / 28, Medium</span><span style="font-size:22px;line-height:28px;font-weight:500">Lab results</span></li>
+          <li><span class="meta" dir="ltr"><b>Title medium</b>16 / 24, Medium</span><span style="font-size:16px;line-height:24px;font-weight:500">Metformin 500 mg tablets</span></li>
+          <li><span class="meta" dir="ltr"><b>Body large</b>16 / 24, Regular</span><span style="font-size:16px;line-height:24px">Don’t stop a medicine without talking to your care team.</span></li>
+          <li><span class="meta" dir="ltr"><b>Body medium</b>14 / 20, Regular</span><span style="font-size:14px;line-height:20px">5 repeats allowed</span></li>
+          <li><span class="meta" dir="ltr"><b>Label large</b>14 / 20, Medium</span><span style="font-size:14px;line-height:20px;font-weight:500">Share summary with provider</span></li>
+          <li><span class="meta" dir="ltr"><b>Label small</b>11 / 16, Medium</span><span style="font-size:11px;line-height:16px;font-weight:500">In 3 days</span></li>
         </ul>
         <p class="small muted" style="margin-top: 32px">This site uses the same family at larger sizes, on a 12-column grid, for reading at a distance.</p>
       </div>
@@ -156,5 +181,7 @@
   </div>
 </footer>
 
+<script type="application/json" id="strings">{"js.passTitle":"All {n} checks pass","js.failTitle":"{failed} of {n} checks fail","js.builtAt":"Built at Material 3 {level} contrast.","js.level.standard":"standard","js.level.medium":"medium","js.level.high":"high","js.yourFile":"Your file.","js.passBody":"This theme is ready to use in the app.","js.failGenerated":"Try a darker or more saturated colour, or download it anyway and fix the failing colours by hand.","js.failUpload":"Fix the colours listed as failing, then check the file again.","js.rule.text":"Text and icons","js.rule.nonText":"Outlines and the main button","js.rule.avatar":"Avatar initials","js.groupPass":"{theme}: {rule}, all {n} pass","js.groupFail":"{theme}: {rule}, {failed} of {n} fail","js.pair":"Pair","js.needs":"Needs","js.contrast":"Contrast","js.pass":"Pass","js.fail":"Fail","js.avatar":"Avatar {i}","js.repeats":"(repeats another colour)","js.showing":"Showing {file}. Change the brand colour to go back to the generator.","js.notJson":"{file} can’t be read: it isn’t valid JSON.","js.cantRead":"{file} can’t be read: {error}","js.startFail":"The theme tool couldn’t start","js.reload":"Reload the page to try again.","js.light":"Light","js.dark":"Dark"}</script>
+<script type="application/json" id="preview-strings">{"p.myCare":"My care","p.from":"John Doe, from Demo District Hospital","p.next":"Next appointment","p.date":"Mon, Dec 21, 10:00 AM","p.hba1c":"HbA1c 7.2 %","p.labDate":"Lab result, Dec 8","p.high":"High","p.allergy":"Penicillin allergy","p.anaphylaxis":"Anaphylaxis","p.note":"Note","p.measles":"Measles vaccine","p.given":"Given Mar 2, 2026","p.done":"Done","p.viewAll":"View all results","p.continue":"Continue"}</script>
 </body>
 </html>

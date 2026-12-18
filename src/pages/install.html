@@ -1,14 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{lang}}" dir="{{dir}}">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Install and connect · Patient App</title>
-  <meta name="description" content="How to run Patient App, connect it to your FHIR server with SMART on FHIR, and host it as a static site.">
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  {{head:in.title:in.description}}
 </head>
 <body>
 {{header:install}}
@@ -16,118 +9,118 @@
 
   <section class="page-hero">
     <div class="wrap grid">
-      <h1 class="h1" style="grid-column: 1 / span 9">Install and connect</h1>
-      <p class="lead span-12">For implementers. The app is a static web build: you register it with your identity server, set a few environment variables and host the files. You don’t run a backend.</p>
+      <h1 class="h1" style="grid-column: 1 / span 9">{{t:in.h1}}</h1>
+      <p class="lead span-12">{{t:in.lead}}</p>
     </div>
   </section>
 
-  <section class="wrap" aria-label="Steps">
+  <section class="wrap" aria-label="{{attr:in.steps}}">
     <ol class="steps">
       <li>
         <div class="step-head">
-          <h2>Check your FHIR server</h2>
-          <p class="muted">What the server needs before the app can read from it.</p>
+          <h2>{{t:in.s1.t}}</h2>
+          <p class="muted">{{t:in.s1.sub}}</p>
         </div>
         <div class="step-body">
           <ul class="ruled one">
-            <li>FHIR R4 with SMART App Launch: standalone patient launch, as a public client with PKCE</li>
-            <li>Patient-scoped read access, such as <code>patient/*.read</code></li>
-            <li>CORS that allows the domain you’ll host the app on</li>
-            <li>Search by <code>patient</code> on the resources below</li>
+            <li>{{t:in.s1.l1}}</li>
+            <li>{{t:in.s1.l2}}</li>
+            <li>{{t:in.s1.l3}}</li>
+            <li>{{t:in.s1.l4}}</li>
           </ul>
           <div class="table-wrap">
             <table>
-              <thead><tr><th scope="col">Screen</th><th scope="col">Resources</th></tr></thead>
+              <thead><tr><th scope="col">{{t:in.s1.screen}}</th><th scope="col">{{t:in.s1.resources}}</th></tr></thead>
               <tbody>
-                <tr><td>My care</td><td>Appointment, MedicationRequest, ServiceRequest</td></tr>
-                <tr><td>Medical history</td><td>Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
-                <tr><td>Lab results</td><td>Observation (<code>category=laboratory</code>)</td></tr>
-                <tr><td>Imaging</td><td>DiagnosticReport (radiology categories)</td></tr>
-                <tr><td>Documents</td><td>DocumentReference</td></tr>
+                <tr><td>{{t:in.s1.r1}}</td><td dir="ltr">Appointment, MedicationRequest, ServiceRequest</td></tr>
+                <tr><td>{{t:in.s1.r2}}</td><td dir="ltr">Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
+                <tr><td>{{t:in.s1.r3}}</td><td dir="ltr">Observation (<code>category=laboratory</code>)</td></tr>
+                <tr><td>{{t:in.s1.r4}}</td><td>{{t:in.s1.r4b}}</td></tr>
+                <tr><td>{{t:in.s1.r5}}</td><td dir="ltr">DocumentReference</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="note">The app reads the server’s CapabilityStatement. If a resource isn’t supported, patients see “not available from your provider” in place of that section.</p>
+          <p class="note">{{t:in.s1.note}}</p>
         </div>
       </li>
 
       <li>
         <div class="step-head">
-          <h2>Get the code</h2>
-          <p class="muted">Node 20 or later.</p>
+          <h2>{{t:in.s2.t}}</h2>
+          <p class="muted">{{t:in.s2.sub}}</p>
         </div>
         <div class="step-body">
-<pre><code>git clone https://github.com/paulsonder/patient-app-web.git
+<pre dir="ltr"><code>git clone https://github.com/paulsonder/patient-app-web.git
 cd patient-app-web
 npm install
 npm run dev</code></pre>
-          <p>Open <code>http://localhost:5173</code> and choose Demo District Hospital to see the app with synthetic data before you connect anything.</p>
+          <p>{{t:in.s2.b}}</p>
         </div>
       </li>
 
       <li>
         <div class="step-head">
-          <h2>Register the app with your identity server</h2>
-          <p class="muted">For example Keycloak in front of Ozone HIS.</p>
+          <h2>{{t:in.s3.t}}</h2>
+          <p class="muted">{{t:in.s3.sub}}</p>
         </div>
         <div class="step-body">
           <ul class="ruled one">
-            <li>Create a public client (no secret) with PKCE, and note its client ID.</li>
-            <li>Allow the redirect URI <code>https://&lt;your-domain&gt;/callback</code>.</li>
-            <li>Grant the scopes <code>openid fhirUser launch/patient patient/*.read offline_access</code>.</li>
+            <li>{{t:in.s3.l1}}</li>
+            <li>{{t:in.s3.l2}}</li>
+            <li>{{t:in.s3.l3}}</li>
           </ul>
-          <p class="note">Preview deployments get a new URL each time, so register a fixed domain, or a wildcard if your identity server supports one.</p>
+          <p class="note">{{t:in.s3.note}}</p>
         </div>
       </li>
 
       <li>
         <div class="step-head">
-          <h2>Configure it</h2>
-          <p class="muted">Copy <code>.env.example</code> to <code>.env.local</code>, or set these in your host’s settings.</p>
+          <h2>{{t:in.s4.t}}</h2>
+          <p class="muted">{{t:in.s4.sub}}</p>
         </div>
         <div class="step-body">
           <div class="table-wrap">
             <table>
-              <thead><tr><th scope="col">Variable</th><th scope="col">What it sets</th></tr></thead>
+              <thead><tr><th scope="col">{{t:in.s4.var}}</th><th scope="col">{{t:in.s4.what}}</th></tr></thead>
               <tbody>
-                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>Your provider’s name on the sign-in screen, with <code>VITE_PROVIDER_DESCRIPTION</code> beneath it</td></tr>
-                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>Your provider’s FHIR base URL</td></tr>
-                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>The client ID from step 3. Default: <code>fhir-patient-app</code></td></tr>
-                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>SMART scopes, if you need different ones</td></tr>
-                <tr><td><code>VITE_APP_NAME</code></td><td>The app’s name on the sign-in screen. Default: Your health record</td></tr>
-                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>Shows the synthetic demo provider. Set it to <code>false</code> in real deployments.</td></tr>
+                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>{{t:in.s4.r1}}</td></tr>
+                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>{{t:in.s4.r2}}</td></tr>
+                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>{{t:in.s4.r3}}</td></tr>
+                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>{{t:in.s4.r4}}</td></tr>
+                <tr><td><code>VITE_APP_NAME</code></td><td>{{t:in.s4.r5}}</td></tr>
+                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>{{t:in.s4.r6}}</td></tr>
               </tbody>
             </table>
           </div>
-<pre><code>VITE_PROVIDER_NAME="Acme District Hospital"
+<pre dir="ltr"><code>VITE_PROVIDER_NAME="Acme District Hospital"
 VITE_PROVIDER_DESCRIPTION="Ozone HIS"
 VITE_PROVIDER_ISS=https://ozone.example.org/openmrs/ws/fhir2/R4
 VITE_PROVIDER_CLIENT_ID=patient-app
 VITE_ENABLE_DEMO=false</code></pre>
-          <p class="note">These values are compiled into the files people download, so they’re public. Never put a secret here.</p>
+          <p class="note">{{t:in.s4.note}}</p>
         </div>
       </li>
 
       <li>
         <div class="step-head">
-          <h2>Build and host it</h2>
-          <p class="muted">Any static host works.</p>
+          <h2>{{t:in.s5.t}}</h2>
+          <p class="muted">{{t:in.s5.sub}}</p>
         </div>
         <div class="step-body">
-<pre><code>npm run build    # writes the site to dist/</code></pre>
-          <p>Upload <code>dist/</code> to your host. Send every path that isn’t a file to <code>index.html</code>, so the sign-in redirect to <code>/callback</code> reaches the app.</p>
-          <p><strong>On Vercel</strong>, import the repository as a new project. The included <code>vercel.json</code> already sets the build, that redirect and security headers. Add your environment variables under Settings, then deploy.</p>
+<pre dir="ltr"><code>npm run build    # {{t:in.s5.comment}}</code></pre>
+          <p>{{t:in.s5.p1}}</p>
+          <p>{{t:in.s5.p2}}</p>
         </div>
       </li>
 
       <li>
         <div class="step-head">
-          <h2>Use your own colours</h2>
-          <p class="muted">Optional.</p>
+          <h2>{{t:in.s6.t}}</h2>
+          <p class="muted">{{t:in.s6.sub}}</p>
         </div>
         <div class="step-body">
-<pre><code>npm run theme -- "#005eb8"</code></pre>
-          <p>Builds light and dark themes from one colour and only writes them if every contrast check passes. You can also <a href="/design-system#theme">make and check a theme in your browser</a>.</p>
+<pre dir="ltr"><code>npm run theme -- "#005eb8"</code></pre>
+          <p>{{t:in.s6.b}}</p>
         </div>
       </li>
     </ol>
@@ -135,11 +128,11 @@ VITE_ENABLE_DEMO=false</code></pre>
 
   <section class="closing">
     <div class="wrap grid">
-      <p class="h1">Stuck, or connecting a new kind of server?</p>
-      <p class="lead span-12" style="margin-top: 24px">Open an issue with what you tried. The README has more detail on every step.</p>
+      <p class="h1">{{t:in.closing.t}}</p>
+      <p class="lead span-12" style="margin-top: 24px">{{t:in.closing.lead}}</p>
       <div class="actions">
-        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">Open an issue</a>
-        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">Read the README</a>
+        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">{{t:in.closing.issue}}</a>
+        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">{{t:in.closing.readme}}</a>
       </div>
     </div>
   </section>

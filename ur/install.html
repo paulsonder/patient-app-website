@@ -1,0 +1,213 @@
+<!-- Built from src/pages/install.html and src/i18n/ur.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>انسٹال اور منسلک کریں · Patient App</title>
+  <meta name="description" content="Patient App کیسے چلائیں، SMART on FHIR سے اپنے FHIR سرور سے کیسے منسلک کریں، اور اسٹیٹک سائٹ کے طور پر کیسے ہوسٹ کریں۔">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/install">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/install">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/install">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/install">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/install">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/install">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/install">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/install">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/install">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/install">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/install">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/install">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/install">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/install">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/install">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/install">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/install">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/install">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/install">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">مواد پر جائیں</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/ur/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="مرکزی مینو">
+      <a href="/ur/features" data-page="features">خصوصیات</a>
+      <a href="/ur/design-system" data-page="design-system">ڈیزائن سسٹم</a>
+      <a href="/ur/install" data-page="install" aria-current="page">انسٹال اور منسلک کریں</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">زبان: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>اردو</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/install" lang="en" hreflang="en">English</a></li><li><a href="/de/install" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/install" lang="es" hreflang="es">Español</a></li><li><a href="/fr/install" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/install" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/install" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/install" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/install" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/install" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/install" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/install" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/install" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/install" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/install" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/install" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/install" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/install" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/install" lang="ur" hreflang="ur" aria-current="true">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="گہری تھیم پر جائیں" title="گہری تھیم پر جائیں" data-to-dark="گہری تھیم پر جائیں" data-to-light="ہلکی تھیم پر جائیں"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">انسٹال اور منسلک کریں</h1>
+      <p class="lead span-12">نفاذ کرنے والوں کے لیے۔ ایپ ایک اسٹیٹک ویب بلڈ ہے: آپ اسے اپنے آئیڈنٹیٹی سرور پر رجسٹر کرتے ہیں، چند انوائرنمنٹ ویری ایبلز سیٹ کرتے ہیں اور فائلیں ہوسٹ کرتے ہیں۔ آپ کو کوئی بیک اینڈ نہیں چلانا۔</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="مراحل">
+    <ol class="steps">
+      <li>
+        <div class="step-head">
+          <h2>اپنا FHIR سرور جانچیں</h2>
+          <p class="muted">ایپ کے پڑھنے سے پہلے سرور کو کیا چاہیے۔</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>SMART App Launch کے ساتھ FHIR R4: اسٹینڈ الون پیشنٹ لانچ، PKCE کے ساتھ پبلک کلائنٹ کے طور پر</li>
+            <li>مریض تک محدود پڑھنے کی اجازت، جیسے <code>patient/*.read</code></li>
+            <li>CORS جو اس ڈومین کی اجازت دے جہاں آپ ایپ ہوسٹ کریں گے</li>
+            <li>نیچے دیے گئے ریسورسز میں <code>patient</code> سے تلاش</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">اسکرین</th><th scope="col">ریسورسز</th></tr></thead>
+              <tbody>
+                <tr><td>میری دیکھ بھال</td><td dir="ltr">Appointment, MedicationRequest, ServiceRequest</td></tr>
+                <tr><td>طبی ریکارڈ</td><td dir="ltr">Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
+                <tr><td>لیب کے نتائج</td><td dir="ltr">Observation (<code>category=laboratory</code>)</td></tr>
+                <tr><td>ایکسرے اور اسکین</td><td>DiagnosticReport (ریڈیالوجی کی اقسام)</td></tr>
+                <tr><td>دستاویزات</td><td dir="ltr">DocumentReference</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">ایپ سرور کا CapabilityStatement پڑھتی ہے۔ اگر کوئی ریسورس سپورٹ نہ ہو تو اس حصے کی جگہ مریض کو پیغام دکھتا ہے کہ یہ ان کے فراہم کنندہ سے دستیاب نہیں۔</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>کوڈ حاصل کریں</h2>
+          <p class="muted">Node 20 یا اس سے نیا۔</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>git clone https://github.com/paulsonder/patient-app-web.git
+cd patient-app-web
+npm install
+npm run dev</code></pre>
+          <p>کچھ بھی منسلک کرنے سے پہلے مصنوعی ڈیٹا کے ساتھ ایپ دیکھنے کے لیے <code>http://localhost:5173</code> کھولیں اور Demo District Hospital منتخب کریں۔</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>ایپ کو آئیڈنٹیٹی سرور پر رجسٹر کریں</h2>
+          <p class="muted">مثال کے طور پر Ozone HIS کے آگے Keycloak۔</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>PKCE کے ساتھ ایک پبلک کلائنٹ (بغیر secret) بنائیں اور اس کی client ID نوٹ کریں۔</li>
+            <li>redirect URI <code>https://&lt;your-domain&gt;/callback</code> کی اجازت دیں۔</li>
+            <li>scopes <code>openid fhirUser launch/patient patient/*.read offline_access</code> دیں۔</li>
+          </ul>
+          <p class="note">پری ویو ڈیپلائمنٹس کو ہر بار نیا URL ملتا ہے، اس لیے ایک مستقل ڈومین رجسٹر کریں، یا اگر آپ کا آئیڈنٹیٹی سرور سپورٹ کرے تو وائلڈ کارڈ۔</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>کنفیگر کریں</h2>
+          <p class="muted"><code>.env.example</code> کو <code>.env.local</code> میں کاپی کریں، یا یہ قدریں اپنے ہوسٹ کی سیٹنگز میں درج کریں۔</p>
+        </div>
+        <div class="step-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">ویری ایبل</th><th scope="col">یہ کیا طے کرتا ہے</th></tr></thead>
+              <tbody>
+                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>سائن ان اسکرین پر آپ کے فراہم کنندہ کا نام، اس کے نیچے <code>VITE_PROVIDER_DESCRIPTION</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>آپ کے فراہم کنندہ کا FHIR بیس URL</td></tr>
+                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>مرحلہ 3 سے client ID۔ ڈیفالٹ: <code>fhir-patient-app</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>SMART scopes، اگر آپ کو مختلف چاہئیں</td></tr>
+                <tr><td><code>VITE_APP_NAME</code></td><td>سائن ان اسکرین پر ایپ کا نام۔ ڈیفالٹ: Your health record</td></tr>
+                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>مصنوعی ڈیمو فراہم کنندہ دکھاتا ہے۔ اصل ڈیپلائمنٹس میں اسے <code>false</code> کریں۔</td></tr>
+              </tbody>
+            </table>
+          </div>
+<pre dir="ltr"><code>VITE_PROVIDER_NAME="Acme District Hospital"
+VITE_PROVIDER_DESCRIPTION="Ozone HIS"
+VITE_PROVIDER_ISS=https://ozone.example.org/openmrs/ws/fhir2/R4
+VITE_PROVIDER_CLIENT_ID=patient-app
+VITE_ENABLE_DEMO=false</code></pre>
+          <p class="note">یہ قدریں ان فائلوں میں شامل ہوتی ہیں جو لوگ ڈاؤن لوڈ کرتے ہیں، اس لیے یہ عوامی ہیں۔ یہاں کبھی کوئی secret نہ رکھیں۔</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>بلڈ اور ہوسٹ کریں</h2>
+          <p class="muted">کوئی بھی اسٹیٹک ہوسٹ چلے گا۔</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run build    # سائٹ کو dist/ میں لکھتا ہے</code></pre>
+          <p><code>dist/</code> اپنے ہوسٹ پر اپ لوڈ کریں۔ جو راستہ فائل نہ ہو اسے <code>index.html</code> پر بھیجیں، تاکہ سائن ان کے بعد <code>/callback</code> پر ری ڈائریکٹ ایپ تک پہنچے۔</p>
+          <p><strong>Vercel پر</strong>، ریپوزیٹری کو نئے پروجیکٹ کے طور پر امپورٹ کریں۔ ساتھ موجود <code>vercel.json</code> بلڈ، وہ ری ڈائریکٹ اور سیکیورٹی ہیڈرز پہلے سے سیٹ کرتی ہے۔ Settings میں اپنے انوائرنمنٹ ویری ایبلز شامل کریں، پھر ڈیپلائے کریں۔</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>اپنے رنگ استعمال کریں</h2>
+          <p class="muted">اختیاری۔</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run theme -- "#005eb8"</code></pre>
+          <p>ایک رنگ سے ہلکی اور گہری تھیم بناتا ہے اور صرف تب لکھتا ہے جب ہر کنٹراسٹ جانچ کامیاب ہو۔ آپ <a href="/ur/design-system#theme">اپنے براؤزر میں تھیم بنا کر جانچ</a> بھی سکتے ہیں۔</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="closing">
+    <div class="wrap grid">
+      <p class="h1">کہیں پھنس گئے، یا نئی قسم کا سرور منسلک کر رہے ہیں؟</p>
+      <p class="lead span-12" style="margin-top: 24px">جو آزمایا اس کے ساتھ ایک issue کھولیں۔ README میں ہر مرحلے کی مزید تفصیل ہے۔</p>
+      <div class="actions">
+        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">issue کھولیں</a>
+        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">README پڑھیں</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/ur/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">کسی بھی FHIR سرور کے لیے اوپن سورس مریض ایپ۔</p>
+    </div>
+    <nav aria-label="فوٹر">
+      <ul>
+        <li><a href="/ur/features">خصوصیات</a></li>
+        <li><a href="/ur/design-system">ڈیزائن سسٹم</a></li>
+        <li><a href="/ur/install">انسٹال اور منسلک کریں</a></li>
+        <li><a href="https://patient-app-web.vercel.app">لائیو ڈیمو</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub پر سورس کوڈ</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Mozilla Public License 2.0 کے تحت جاری کردہ۔</p>
+      <p style="margin-top: 12px">ڈیمو میں فرضی مریض استعمال ہوتے ہیں۔ اس سائٹ پر کوئی حقیقی صحت کا ڈیٹا نہیں دکھایا جاتا۔</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!-- Built from src/pages/design-system.html and src/i18n/ko.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>디자인 시스템 · Patient App</title>
+  <meta name="description" content="Patient App의 색과 글꼴, 그리고 한 가지 색으로 테마를 만들고 접근성을 확인하는 도구.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/design-system">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/design-system">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/design-system">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/design-system">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/design-system">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/design-system">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/design-system">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/design-system">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/design-system">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/design-system">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/design-system">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/design-system">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/design-system">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/design-system">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/design-system">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/design-system">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/design-system">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/design-system">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/design-system">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+  <script type="module" src="/assets/js/theme-tool.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="/ko/features" data-page="features">기능</a>
+      <a href="/ko/design-system" data-page="design-system" aria-current="page">디자인 시스템</a>
+      <a href="/ko/install" data-page="install">설치 및 연결</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">언어: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>한국어</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/design-system" lang="en" hreflang="en">English</a></li><li><a href="/de/design-system" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/design-system" lang="es" hreflang="es">Español</a></li><li><a href="/fr/design-system" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/design-system" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/design-system" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/design-system" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/design-system" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/design-system" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/design-system" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/design-system" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/design-system" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/design-system" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/design-system" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/design-system" lang="ko" hreflang="ko" aria-current="true">한국어</a></li><li><a href="/ar/design-system" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/design-system" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/design-system" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="어두운 테마로 전환" title="어두운 테마로 전환" data-to-dark="어두운 테마로 전환" data-to-light="밝은 테마로 전환"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">디자인 시스템</h1>
+      <p class="lead span-12">Noto Sans로 구성한 Material Design 3. 앱과 이 사이트는 같은 파일 <code>src/theme/theme.json</code>에서 색을 읽고, 모든 색 조합의 대비를 밝은 테마와 어두운 테마에서 검사합니다.</p>
+    </div>
+  </section>
+
+  <section class="section" id="theme" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="head"><h2 class="h2" id="tool-title">테마 만들기</h2></div>
+        <div class="body"><p class="lead">기관의 색을 고르세요. 도구가 Material 3의 색상 방식으로 두 테마를 만들고, 앱의 접근성 규칙으로 모든 조합을 검사한 뒤 앱에 넣을 파일을 줍니다.</p></div>
+      </div>
+
+      <div class="tool">
+        <form class="tool-controls" id="tool-form" novalidate>
+          <div class="field">
+            <label for="seed-hex">브랜드 색</label>
+            <div class="colour-input">
+              <input type="color" id="seed-picker" value="#005eb8" aria-label="브랜드 색 고르기">
+              <input class="text-input" id="seed-hex" value="#005eb8" dir="ltr" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="seed-hint">
+            </div>
+            <p class="hint" id="seed-hint" data-invalid="16진수 6자리를 입력하세요. 예: #005eb8">16진수 색상. 예: #005eb8</p>
+          </div>
+          <div class="field">
+            <span id="presets-label" style="font-weight: 600">또는 다음 중 하나로 시작하기</span>
+            <div class="presets" role="group" aria-labelledby="presets-label">
+              <button type="button" data-seed="#005eb8" style="background:#005eb8" aria-label="Patient App 파랑, #005eb8"></button>
+              <button type="button" data-seed="#00796b" style="background:#00796b" aria-label="청록, #00796b"></button>
+              <button type="button" data-seed="#2e7d32" style="background:#2e7d32" aria-label="초록, #2e7d32"></button>
+              <button type="button" data-seed="#7b1fa2" style="background:#7b1fa2" aria-label="보라, #7b1fa2"></button>
+              <button type="button" data-seed="#c62828" style="background:#c62828" aria-label="빨강, #c62828"></button>
+              <button type="button" data-seed="#e65100" style="background:#e65100" aria-label="주황, #e65100"></button>
+            </div>
+          </div>
+          <div id="verdict" class="verdict" role="status" aria-live="polite"></div>
+          <div class="actions">
+            <button type="button" class="btn btn-filled" id="download"><svg class="icon icon-download" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-313 287-506l43-43 120 120v-371h60v371l120-120 43 43-193 193ZM220-160q-24 0-42-18t-18-42v-143h60v143h520v-143h60v143q0 24-18 42t-42 18H220Z"/></svg>theme.json 내려받기</button>
+          </div>
+          <p class="small muted">앱에 <code>src/theme/theme.json</code>으로 저장한 뒤 <code>npm test</code>를 실행하세요. 앱 저장소에서 <code>npm run theme -- "<span id="cmd-seed">#005eb8</span>"</code>를 실행해도 같은 파일이 만들어집니다.</p>
+          <div class="field" style="border-top: 1px solid var(--outline-variant); padding-top: 28px">
+            <label for="upload">수정한 테마 파일 검사하기</label>
+            <input type="file" id="upload" accept=".json,application/json" class="small">
+            <p class="hint" id="upload-hint">theme.json을 고르면 미리 보고 같은 검사를 실행할 수 있습니다. 파일은 브라우저 밖으로 나가지 않습니다.</p>
+          </div>
+        </form>
+
+        <div class="tool-output">
+          <div class="previews">
+            <div><p class="preview-label">밝게</p><div class="preview" data-preview="light"></div></div>
+            <div><p class="preview-label">어둡게</p><div class="preview" data-preview="dark"></div></div>
+          </div>
+          <div>
+            <h3 class="h3" style="margin-bottom: 8px">접근성 검사</h3>
+            <p class="muted small" style="margin-bottom: 16px">WCAG 2.2 대비 기준: 글자 4.5:1, 테두리와 주 버튼 3:1, 아바타 이니셜 7:1. Material의 표준 대비에서 검사를 통과하지 못하면, 앱 스크립트와 마찬가지로 중간, 높음 단계를 차례로 시도합니다.</p>
+            <div id="checks"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="colour-title">
+    <div class="wrap">
+      <div class="grid">
+        <div class="head"><h2 class="h2" id="colour-title">색상 역할</h2></div>
+        <div class="body">
+          <p class="lead">컴포넌트는 색 값이 아니라 역할을 씁니다. 지금 앱에 적용된 값입니다.</p>
+          <div class="seg" role="group" aria-label="테마" style="margin-top: 32px">
+            <button type="button" aria-pressed="true" data-mode="light">밝게</button>
+            <button type="button" aria-pressed="false" data-mode="dark">어둡게</button>
+          </div>
+        </div>
+      </div>
+      <div class="swatches" id="swatches" dir="ltr"></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="type-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="type-title">글꼴</h2>
+        <p class="muted">Noto Sans로 구성한 Material 3 타입 스케일. 앱이 번역된 모든 문자를 지원합니다. 제목은 Medium 굵기로 카드 제목보다 위계가 높게 보이게 했습니다.</p>
+      </div>
+      <div class="body">
+        <ul class="type-specimen">
+          <li><span class="meta" dir="ltr"><b>Display small</b>36 / 44, Regular</span><span style="font-size:36px;line-height:44px">내 건강 기록</span></li>
+          <li><span class="meta" dir="ltr"><b>Headline medium</b>28 / 36, Medium</span><span style="font-size:28px;line-height:36px;font-weight:500">병력</span></li>
+          <li><span class="meta" dir="ltr"><b>Headline small</b>24 / 32, Medium</span><span style="font-size:24px;line-height:32px;font-weight:500">다음 예약</span></li>
+          <li><span class="meta" dir="ltr"><b>Title large</b>22 / 28, Medium</span><span style="font-size:22px;line-height:28px;font-weight:500">검사 결과</span></li>
+          <li><span class="meta" dir="ltr"><b>Title medium</b>16 / 24, Medium</span><span style="font-size:16px;line-height:24px;font-weight:500">메트포르민 500mg 정</span></li>
+          <li><span class="meta" dir="ltr"><b>Body large</b>16 / 24, Regular</span><span style="font-size:16px;line-height:24px">의료진과 상의하지 않고 약을 끊지 마세요.</span></li>
+          <li><span class="meta" dir="ltr"><b>Body medium</b>14 / 20, Regular</span><span style="font-size:14px;line-height:20px">5회 재처방 가능</span></li>
+          <li><span class="meta" dir="ltr"><b>Label large</b>14 / 20, Medium</span><span style="font-size:14px;line-height:20px;font-weight:500">의료진에게 요약 공유</span></li>
+          <li><span class="meta" dir="ltr"><b>Label small</b>11 / 16, Medium</span><span style="font-size:11px;line-height:16px;font-weight:500">3일 후</span></li>
+        </ul>
+        <p class="small muted" style="margin-top: 32px">이 사이트는 같은 글꼴을 더 큰 크기로, 12단 그리드에 배치해 멀리서도 읽기 쉽게 했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/ko/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">모든 FHIR 서버를 위한 오픈 소스 환자 앱.</p>
+    </div>
+    <nav aria-label="푸터">
+      <ul>
+        <li><a href="/ko/features">기능</a></li>
+        <li><a href="/ko/design-system">디자인 시스템</a></li>
+        <li><a href="/ko/install">설치 및 연결</a></li>
+        <li><a href="https://patient-app-web.vercel.app">라이브 데모</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub 소스 코드</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Mozilla Public License 2.0으로 배포됩니다.</p>
+      <p style="margin-top: 12px">데모는 가상의 환자를 사용합니다. 이 사이트에는 실제 건강 데이터가 표시되지 않습니다.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/json" id="strings">{"js.passTitle":"{n}개 검사 모두 통과","js.failTitle":"{n}개 중 {failed}개 검사 실패","js.builtAt":"Material 3 ‘{level}’ 대비 단계로 만들었습니다.","js.level.standard":"표준","js.level.medium":"중간","js.level.high":"높음","js.yourFile":"올린 파일입니다.","js.passBody":"이 테마는 앱에서 바로 쓸 수 있습니다.","js.failGenerated":"더 어둡거나 채도가 높은 색을 시도하거나, 그대로 내려받아 실패한 색을 직접 고치세요.","js.failUpload":"실패로 표시된 색을 고친 뒤 파일을 다시 검사하세요.","js.rule.text":"글자와 아이콘","js.rule.nonText":"테두리와 주 버튼","js.rule.avatar":"아바타 이니셜","js.groupPass":"{theme}: {rule}, {n}개 모두 통과","js.groupFail":"{theme}: {rule}, {n}개 중 {failed}개 실패","js.pair":"조합","js.needs":"기준","js.contrast":"대비","js.pass":"통과","js.fail":"실패","js.avatar":"아바타 {i}","js.repeats":"(다른 색과 중복)","js.showing":"{file} 파일을 보여주고 있습니다. 브랜드 색을 바꾸면 생성기로 돌아갑니다.","js.notJson":"{file} 파일을 읽을 수 없습니다: 올바른 JSON이 아닙니다.","js.cantRead":"{file} 파일을 읽을 수 없습니다: {error}","js.startFail":"테마 도구를 시작하지 못했습니다","js.reload":"페이지를 새로고침한 뒤 다시 시도하세요.","js.light":"밝게","js.dark":"어둡게"}</script>
+<script type="application/json" id="preview-strings">{"p.myCare":"내 진료","p.from":"John Doe, Demo District Hospital","p.next":"다음 예약","p.date":"12월 21일 (월) 오전 10:00","p.hba1c":"HbA1c 7.2%","p.labDate":"검사 결과, 12월 8일","p.high":"높음","p.allergy":"페니실린 알레르기","p.anaphylaxis":"아나필락시스","p.note":"참고","p.measles":"홍역 백신","p.given":"2026년 3월 2일 접종","p.done":"완료","p.viewAll":"모든 결과 보기","p.continue":"계속"}</script>
+</body>
+</html>

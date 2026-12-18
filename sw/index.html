@@ -1,0 +1,206 @@
+<!-- Built from src/pages/index.html and src/i18n/sw.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="sw" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient App: programu huria ya wagonjwa kwa seva yoyote ya FHIR</title>
+  <meta name="description" content="Wagonjwa huingia kupitia kliniki au hospitali yao na kuona rekodi yao ya afya kwenye simu au kompyuta yoyote. Hakuna cha kusakinisha, hakuna backend wala kufungwa kwa mtoa huduma mmoja.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ruka hadi maudhui</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/sw/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="Menyu kuu">
+      <a href="/sw/features" data-page="features">Vipengele</a>
+      <a href="/sw/design-system" data-page="design-system">Mfumo wa usanifu</a>
+      <a href="/sw/install" data-page="install">Sakinisha na unganisha</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">Lugha: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>Kiswahili</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/" lang="sw" hreflang="sw" aria-current="true">Kiswahili</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Badili hadi mandhari meusi" title="Badili hadi mandhari meusi" data-to-dark="Badili hadi mandhari meusi" data-to-light="Badili hadi mandhari angavu"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap grid">
+      <h1 class="display" id="hero-title">Programu ya wagonjwa kwa seva yoyote ya&nbsp;FHIR</h1>
+      <div class="hero-intro">
+        <p class="lead">Wagonjwa huingia kupitia kliniki au hospitali yao na kuona rekodi yao ya afya kwenye simu au kompyuta yoyote. Hakuna cha kusakinisha, hakuna backend, na hufungwi kwa mtoa huduma mmoja.</p>
+        <div class="actions">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Jaribu onyesho</a>
+          <a class="btn btn-outlined" href="/sw/install">Sakinisha na unganisha</a>
+        </div>
+      </div>
+      <div class="phones">
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="Skrini ya Huduma yangu: miadi ijayo pamoja na maelekezo na kuongeza kwenye kalenda, na maagizo hai ya dawa."></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-trend.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="Matokeo ya maabara ya HbA1c ya asilimia 7.2, yaliyowekwa alama juu ya kiwango, pamoja na chati ya mwenendo wa matokeo matano."></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-wallet.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="Pochi: muhtasari wa mgonjwa na kadi za chanjo za John Doe na watoto wake wawili."></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="patients-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="patients-title">Kile wagonjwa wanaona</h2>
+        <p class="muted">Rekodi yao wenyewe, kwa lugha rahisi, kutoka kwenye mifumo ambayo kliniki yao tayari inatumia.</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>Huduma yangu</h3><p>Miadi ijayo, pamoja na maelekezo na kuongeza kwenye kalenda, pamoja na maagizo hai ya dawa na rufaa.</p></li>
+          <li><h3>Historia ya afya</h3><p>Mzio, magonjwa, dawa, chanjo, matokeo ya maabara pamoja na chati za mwenendo, ripoti za picha za uchunguzi na hati.</p></li>
+          <li><h3>Kikasha</h3><p>Matokeo mapya, hati na vikumbusho vya miadi katika orodha moja.</p></li>
+          <li><h3>Ufikiaji wa familia</h3><p>Wazazi na walezi hubadilisha kati ya rekodi wanazoruhusiwa kuona.</p></li>
+          <li><h3>Pochi</h3><p>Misimbo ya kushiriki inayofungua muhtasari wa mgonjwa au historia ya chanjo kwenye kivinjari cha mhudumu wa afya, bila akaunti na bila kuhifadhi chochote mtandaoni.</p></li>
+          <li><h3>Matokeo yaliyo wazi</h3><p>Thamani za maabara zimekadiriwa kwa busara, katika muundo wa namba wa msomaji, na alama za juu na chini zimehesabiwa kutoka kwenye thamani halisi.</p></li>
+        </ul>
+        <p class="after-list"><a href="/sw/features">Ona vipengele vyote</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="languages" aria-labelledby="lang-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="lang-title">Lugha 18</h2>
+      </div>
+      <div class="body">
+        <p class="lead">Ikiwemo Kiarabu, Kiajemi na Kiurdu kutoka kulia kwenda kushoto. Lugha hizi zinawafikia wazungumzaji wengi duniani, na wanaopata shida zaidi katika lugha ya pili wanapewa kipaumbele.</p>
+      </div>
+      <ul class="lang-list" aria-label="“Rekodi yako ya afya” katika lugha nane za programu">
+        <li lang="en" dir="ltr"><span class="phrase">Your health record</span><span class="name">English</span></li>
+        <li lang="ar" dir="rtl"><span class="phrase">سجلك الصحي</span><span class="name">العربية</span></li>
+        <li lang="hi" dir="ltr"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
+        <li lang="zh" dir="ltr"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
+        <li lang="sw" dir="ltr"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
+        <li lang="bn" dir="ltr"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
+        <li lang="ru" dir="ltr"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
+        <li lang="ja" dir="ltr"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="systems-title" style="border-top: 0">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="systems-title">Kwa mifumo ya afya na wasanidi programu</h2>
+        <p class="muted">Programu tuli ya wavuti inayosoma kutoka kwenye seva ya FHIR mnayoendesha tayari.</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>Inafanya kazi na seva yoyote inayokidhi viwango</h3><p>Programu husoma capability statement ya seva na kujirekebisha kulingana na kile kila kituo kinashiriki.</p></li>
+          <li><h3>Ya kusoma tu, kwa makusudi</h3><p>Haiwezi kubadilisha rekodi za matibabu.</p></li>
+          <li><h3>Hakuna backend</h3><p>Toleo tuli la wavuti mnaloweza kuhifadhi popote kwa gharama nafuu. Hakuna seva inayohifadhi data za wagonjwa.</p></li>
+          <li><h3>Inawekwa kwa vigezo vya mazingira</h3><p>Ongeza kituo bila kubadilisha msimbo wowote.</p></li>
+        </ul>
+        <div class="standards" aria-label="Viwango na istilahi">
+          <span class="chip">HL7 FHIR R4</span><span class="chip">SMART on FHIR pamoja na PKCE</span><span class="chip">International Patient Summary</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
+        </div>
+        <figure class="screen screen-desktop"><picture><source srcset="/assets/img/app-dd-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="Programu kwenye skrini ya kompyuta, ikionyesha Huduma yangu na menyu upande wa kushoto." loading="lazy"></picture></figure>
+        <p class="after-list" style="margin-top: 32px"><a href="/sw/install">Jinsi ya kuisakinisha na kuiunganisha</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="why-title">
+    <div class="wrap grid">
+      <div class="head"><h2 class="h2" id="why-title">Kwa nini tuliijenga</h2></div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>Wagonjwa wanapata data zao</h3><p>Kutoka kwenye mifumo wanayotumia tayari, bila vituo kununua programu mpya.</p></li>
+          <li><h3>Imejengwa juu ya viwango huria</h3><p>Ili iweze kutumika tena katika nchi na kwa watoa huduma tofauti.</p></li>
+          <li><h3>Muhtasari unaosafiri</h3><p>Muhtasari unaobebeka humfuata mgonjwa kati ya vituo, hata kuvuka mipaka kupitia International Patient Summary.</p></li>
+          <li><h3>Iko tayari kwa vyeti vilivyothibitishwa</h3><p>Vyeti vya chanjo vilivyosainiwa, kama kadi ya njano ya kidijitali ya WHO au SMART Health Cards, vinaweza kuonekana kwenye Pochi pindi watoaji watakapovitoa.</p></li>
+          <li><h3>Gharama ndogo kuendesha na kunakili</h3><p>Hakuna ada za leseni, na hakuna seva zinazohifadhi data za wagonjwa.</p></li>
+          <li><h3>Chanzo huria</h3><p>Msimbo chini ya leseni ya MPL 2.0, pamoja na miundo huria ya Figma na mfumo wa usanifu uliotengenezwa kutoka kwa tokeni zilezile za msimbo.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="try-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="try-title">Ijaribu</h2>
+        <p class="muted">Fungua onyesho na uchague mmoja wa watoa huduma wawili kwenye skrini ya kuingia.</p>
+      </div>
+      <div class="body">
+        <div class="demos">
+          <div class="demo" style="background: var(--band)">
+            <h3>Demo District Hospital</h3>
+            <p class="who">John Doe na watoto wake Lily, miaka 2, na Grace, miaka 9</p>
+            <p>Familia ya kubuni yenye miadi, maagizo ya dawa, matokeo ya maabara, chanjo na hati. Data imo ndani ya programu, hivyo inafanya kazi bila mtandao na hakuna kinachotumwa popote. Ni njia ya haraka zaidi ya kuona kila kipengele.</p>
+          </div>
+          <div class="demo" style="background: var(--band)">
+            <h3>Sandbox ya SMART Health IT</h3>
+            <p class="who">Seva ya majaribio ya umma inayotumiwa na wasanidi wa FHIR</p>
+            <p>Pitia uingiaji halisi wa SMART on FHIR, chagua mgonjwa wa majaribio, na programu itasoma rekodi yake kutoka kwenye seva, kama ingefanya kwa hospitali. Wagonjwa wa majaribio wametengenezwa na kompyuta.</p>
+          </div>
+        </div>
+        <div class="actions" style="margin-top: 40px">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Fungua onyesho</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/sw/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">Programu huria ya wagonjwa kwa seva yoyote ya FHIR.</p>
+    </div>
+    <nav aria-label="Sehemu ya chini">
+      <ul>
+        <li><a href="/sw/features">Vipengele</a></li>
+        <li><a href="/sw/design-system">Mfumo wa usanifu</a></li>
+        <li><a href="/sw/install">Sakinisha na unganisha</a></li>
+        <li><a href="https://patient-app-web.vercel.app">Onyesho la moja kwa moja</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">Msimbo chanzo kwenye GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Imetolewa chini ya Mozilla Public License 2.0.</p>
+      <p style="margin-top: 12px">Onyesho linatumia wagonjwa wa kubuni. Hakuna data halisi ya afya inayoonyeshwa kwenye tovuti hii.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

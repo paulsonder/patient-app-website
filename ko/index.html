@@ -1,0 +1,206 @@
+<!-- Built from src/pages/index.html and src/i18n/ko.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient App: 모든 FHIR 서버를 위한 오픈 소스 환자 앱</title>
+  <meta name="description" content="환자는 자신의 병원이나 의원으로 로그인해 어떤 휴대폰이나 컴퓨터에서든 건강 기록을 봅니다. 설치할 것도, 백엔드도, 특정 업체에 대한 종속도 없습니다.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="/ko/features" data-page="features">기능</a>
+      <a href="/ko/design-system" data-page="design-system">디자인 시스템</a>
+      <a href="/ko/install" data-page="install">설치 및 연결</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">언어: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>한국어</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko" aria-current="true">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="어두운 테마로 전환" title="어두운 테마로 전환" data-to-dark="어두운 테마로 전환" data-to-light="밝은 테마로 전환"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap grid">
+      <h1 class="display" id="hero-title">모든 FHIR 서버를 위한 환자&nbsp;앱</h1>
+      <div class="hero-intro">
+        <p class="lead">환자는 자신의 병원이나 의원으로 로그인해 어떤 휴대폰이나 컴퓨터에서든 건강 기록을 봅니다. 설치할 것도, 백엔드도, 특정 업체에 대한 종속도 없습니다.</p>
+        <div class="actions">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">라이브 데모 체험하기</a>
+          <a class="btn btn-outlined" href="/ko/install">설치 및 연결</a>
+        </div>
+      </div>
+      <div class="phones">
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="내 진료 화면: 길 안내와 캘린더 추가가 있는 다음 예약, 그리고 유효한 처방전."></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-trend.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="범위 초과로 표시된 7.2% HbA1c 검사 결과와 다섯 번의 결과를 보여주는 추이 그래프."></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-wallet.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="지갑: John Doe와 두 자녀의 환자 요약 및 예방접종 카드."></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="patients-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="patients-title">환자가 보는 것</h2>
+        <p class="muted">병원이 이미 쓰고 있는 시스템에서 가져온 자신의 기록을 쉬운 말로.</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>내 진료</h3><p>길 안내와 캘린더 추가가 있는 다음 예약, 그리고 유효한 처방전과 의뢰서.</p></li>
+          <li><h3>병력</h3><p>알레르기, 질환, 약, 예방접종, 추이 그래프가 있는 검사 결과, 영상 검사 판독지와 문서.</p></li>
+          <li><h3>알림함</h3><p>새 검사 결과, 문서, 예약 알림을 한 목록에서.</p></li>
+          <li><h3>가족 접근</h3><p>부모와 보호자는 볼 수 있도록 허락된 기록 사이를 전환합니다.</p></li>
+          <li><h3>지갑</h3><p>의료진의 브라우저에서 환자 요약이나 예방접종 기록을 여는 공유 코드. 계정이 필요 없고 온라인에 아무것도 저장되지 않습니다.</p></li>
+          <li><h3>알기 쉬운 결과</h3><p>검사 수치는 적절히 반올림해 읽는 사람의 숫자 형식으로 보여주며, 높음·낮음 표시는 정확한 값을 기준으로 판단합니다.</p></li>
+        </ul>
+        <p class="after-list"><a href="/ko/features">모든 기능 보기</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="languages" aria-labelledby="lang-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="lang-title">18개 언어</h2>
+      </div>
+      <div class="body">
+        <p class="lead">오른쪽에서 왼쪽으로 쓰는 아랍어, 페르시아어, 우르두어를 포함합니다. 세계 대부분의 사람이 쓰는 언어를 지원하며, 제2언어로 가장 어려움을 겪는 사람들을 우선합니다.</p>
+      </div>
+      <ul class="lang-list" aria-label="앱의 8개 언어로 쓴 ‘내 건강 기록’">
+        <li lang="en" dir="ltr"><span class="phrase">Your health record</span><span class="name">English</span></li>
+        <li lang="ar" dir="rtl"><span class="phrase">سجلك الصحي</span><span class="name">العربية</span></li>
+        <li lang="hi" dir="ltr"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
+        <li lang="zh" dir="ltr"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
+        <li lang="sw" dir="ltr"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
+        <li lang="bn" dir="ltr"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
+        <li lang="ru" dir="ltr"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
+        <li lang="ja" dir="ltr"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="systems-title" style="border-top: 0">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="systems-title">의료 기관과 개발자를 위해</h2>
+        <p class="muted">이미 운영 중인 FHIR 서버에서 데이터를 읽는 정적 웹 앱입니다.</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>표준을 따르는 모든 서버와 호환</h3><p>앱은 서버의 capability statement를 읽고 각 기관이 공유하는 내용에 맞춰 동작합니다.</p></li>
+          <li><h3>설계상 읽기 전용</h3><p>진료 기록을 변경할 수 없습니다.</p></li>
+          <li><h3>백엔드 없음</h3><p>어디서나 저렴하게 호스팅할 수 있는 정적 웹 빌드. 환자 데이터를 보관하는 서버가 없습니다.</p></li>
+          <li><h3>환경 변수로 설정</h3><p>코드 변경 없이 기관을 추가하세요.</p></li>
+        </ul>
+        <div class="standards" aria-label="표준과 용어 체계">
+          <span class="chip">HL7 FHIR R4</span><span class="chip">PKCE를 사용하는 SMART on FHIR</span><span class="chip">국제 환자 요약(IPS)</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
+        </div>
+        <figure class="screen screen-desktop"><picture><source srcset="/assets/img/app-dd-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="컴퓨터 화면의 앱. 왼쪽 탐색 메뉴와 함께 내 진료를 보여줍니다." loading="lazy"></picture></figure>
+        <p class="after-list" style="margin-top: 32px"><a href="/ko/install">설치하고 연결하는 방법</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="why-title">
+    <div class="wrap grid">
+      <div class="head"><h2 class="h2" id="why-title">우리가 이 앱을 만든 이유</h2></div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>환자가 자신의 데이터를 받습니다</h3><p>이미 쓰고 있는 시스템에서. 기관이 새 소프트웨어를 살 필요가 없습니다.</p></li>
+          <li><h3>개방형 표준 기반</h3><p>그래서 여러 나라와 업체에서 다시 쓸 수 있습니다.</p></li>
+          <li><h3>함께 이동하는 요약</h3><p>휴대 가능한 요약이 기관 사이를 오가는 환자와 함께하며, 국제 환자 요약(IPS)을 통해 국경을 넘어서도 쓸 수 있습니다.</p></li>
+          <li><h3>검증 가능한 증명서에 대비</h3><p>WHO의 디지털 황색 카드나 SMART Health Cards 같은 서명된 예방접종 증명서는 발급 기관이 제공하기 시작하면 지갑에 표시될 수 있습니다.</p></li>
+          <li><h3>운영과 포크 비용이 낮음</h3><p>라이선스 비용이 없고, 환자 데이터를 보관하는 서버도 없습니다.</p></li>
+          <li><h3>오픈 소스</h3><p>MPL 2.0 라이선스의 코드, 공개된 Figma 디자인, 그리고 코드와 같은 토큰으로 생성하는 디자인 시스템.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="try-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="try-title">직접 써 보기</h2>
+        <p class="muted">라이브 데모를 열고 로그인 화면에서 두 제공처 중 하나를 고르세요.</p>
+      </div>
+      <div class="body">
+        <div class="demos">
+          <div class="demo" style="background: var(--band)">
+            <h3>Demo District Hospital</h3>
+            <p class="who">John Doe와 자녀 Lily(2세), Grace(9세)</p>
+            <p>예약, 처방전, 검사 결과, 예방접종, 문서가 있는 가상의 가족. 데이터가 앱에 내장되어 있어 오프라인으로 동작하며 아무것도 전송되지 않습니다. 모든 기능을 가장 빨리 확인하는 방법입니다.</p>
+          </div>
+          <div class="demo" style="background: var(--band)">
+            <h3>SMART Health IT 샌드박스</h3>
+            <p class="who">FHIR 개발자들이 쓰는 공개 테스트 서버</p>
+            <p>실제 SMART on FHIR 로그인을 거쳐 테스트 환자를 고르면, 앱이 병원에서처럼 서버에서 그 환자의 기록을 읽어 옵니다. 테스트 환자는 컴퓨터로 생성한 것입니다.</p>
+          </div>
+        </div>
+        <div class="actions" style="margin-top: 40px">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">라이브 데모 열기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/ko/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">모든 FHIR 서버를 위한 오픈 소스 환자 앱.</p>
+    </div>
+    <nav aria-label="푸터">
+      <ul>
+        <li><a href="/ko/features">기능</a></li>
+        <li><a href="/ko/design-system">디자인 시스템</a></li>
+        <li><a href="/ko/install">설치 및 연결</a></li>
+        <li><a href="https://patient-app-web.vercel.app">라이브 데모</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub 소스 코드</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Mozilla Public License 2.0으로 배포됩니다.</p>
+      <p style="margin-top: 12px">데모는 가상의 환자를 사용합니다. 이 사이트에는 실제 건강 데이터가 표시되지 않습니다.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

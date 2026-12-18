@@ -1,0 +1,206 @@
+<!-- Built from src/pages/index.html and src/i18n/tr.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient App: her FHIR sunucusu için açık kaynaklı bir hasta uygulaması</title>
+  <meta name="description" content="Hastalar kendi kliniği veya hastanesiyle giriş yapar ve sağlık kayıtlarını her telefonda ya da bilgisayarda görür. Kurulacak bir şey yok, backend yok, tek bir sağlayıcıya bağımlılık yok.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/tr/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="/tr/features" data-page="features">Özellikler</a>
+      <a href="/tr/design-system" data-page="design-system">Tasarım sistemi</a>
+      <a href="/tr/install" data-page="install">Kur ve bağla</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">Dil: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>Türkçe</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/" lang="tr" hreflang="tr" aria-current="true">Türkçe</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Koyu temaya geç" title="Koyu temaya geç" data-to-dark="Koyu temaya geç" data-to-light="Açık temaya geç"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap grid">
+      <h1 class="display" id="hero-title">Her FHIR sunucusu için bir hasta&nbsp;uygulaması</h1>
+      <div class="hero-intro">
+        <p class="lead">Hastalar kendi kliniği veya hastanesiyle giriş yapar ve sağlık kayıtlarını her telefonda ya da bilgisayarda görür. Kurulacak bir şey yok, backend yok, tek bir sağlayıcıya bağımlılık yok.</p>
+        <div class="actions">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Canlı demoyu deneyin</a>
+          <a class="btn btn-outlined" href="/tr/install">Kur ve bağla</a>
+        </div>
+      </div>
+      <div class="phones">
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="Bakımım ekranı: yol tarifi ve takvime ekleme ile sonraki randevu, ayrıca etkin reçeteler."></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-trend.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="Aralığın üstünde işaretlenmiş yüzde 7,2'lik bir HbA1c sonucu ve beş sonuçluk bir eğilim grafiği."></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-wallet.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="Cüzdan: John Doe ve iki çocuğu için hasta özeti ve aşı kartları."></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="patients-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="patients-title">Hastaların gördükleri</h2>
+        <p class="muted">Kendi kayıtları, anlaşılır bir dille, kliniklerinin zaten kullandığı sistemlerden.</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>Bakımım</h3><p>Yol tarifi ve takvime ekleme ile sonraki randevu, ayrıca etkin reçeteler ve sevkler.</p></li>
+          <li><h3>Tıbbi geçmiş</h3><p>Alerjiler, hastalıklar, ilaçlar, aşılar, eğilim grafikleriyle laboratuvar sonuçları, görüntüleme raporları ve belgeler.</p></li>
+          <li><h3>Gelen kutusu</h3><p>Yeni sonuçlar, belgeler ve randevu hatırlatmaları tek bir listede.</p></li>
+          <li><h3>Aile erişimi</h3><p>Ebeveynler ve bakım verenler, görmelerine izin verilen kayıtlar arasında geçiş yapar.</p></li>
+          <li><h3>Cüzdan</h3><p>Hasta özetini veya aşı geçmişini bir sağlık çalışanının tarayıcısında açan paylaşım kodları; hesap gerekmez, çevrimiçi hiçbir şey saklanmaz.</p></li>
+          <li><h3>Anlaşılır sonuçlar</h3><p>Laboratuvar değerleri mantıklı biçimde yuvarlanır, okuyucunun sayı biçiminde gösterilir; yüksek ve düşük işaretleri kesin değerden hesaplanır.</p></li>
+        </ul>
+        <p class="after-list"><a href="/tr/features">Tüm özellikleri görün</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="languages" aria-labelledby="lang-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="lang-title">18 dil</h2>
+      </div>
+      <div class="body">
+        <p class="lead">Sağdan sola yazılan Arapça, Farsça ve Urduca dahil. Bu diller dünyadaki konuşanların çoğuna ulaşır ve ikinci bir dilde en çok zorlananlara öncelik verir.</p>
+      </div>
+      <ul class="lang-list" aria-label="Uygulamanın sekiz dilinde “Sağlık kaydınız”">
+        <li lang="en" dir="ltr"><span class="phrase">Your health record</span><span class="name">English</span></li>
+        <li lang="ar" dir="rtl"><span class="phrase">سجلك الصحي</span><span class="name">العربية</span></li>
+        <li lang="hi" dir="ltr"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
+        <li lang="zh" dir="ltr"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
+        <li lang="sw" dir="ltr"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
+        <li lang="bn" dir="ltr"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
+        <li lang="ru" dir="ltr"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
+        <li lang="ja" dir="ltr"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="systems-title" style="border-top: 0">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="systems-title">Sağlık sistemleri ve geliştiriciler için</h2>
+        <p class="muted">Zaten çalıştırdığınız FHIR sunucusundan veri okuyan statik bir web uygulaması.</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>Uyumlu her sunucuyla çalışır</h3><p>Uygulama, sunucunun capability statement'ını okur ve her kurumun paylaştığına göre uyum sağlar.</p></li>
+          <li><h3>Tasarımı gereği yalnızca okur</h3><p>Klinik kayıtları değiştiremez.</p></li>
+          <li><h3>Backend yok</h3><p>Her yerde düşük maliyetle barındırabileceğiniz statik bir web derlemesi. Hiçbir sunucu hasta verisi tutmaz.</p></li>
+          <li><h3>Ortam değişkenleriyle yapılandırılır</h3><p>Kod değiştirmeden yeni bir kurum ekleyin.</p></li>
+        </ul>
+        <div class="standards" aria-label="Standartlar ve terminolojiler">
+          <span class="chip">HL7 FHIR R4</span><span class="chip">PKCE ile SMART on FHIR</span><span class="chip">International Patient Summary</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
+        </div>
+        <figure class="screen screen-desktop"><picture><source srcset="/assets/img/app-dd-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="Uygulama bir bilgisayar ekranında, solda gezinme menüsüyle Bakımım ekranını gösteriyor." loading="lazy"></picture></figure>
+        <p class="after-list" style="margin-top: 32px"><a href="/tr/install">Nasıl kurulur ve bağlanır</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="why-title">
+    <div class="wrap grid">
+      <div class="head"><h2 class="h2" id="why-title">Neden geliştirdik</h2></div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>Hastalar kendi verilerine ulaşır</h3><p>Zaten kullandıkları sistemlerden, kurumlar yeni yazılım satın almadan.</p></li>
+          <li><h3>Açık standartlar üzerine kurulu</h3><p>Böylece farklı ülkelerde ve sağlayıcılarda yeniden kullanılabilir.</p></li>
+          <li><h3>Hastayla birlikte giden özetler</h3><p>Taşınabilir özetler hastayı kurumlar arasında, International Patient Summary sayesinde sınır ötesinde de takip eder.</p></li>
+          <li><h3>Doğrulanmış belgelere hazır</h3><p>DSÖ'nün dijital sarı kartı veya SMART Health Cards gibi imzalı aşı sertifikaları, düzenleyenler sunduğunda Cüzdan'da görünebilir.</p></li>
+          <li><h3>Çalıştırması ve fork'laması ucuz</h3><p>Lisans ücreti yok ve hasta verisi tutan sunucu yok.</p></li>
+          <li><h3>Açık kaynak</h3><p>MPL 2.0 lisanslı kod; açık Figma tasarımları ve kodla aynı token'lardan üretilen bir tasarım sistemi.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="try-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="try-title">Deneyin</h2>
+        <p class="muted">Canlı demoyu açın ve giriş ekranında iki sağlayıcıdan birini seçin.</p>
+      </div>
+      <div class="body">
+        <div class="demos">
+          <div class="demo" style="background: var(--band)">
+            <h3>Demo District Hospital</h3>
+            <p class="who">John Doe ve çocukları Lily (2) ile Grace (9)</p>
+            <p>Randevuları, reçeteleri, laboratuvar sonuçları, aşıları ve belgeleri olan kurgusal bir aile. Veriler uygulamanın içinde olduğundan çevrimdışı çalışır ve hiçbir yere bir şey gönderilmez. Tüm özellikleri görmenin en hızlı yolu.</p>
+          </div>
+          <div class="demo" style="background: var(--band)">
+            <h3>SMART Health IT sandbox</h3>
+            <p class="who">FHIR geliştiricilerinin kullandığı herkese açık bir test sunucusu</p>
+            <p>Gerçek bir SMART on FHIR girişinden geçin, bir test hastası seçin; uygulama, bir hastaneden okuyacağı gibi o hastanın kaydını sunucudan okur. Test hastaları bilgisayar tarafından üretilmiştir.</p>
+          </div>
+        </div>
+        <div class="actions" style="margin-top: 40px">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Canlı demoyu aç</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/tr/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">Her FHIR sunucusu için açık kaynaklı bir hasta uygulaması.</p>
+    </div>
+    <nav aria-label="Alt bilgi">
+      <ul>
+        <li><a href="/tr/features">Özellikler</a></li>
+        <li><a href="/tr/design-system">Tasarım sistemi</a></li>
+        <li><a href="/tr/install">Kur ve bağla</a></li>
+        <li><a href="https://patient-app-web.vercel.app">Canlı demo</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub'daki kaynak kod</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Mozilla Public License 2.0 ile yayımlanmıştır.</p>
+      <p style="margin-top: 12px">Demo, kurgusal hastalar kullanır. Bu sitede gerçek sağlık verisi gösterilmez.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

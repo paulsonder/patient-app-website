@@ -61,7 +61,7 @@ function checkTheme(rules, themes, avatars) {
     avatars[t].forEach(([bg, fg], i) => {
       const ratio = contrast(fg, bg);
       const clash = bgs.indexOf(bg) !== i || distinctFrom.some((r) => roles[r] === bg);
-      out.push({ theme: t, rule: "avatar", fg, bg, label: `Avatar ${i + 1}${clash ? " (repeats another colour)" : ""}`, ratio, minimum, pass: ratio >= minimum && !clash });
+      out.push({ theme: t, rule: "avatar", fg, bg, index: i + 1, clash, label: `Avatar ${i + 1}${clash ? " (repeats another colour)" : ""}`, ratio, minimum, pass: ratio >= minimum && !clash });
     });
   }
   return out;
@@ -112,23 +112,26 @@ function generateFile(seedHex, current, rules) {
 // --- Rendering -----------------------------------------------------------------------------------------
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const ruleNames = { text: "Text and icons", nonText: "Outlines and the main button", avatar: "Avatar initials" };
+// Interface text comes from the page, in the page's language (see src/i18n/*.json, keys js.* and p.*).
+const readJson = (id) => { try { return JSON.parse(document.getElementById(id)?.textContent || "{}"); } catch { return {}; } };
+const S = typeof document !== "undefined" ? { ...readJson("strings"), ...readJson("preview-strings") } : {};
+const T = (key, vars = {}) => (S[key] ?? key).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`);
 
 function renderPreview(el, roles, avatars) {
   for (const n of roleNames) el.style.setProperty(`--p-${n}`, roles[n]);
   const av = avatars.slice(0, 3).map(([bg, fg], i) => `<i style="background:${bg};color:${fg}">${["JD", "LD", "GD"][i]}</i>`).join("");
   el.innerHTML = `
-    <div class="p-title">My care</div>
-    <div class="p-sub">John Doe, from Demo District Hospital</div>
-    <div class="p-appt"><b>Next appointment</b><span>Mon, Dec 21, 10:00 AM</span></div>
+    <div class="p-title">${esc(T("p.myCare"))}</div>
+    <div class="p-sub">${esc(T("p.from"))}</div>
+    <div class="p-appt"><b>${esc(T("p.next"))}</b><span>${esc(T("p.date"))}</span></div>
     <div class="p-card">
-      <div class="p-row"><span>HbA1c 7.2 %<small>Lab result, Dec 8</small></span><span class="p-chip p-high">High</span></div>
-      <div class="p-row"><span>Penicillin allergy<small>Anaphylaxis</small></span><span class="p-chip p-note">Note</span></div>
-      <div class="p-row"><span>Measles vaccine<small>Given Mar 2, 2026</small></span><span class="p-chip p-ok">Done</span></div>
+      <div class="p-row"><span>${esc(T("p.hba1c"))}<small>${esc(T("p.labDate"))}</small></span><span class="p-chip p-high">${esc(T("p.high"))}</span></div>
+      <div class="p-row"><span>${esc(T("p.allergy"))}<small>${esc(T("p.anaphylaxis"))}</small></span><span class="p-chip p-note">${esc(T("p.note"))}</span></div>
+      <div class="p-row"><span>${esc(T("p.measles"))}<small>${esc(T("p.given"))}</small></span><span class="p-chip p-ok">${esc(T("p.done"))}</span></div>
     </div>
     <div class="p-avatars" aria-hidden="true">${av}</div>
-    <span class="p-link">View all results</span>
-    <span class="p-btn">Continue</span>`;
+    <span class="p-link">${esc(T("p.viewAll"))}</span>
+    <span class="p-btn">${esc(T("p.continue"))}</span>`;
 }
 
 function renderChecks(el, checks) {
@@ -139,14 +142,15 @@ function renderChecks(el, checks) {
   }
   el.innerHTML = groups.map(({ t, r, items }) => {
     const failed = items.filter((c) => !c.pass).length;
+    const vars = { theme: T(t === "light" ? "js.light" : "js.dark"), rule: T(`js.rule.${r}`), n: items.length, failed };
     return `<details class="checks"${failed ? " open" : ""}>
-      <summary>${t === "light" ? "Light" : "Dark"}: ${ruleNames[r]}, ${failed ? `${failed} of ${items.length} fail` : `all ${items.length} pass`}</summary>
+      <summary>${esc(T(failed ? "js.groupFail" : "js.groupPass", vars))}</summary>
       <div class="table-wrap"><table class="check-table">
-        <thead><tr><th scope="col">Pair</th><th scope="col">Needs</th><th scope="col">Contrast</th></tr></thead>
+        <thead><tr><th scope="col">${esc(T("js.pair"))}</th><th scope="col">${esc(T("js.needs"))}</th><th scope="col">${esc(T("js.contrast"))}</th></tr></thead>
         <tbody>${items.map((c) => `<tr>
-          <td><span class="pair" style="background:${c.bg};color:${c.fg}" aria-hidden="true">Aa</span>${esc(c.label)}</td>
-          <td>${c.minimum}:1</td>
-          <td><span class="tag ${c.pass ? "ok" : "bad"}">${c.ratio.toFixed(2)}:1 ${c.pass ? "Pass" : "Fail"}</span></td>
+          <td><span class="pair" style="background:${c.bg};color:${c.fg}" aria-hidden="true">Aa</span><span dir="ltr">${esc(c.rule === "avatar" ? T("js.avatar", { i: c.index }) + (c.clash ? ` ${T("js.repeats")}` : "") : c.label)}</span></td>
+          <td dir="ltr">${c.minimum}:1</td>
+          <td><span class="tag ${c.pass ? "ok" : "bad"}"><span dir="ltr">${c.ratio.toFixed(2)}:1</span> ${esc(T(c.pass ? "js.pass" : "js.fail"))}</span></td>
         </tr>`).join("")}</tbody>
       </table></div>
     </details>`;
@@ -157,10 +161,10 @@ function renderVerdict(checks, levelName, source) {
   const failed = checks.filter((c) => !c.pass).length;
   const v = $("#verdict");
   v.className = `verdict ${failed ? "fail" : "pass"}`;
-  const where = source === "upload" ? "Your file" : `Built at Material 3 ${levelName} contrast`;
-  v.innerHTML = failed
-    ? `<strong>${failed} of ${checks.length} checks fail</strong><span>${where}. ${source === "upload" ? "Fix the colours listed as failing, then check the file again." : "Try a darker or more saturated colour, or download it anyway and fix the failing colours by hand."}</span>`
-    : `<strong>All ${checks.length} checks pass</strong><span>${where}. This theme is ready to use in the app.</span>`;
+  const where = source === "upload" ? T("js.yourFile") : T("js.builtAt", { level: T(`js.level.${levelName}`) });
+  const title = failed ? T("js.failTitle", { failed, n: checks.length }) : T("js.passTitle", { n: checks.length });
+  const body = failed ? T(source === "upload" ? "js.failUpload" : "js.failGenerated") : T("js.passBody");
+  v.innerHTML = `<strong>${esc(title)}</strong><span>${esc(where)} ${esc(body)}</span>`;
 }
 
 const swatchPairs = [
@@ -191,6 +195,8 @@ async function main() {
 
   // Generator
   let latest = null;
+  const hint = $("#seed-hint").textContent;
+  const hintInvalid = $("#seed-hint").dataset.invalid || hint;
   const show = (themes, avatars, checks, levelName, source) => {
     renderPreview($('[data-preview="light"]'), themes.light, avatars.light);
     renderPreview($('[data-preview="dark"]'), themes.dark, avatars.dark);
@@ -199,10 +205,10 @@ async function main() {
   };
   const generate = (raw) => {
     const hexIn = $("#seed-hex");
-    if (!HEX.test(raw.trim())) { hexIn.setAttribute("aria-invalid", "true"); $("#seed-hint").textContent = "Enter 6 hex digits, such as #005eb8."; return; }
+    if (!HEX.test(raw.trim())) { hexIn.setAttribute("aria-invalid", "true"); $("#seed-hint").textContent = hintInvalid; return; }
     const seed = `#${raw.trim().replace("#", "").toLowerCase()}`;
     hexIn.removeAttribute("aria-invalid");
-    $("#seed-hint").textContent = "A hex colour, such as #005eb8.";
+    $("#seed-hint").textContent = hint;
     $("#seed-picker").value = seed;
     $("#cmd-seed").textContent = seed;
     document.querySelectorAll(".presets button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.seed === seed)));
@@ -235,10 +241,10 @@ async function main() {
       latest = null;
       $("#download").disabled = true;
       document.querySelectorAll(".presets button").forEach((b) => b.setAttribute("aria-pressed", "false"));
-      $("#upload-hint").textContent = `Showing ${f.name}. Change the brand colour to go back to the generator.`;
+      $("#upload-hint").textContent = T("js.showing", { file: f.name });
       show(t.themes, t.avatars, checks, "", "upload");
     } catch (err) {
-      $("#upload-hint").textContent = `${f.name} can’t be read: ${err instanceof SyntaxError ? "it isn’t valid JSON." : err.message}`;
+      $("#upload-hint").textContent = err instanceof SyntaxError ? T("js.notJson", { file: f.name }) : T("js.cantRead", { file: f.name, error: err.message });
     }
   });
 
@@ -248,7 +254,7 @@ async function main() {
 if (typeof document !== "undefined") {
   main().catch((err) => {
     $("#verdict").className = "verdict fail";
-    $("#verdict").innerHTML = `<strong>The theme tool couldn’t start</strong><span>${esc(err.message)}. Reload the page to try again.</span>`;
+    $("#verdict").innerHTML = `<strong>${esc(T("js.startFail"))}</strong><span>${esc(err.message)}. ${esc(T("js.reload"))}</span>`;
   });
 }
 
