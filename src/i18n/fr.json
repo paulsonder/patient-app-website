@@ -123,7 +123,7 @@
   "f.stack.t": "Technologies",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query et Vite.",
   "f.design.t": "Design ouvert",
-  "f.design.b": "Des maquettes Figma et un <a href=\"{{base}}/design-system\">système de design</a> vivant, générés à partir des mêmes tokens que le code.",
+  "f.design.b": "Un design neutre, intuitif et accessible. Consultez le <a href=\"{{base}}/design-system\">design system</a> vivant, généré à partir des mêmes tokens que le code.",
   "f.source.t": "Open source",
   "f.source.b": "Licence MPL 2.0. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">Lire le code sur GitHub</a>.",
   "features.closing": "Découvrez-la avec une famille fictive, ou connectez votre propre serveur.",

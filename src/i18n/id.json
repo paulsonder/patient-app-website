@@ -123,7 +123,7 @@
   "f.stack.t": "Teknologi",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query, dan Vite.",
   "f.design.t": "Desain terbuka",
-  "f.design.b": "Desain Figma dan <a href=\"{{base}}/design-system\">sistem desain</a> langsung yang dibuat dari token yang sama dengan kodenya.",
+  "f.design.b": "Desain yang netral, intuitif, dan mudah diakses. Lihat <a href=\"{{base}}/design-system\">sistem desain</a> langsung yang dibuat dari token yang sama dengan kodenya.",
   "f.source.t": "Sumber terbuka",
   "f.source.b": "Lisensi MPL 2.0. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">Baca kodenya di GitHub</a>.",
   "features.closing": "Lihat dengan keluarga rekaan, atau hubungkan server Anda sendiri.",

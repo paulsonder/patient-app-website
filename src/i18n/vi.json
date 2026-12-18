@@ -123,7 +123,7 @@
   "f.stack.t": "Công nghệ",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query và Vite.",
   "f.design.t": "Thiết kế mở",
-  "f.design.b": "Thiết kế Figma và <a href=\"{{base}}/design-system\">hệ thống thiết kế</a> trực tuyến, được tạo từ cùng bộ token với mã.",
+  "f.design.b": "Thiết kế trung tính, trực quan và dễ tiếp cận. Xem <a href=\"{{base}}/design-system\">hệ thống thiết kế</a> trực tiếp, được tạo từ cùng bộ token với mã nguồn.",
   "f.source.t": "Mã nguồn mở",
   "f.source.b": "Giấy phép MPL 2.0. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">Đọc mã trên GitHub</a>.",
   "features.closing": "Xem thử với một gia đình hư cấu, hoặc kết nối máy chủ của bạn.",

@@ -123,7 +123,7 @@
   "f.stack.t": "Teknolojia",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query na Vite.",
   "f.design.t": "Usanifu huria",
-  "f.design.b": "Miundo ya Figma na <a href=\"{{base}}/design-system\">mfumo wa usanifu</a> hai uliotengenezwa kutoka kwa tokeni zilezile za msimbo.",
+  "f.design.b": "Muundo usioegemea upande wowote, rahisi kueleweka na unaofikika kwa wote. Tazama <a href=\"{{base}}/design-system\">mfumo wa muundo</a> hai unaotengenezwa kutoka tokeni zilezile za msimbo.",
   "f.source.t": "Chanzo huria",
   "f.source.b": "Leseni ya MPL 2.0. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">Soma msimbo kwenye GitHub</a>.",
   "features.closing": "Ione kwa familia ya kubuni, au unganisha seva yako mwenyewe.",
