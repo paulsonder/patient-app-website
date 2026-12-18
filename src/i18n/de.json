@@ -132,7 +132,7 @@
   "ds.title": "Designsystem · Patient App",
   "ds.description": "Farben und Schrift von Patient App und ein Werkzeug, mit dem Sie aus einer Farbe ein eigenes Design erstellen und auf Barrierefreiheit prüfen.",
   "ds.h1": "Designsystem",
-  "ds.lead": "Material Design 3 in Noto Sans. Die App und diese Website lesen ihre Farben aus derselben Datei, <code>src/theme/theme.json</code>, und jede Farbkombination wird im hellen und dunklen Design auf Kontrast geprüft.",
+  "ds.lead": "Basierend auf Material Design 3, gesetzt in Noto Sans, mit jeder Farbkombination im hellen und dunklen Design auf Kontrast geprüft.",
   "ds.tool.title": "Ein Design erstellen",
   "ds.tool.lead": "Wählen Sie die Farbe Ihrer Organisation. Das Werkzeug erstellt beide Designs mit der Farbmethode von Material 3, prüft jede Kombination gegen die Barrierefreiheitsregeln der App und gibt Ihnen eine Datei für die App.",
   "ds.tool.colour": "Markenfarbe",
