@@ -262,5 +262,6 @@
   "in.closing.t": "行き詰まったとき、新しい種類のサーバーにつなぐときは",
   "in.closing.lead": "試したことを書いて issue を作成してください。README に各手順の詳細があります。",
   "in.closing.issue": "issue を作成",
-  "in.closing.readme": "README を読む"
+  "in.closing.readme": "README を読む",
+  "a11y.newTab": "新しいタブで開きます"
 }

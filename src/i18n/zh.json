@@ -262,5 +262,6 @@
   "in.closing.t": "遇到问题，或在连接一种新的服务器？",
   "in.closing.lead": "提交一个 issue，说明您尝试过的步骤。README 对每一步都有更详细的说明。",
   "in.closing.issue": "提交 issue",
-  "in.closing.readme": "阅读 README"
+  "in.closing.readme": "阅读 README",
+  "a11y.newTab": "在新标签页中打开"
 }

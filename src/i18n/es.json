@@ -262,5 +262,6 @@
   "in.closing.t": "¿Atascado, o conectando un nuevo tipo de servidor?",
   "in.closing.lead": "Abre una incidencia explicando lo que has probado. El README detalla cada paso.",
   "in.closing.issue": "Abrir una incidencia",
-  "in.closing.readme": "Leer el README"
+  "in.closing.readme": "Leer el README",
+  "a11y.newTab": "se abre en una pestaña nueva"
 }

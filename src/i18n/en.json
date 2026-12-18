@@ -262,5 +262,6 @@
   "in.closing.issue": "Open an issue",
   "in.closing.readme": "Read the README",
   "js.light": "Light",
-  "js.dark": "Dark"
+  "js.dark": "Dark",
+  "a11y.newTab": "opens in a new tab"
 }

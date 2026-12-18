@@ -73,7 +73,10 @@ for (const lang of languages) {
       .replace(/\{\{icon:([\w_]+)\}\}/g, (_, name) => icon(name))
       .replace(/\{\{base\}\}/g, base)
       .replace("{{lang}}", lang.tag)
-      .replace("{{dir}}", lang.dir ?? "ltr");
+      .replace("{{dir}}", lang.dir ?? "ltr")
+      // Links to the demo and GitHub open in a new tab, with a note for screen readers.
+      .replace(/<a ([^>]*href="https:\/\/(?:github\.com|patient-app-web\.vercel\.app)[^"]*"[^>]*)>([\s\S]*?)<\/a>/g, (whole, attrs, text) =>
+        /target=/.test(attrs) ? whole : `<a ${attrs} target="_blank" rel="noopener">${text}<span class="visually-hidden"> (${t("a11y.newTab")})</span></a>`);
     const leftover = html.match(/\{\{[^}]+\}\}/);
     if (leftover) throw new Error(`${lang.code}/${file}: unfilled placeholder ${leftover[0]}`);
     writeFileSync(`${root}${base ? `${lang.code}/` : ""}${file}`, `<!-- Built from src/pages/${file} and src/i18n/${lang.code}.json by scripts/build.mjs. Edit those, then run npm run build. -->\n${html}`);

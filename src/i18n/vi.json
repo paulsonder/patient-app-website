@@ -262,5 +262,6 @@
   "in.closing.t": "Bị vướng, hay đang kết nối một loại máy chủ mới?",
   "in.closing.lead": "Mở một issue và mô tả những gì bạn đã thử. README giải thích chi tiết từng bước.",
   "in.closing.issue": "Mở issue",
-  "in.closing.readme": "Đọc README"
+  "in.closing.readme": "Đọc README",
+  "a11y.newTab": "mở trong thẻ mới"
 }

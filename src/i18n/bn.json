@@ -262,5 +262,6 @@
   "in.closing.t": "আটকে গেছেন, নাকি নতুন ধরনের সার্ভার যুক্ত করছেন?",
   "in.closing.lead": "যা চেষ্টা করেছেন তা লিখে একটি issue খুলুন। README-তে প্রতিটি ধাপ আরও বিস্তারিত আছে।",
   "in.closing.issue": "issue খুলুন",
-  "in.closing.readme": "README পড়ুন"
+  "in.closing.readme": "README পড়ুন",
+  "a11y.newTab": "নতুন ট্যাবে খোলে"
 }

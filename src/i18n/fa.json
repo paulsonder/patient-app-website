@@ -262,5 +262,6 @@
   "in.closing.t": "گیر کرده‌اید، یا نوع تازه‌ای از سرور را وصل می‌کنید؟",
   "in.closing.lead": "یک issue باز کنید و بنویسید چه چیزهایی را امتحان کرده‌اید. README هر گام را با جزئیات بیشتر توضیح می‌دهد.",
   "in.closing.issue": "باز کردن issue",
-  "in.closing.readme": "خواندن README"
+  "in.closing.readme": "خواندن README",
+  "a11y.newTab": "در زبانه‌ای تازه باز می‌شود"
 }

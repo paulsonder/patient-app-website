@@ -262,5 +262,6 @@
   "in.closing.t": "Buntu, atau menghubungkan jenis server baru?",
   "in.closing.lead": "Buka issue dan ceritakan apa yang sudah Anda coba. README menjelaskan setiap langkah lebih rinci.",
   "in.closing.issue": "Buka issue",
-  "in.closing.readme": "Baca README"
+  "in.closing.readme": "Baca README",
+  "a11y.newTab": "terbuka di tab baru"
 }

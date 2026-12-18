@@ -262,5 +262,6 @@
   "in.closing.t": "Hängen geblieben oder eine neue Art Server angebunden?",
   "in.closing.lead": "Eröffnen Sie ein Issue mit dem, was Sie versucht haben. Die README beschreibt jeden Schritt genauer.",
   "in.closing.issue": "Issue eröffnen",
-  "in.closing.readme": "README lesen"
+  "in.closing.readme": "README lesen",
+  "a11y.newTab": "öffnet in einem neuen Tab"
 }

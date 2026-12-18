@@ -262,5 +262,6 @@
   "in.closing.t": "Umekwama, au unaunganisha aina mpya ya seva?",
   "in.closing.lead": "Fungua issue ukieleza ulichojaribu. README inaeleza kila hatua kwa undani zaidi.",
   "in.closing.issue": "Fungua issue",
-  "in.closing.readme": "Soma README"
+  "in.closing.readme": "Soma README",
+  "a11y.newTab": "hufunguka kwenye kichupo kipya"
 }
