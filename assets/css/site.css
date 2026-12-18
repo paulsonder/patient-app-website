@@ -84,7 +84,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* Type ------------------------------------------------------------------- */
-.display { font-size: var(--t-display); line-height: .94; font-weight: 700; letter-spacing: -.04em; text-wrap: balance; }
+.display { font-size: var(--t-display); line-height: 1.04; font-weight: 700; letter-spacing: -.04em; text-wrap: balance; }
 .h1 { font-size: var(--t-h1); line-height: .98; font-weight: 700; letter-spacing: -.035em; text-wrap: balance; }
 .h2 { font-size: var(--t-h2); line-height: 1.04; font-weight: 700; letter-spacing: -.025em; text-wrap: balance; }
 .h3 { font-size: var(--t-h3); line-height: 1.25; font-weight: 600; letter-spacing: -.01em; }
