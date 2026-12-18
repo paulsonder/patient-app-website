@@ -263,5 +263,7 @@
   "in.closing.lead": "যা চেষ্টা করেছেন তা লিখে একটি issue খুলুন। README-তে প্রতিটি ধাপ আরও বিস্তারিত আছে।",
   "in.closing.issue": "issue খুলুন",
   "in.closing.readme": "README পড়ুন",
-  "a11y.newTab": "নতুন ট্যাবে খোলে"
+  "a11y.newTab": "নতুন ট্যাবে খোলে",
+  "js.enterValid": "প্রিভিউ ও ডাউনলোড হালনাগাদ করতে ৬ অঙ্কের hex রং লিখুন।",
+  "js.primaryNote": "অ্যাপে প্রধান রং: লাইটে {light}, ডার্কে {dark}।"
 }

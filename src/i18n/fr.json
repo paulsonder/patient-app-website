@@ -263,5 +263,7 @@
   "in.closing.lead": "Ouvrez une issue en décrivant ce que vous avez essayé. Le README détaille chaque étape.",
   "in.closing.issue": "Ouvrir une issue",
   "in.closing.readme": "Lire le README",
-  "a11y.newTab": "s’ouvre dans un nouvel onglet"
+  "a11y.newTab": "s’ouvre dans un nouvel onglet",
+  "js.enterValid": "Saisissez une couleur hexadécimale à 6 chiffres pour mettre à jour l’aperçu et le téléchargement.",
+  "js.primaryNote": "Couleur principale dans l’application : {light} en clair, {dark} en sombre."
 }

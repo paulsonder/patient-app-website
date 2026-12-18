@@ -263,5 +263,7 @@
   "in.closing.lead": "試したことを書いて issue を作成してください。README に各手順の詳細があります。",
   "in.closing.issue": "issue を作成",
   "in.closing.readme": "README を読む",
-  "a11y.newTab": "新しいタブで開きます"
+  "a11y.newTab": "新しいタブで開きます",
+  "js.enterValid": "プレビューとダウンロードを更新するには、6 桁の16 進数カラーを入力してください。",
+  "js.primaryNote": "アプリのメインカラー：ライト {light}、ダーク {dark}。"
 }

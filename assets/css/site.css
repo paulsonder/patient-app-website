@@ -390,3 +390,8 @@ body, .btn, .seg button, .text-input:not([id="seed-hex"]) { font-family: var(--f
 [dir="rtl"] .lang-menu[open] summary .icon-keyboard_arrow_down { transform: rotate(180deg); }
 pre, code { direction: ltr; unicode-bidi: isolate; }
 picture { display: block; }
+.verdict.pending { background: var(--surface-container-high); color: var(--on-surface-variant); }
+.verdict .primary-note { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; font-size: var(--t-small); }
+.mini-swatch { display: inline-block; width: 16px; height: 16px; border-radius: 4px; outline: 1px solid color-mix(in srgb, currentColor 35%, transparent); vertical-align: -3px; }
+.text-input[aria-invalid="true"], .text-input[aria-invalid="true"]:focus { border-color: var(--error); outline-color: var(--error); }
+.field:has(.text-input[aria-invalid="true"]) .hint { color: var(--error); font-weight: 500; }

@@ -263,5 +263,7 @@
   "in.closing.lead": "Abre una incidencia explicando lo que has probado. El README detalla cada paso.",
   "in.closing.issue": "Abrir una incidencia",
   "in.closing.readme": "Leer el README",
-  "a11y.newTab": "se abre en una pestaña nueva"
+  "a11y.newTab": "se abre en una pestaña nueva",
+  "js.enterValid": "Escribe un color hexadecimal de 6 dígitos para actualizar la vista previa y la descarga.",
+  "js.primaryNote": "Color principal en la app: {light} en claro, {dark} en oscuro."
 }

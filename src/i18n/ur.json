@@ -263,5 +263,7 @@
   "in.closing.lead": "جو آزمایا اس کے ساتھ ایک issue کھولیں۔ README میں ہر مرحلے کی مزید تفصیل ہے۔",
   "in.closing.issue": "issue کھولیں",
   "in.closing.readme": "README پڑھیں",
-  "a11y.newTab": "نئے ٹیب میں کھلتا ہے"
+  "a11y.newTab": "نئے ٹیب میں کھلتا ہے",
+  "js.enterValid": "پری ویو اور ڈاؤن لوڈ اپ ڈیٹ کرنے کے لیے 6 ہندسوں کا hex رنگ لکھیں۔",
+  "js.primaryNote": "ایپ میں مرکزی رنگ: ہلکی میں {light}، گہری میں {dark}۔"
 }

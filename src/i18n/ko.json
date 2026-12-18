@@ -263,5 +263,7 @@
   "in.closing.lead": "시도한 내용을 적어 issue를 열어 주세요. README에 각 단계가 더 자세히 나와 있습니다.",
   "in.closing.issue": "issue 열기",
   "in.closing.readme": "README 읽기",
-  "a11y.newTab": "새 탭에서 열림"
+  "a11y.newTab": "새 탭에서 열림",
+  "js.enterValid": "미리보기와 내려받기를 업데이트하려면 6자리 16진수 색을 입력하세요.",
+  "js.primaryNote": "앱의 주 색상: 밝게 {light}, 어둡게 {dark}."
 }
