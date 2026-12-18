@@ -1,0 +1,213 @@
+<!-- Built from src/pages/install.html and src/i18n/vi.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cài đặt và kết nối · Patient App</title>
+  <meta name="description" content="Cách chạy Patient App, kết nối với máy chủ FHIR bằng SMART on FHIR và lưu trữ dưới dạng trang web tĩnh.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/install">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/install">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/install">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/install">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/install">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/install">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/install">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/install">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/install">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/install">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/install">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/install">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/install">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/install">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/install">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/install">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/install">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/install">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/install">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/vi/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="Menu chính">
+      <a href="/vi/features" data-page="features">Tính năng</a>
+      <a href="/vi/design-system" data-page="design-system">Hệ thống thiết kế</a>
+      <a href="/vi/install" data-page="install" aria-current="page">Cài đặt và kết nối</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">Ngôn ngữ: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>Tiếng Việt</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/install" lang="en" hreflang="en">English</a></li><li><a href="/de/install" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/install" lang="es" hreflang="es">Español</a></li><li><a href="/fr/install" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/install" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/install" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/install" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/install" lang="vi" hreflang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/tr/install" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/install" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/install" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/install" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/install" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/install" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/install" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/install" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/install" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/install" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Chuyển sang giao diện tối" title="Chuyển sang giao diện tối" data-to-dark="Chuyển sang giao diện tối" data-to-light="Chuyển sang giao diện sáng"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">Cài đặt và kết nối</h1>
+      <p class="lead span-12">Dành cho người triển khai. Ứng dụng là bản build web tĩnh: bạn đăng ký nó với máy chủ định danh, đặt vài biến môi trường rồi lưu trữ các tệp. Bạn không phải vận hành backend.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Các bước">
+    <ol class="steps">
+      <li>
+        <div class="step-head">
+          <h2>Kiểm tra máy chủ FHIR</h2>
+          <p class="muted">Những gì máy chủ cần để ứng dụng đọc được dữ liệu.</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>FHIR R4 với SMART App Launch: khởi chạy độc lập cho người bệnh, dưới dạng client công khai có PKCE</li>
+            <li>Quyền đọc giới hạn theo người bệnh, ví dụ <code>patient/*.read</code></li>
+            <li>CORS cho phép tên miền nơi bạn sẽ lưu trữ ứng dụng</li>
+            <li>Tìm kiếm theo <code>patient</code> trên các resource dưới đây</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Màn hình</th><th scope="col">Resource</th></tr></thead>
+              <tbody>
+                <tr><td>Chăm sóc của tôi</td><td dir="ltr">Appointment, MedicationRequest, ServiceRequest</td></tr>
+                <tr><td>Hồ sơ bệnh án</td><td dir="ltr">Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
+                <tr><td>Kết quả xét nghiệm</td><td dir="ltr">Observation (<code>category=laboratory</code>)</td></tr>
+                <tr><td>Chẩn đoán hình ảnh</td><td>DiagnosticReport (các nhóm chẩn đoán hình ảnh)</td></tr>
+                <tr><td>Tài liệu</td><td dir="ltr">DocumentReference</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">Ứng dụng đọc CapabilityStatement của máy chủ. Nếu một resource không được hỗ trợ, người bệnh sẽ thấy thông báo rằng nhà cung cấp không có mục đó, thay cho phần nội dung tương ứng.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>Lấy mã nguồn</h2>
+          <p class="muted">Node 20 trở lên.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>git clone https://github.com/paulsonder/patient-app-web.git
+cd patient-app-web
+npm install
+npm run dev</code></pre>
+          <p>Mở <code>http://localhost:5173</code> và chọn Demo District Hospital để xem ứng dụng với dữ liệu tổng hợp trước khi kết nối bất cứ thứ gì.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>Đăng ký ứng dụng với máy chủ định danh</h2>
+          <p class="muted">Ví dụ Keycloak đứng trước Ozone HIS.</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>Tạo một client công khai (không có secret) với PKCE và ghi lại client ID.</li>
+            <li>Cho phép redirect URI <code>https://&lt;ten-mien-cua-ban&gt;/callback</code>.</li>
+            <li>Cấp các scope <code>openid fhirUser launch/patient patient/*.read offline_access</code>.</li>
+          </ul>
+          <p class="note">Mỗi lần triển khai bản xem trước sẽ có URL mới, vì vậy hãy đăng ký một tên miền cố định, hoặc wildcard nếu máy chủ định danh hỗ trợ.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>Cấu hình</h2>
+          <p class="muted">Sao chép <code>.env.example</code> thành <code>.env.local</code>, hoặc đặt các giá trị này trong phần cài đặt của dịch vụ lưu trữ.</p>
+        </div>
+        <div class="step-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Biến</th><th scope="col">Thiết lập điều gì</th></tr></thead>
+              <tbody>
+                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>Tên nhà cung cấp trên màn hình đăng nhập, với <code>VITE_PROVIDER_DESCRIPTION</code> bên dưới</td></tr>
+                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>URL gốc FHIR của nhà cung cấp</td></tr>
+                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>Client ID từ bước 3. Mặc định: <code>fhir-patient-app</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>Các scope SMART, nếu bạn cần khác</td></tr>
+                <tr><td><code>VITE_APP_NAME</code></td><td>Tên ứng dụng trên màn hình đăng nhập. Mặc định: Your health record</td></tr>
+                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>Hiển thị nhà cung cấp dùng thử tổng hợp. Đặt thành <code>false</code> khi triển khai thật.</td></tr>
+              </tbody>
+            </table>
+          </div>
+<pre dir="ltr"><code>VITE_PROVIDER_NAME="Acme District Hospital"
+VITE_PROVIDER_DESCRIPTION="Ozone HIS"
+VITE_PROVIDER_ISS=https://ozone.example.org/openmrs/ws/fhir2/R4
+VITE_PROVIDER_CLIENT_ID=patient-app
+VITE_ENABLE_DEMO=false</code></pre>
+          <p class="note">Các giá trị này được biên dịch vào tệp mà mọi người tải về, nên chúng công khai. Đừng bao giờ đặt secret ở đây.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>Build và lưu trữ</h2>
+          <p class="muted">Dịch vụ lưu trữ tĩnh nào cũng được.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run build    # ghi trang web vào dist/</code></pre>
+          <p>Tải <code>dist/</code> lên dịch vụ lưu trữ. Chuyển mọi đường dẫn không phải tệp về <code>index.html</code>, để chuyển hướng đăng nhập tới <code>/callback</code> đến được ứng dụng.</p>
+          <p><strong>Trên Vercel</strong>, nhập kho mã thành dự án mới. Tệp <code>vercel.json</code> đi kèm đã cấu hình build, chuyển hướng đó và các header bảo mật. Thêm biến môi trường trong Settings rồi triển khai.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>Dùng màu của riêng bạn</h2>
+          <p class="muted">Không bắt buộc.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run theme -- "#005eb8"</code></pre>
+          <p>Tạo giao diện sáng và tối từ một màu và chỉ ghi tệp nếu mọi bước kiểm tra tương phản đều đạt. Bạn cũng có thể <a href="/vi/design-system#theme">tạo và kiểm tra giao diện ngay trên trình duyệt</a>.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="closing">
+    <div class="wrap grid">
+      <p class="h1">Bị vướng, hay đang kết nối một loại máy chủ mới?</p>
+      <p class="lead span-12" style="margin-top: 24px">Mở một issue và mô tả những gì bạn đã thử. README giải thích chi tiết từng bước.</p>
+      <div class="actions">
+        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">Mở issue</a>
+        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">Đọc README</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/vi/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">Ứng dụng mã nguồn mở cho người bệnh, dùng với mọi máy chủ FHIR.</p>
+    </div>
+    <nav aria-label="Chân trang">
+      <ul>
+        <li><a href="/vi/features">Tính năng</a></li>
+        <li><a href="/vi/design-system">Hệ thống thiết kế</a></li>
+        <li><a href="/vi/install">Cài đặt và kết nối</a></li>
+        <li><a href="https://patient-app-web.vercel.app">Bản dùng thử trực tuyến</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">Mã nguồn trên GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Phát hành theo giấy phép Mozilla Public License 2.0.</p>
+      <p style="margin-top: 12px">Bản dùng thử dùng người bệnh hư cấu. Trang này không hiển thị dữ liệu sức khỏe thật.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

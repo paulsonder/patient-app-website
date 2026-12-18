@@ -1,14 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{lang}}" dir="{{dir}}">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Patient App: an open-source patient app for any FHIR server</title>
-  <meta name="description" content="Patients sign in with their own clinic or hospital and see their health record on any phone or computer. Nothing to install, no backend and no lock-in.">
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  {{head:home.title:home.description}}
 </head>
 <body>
 {{header:home}}
@@ -16,18 +9,18 @@
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap grid">
-      <h1 class="display" id="hero-title">A patient app for any FHIR&nbsp;server</h1>
+      <h1 class="display" id="hero-title">{{t:home.hero.title}}</h1>
       <div class="hero-intro">
-        <p class="lead">Patients sign in with their own clinic or hospital and see their health record on any phone or computer. There’s nothing to install, no backend and no lock-in.</p>
+        <p class="lead">{{t:home.hero.lead}}</p>
         <div class="actions">
-          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Try the live demo</a>
-          <a class="btn btn-outlined" href="/install">Install and connect</a>
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">{{t:cta.demo}}</a>
+          <a class="btn btn-outlined" href="{{base}}/install">{{t:cta.install}}</a>
         </div>
       </div>
       <div class="phones">
-        <figure class="phone"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="My care screen: the next appointment with directions and add to calendar, and active prescriptions."></figure>
-        <figure class="phone"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="An HbA1c lab result of 7.2 percent, flagged above range, with a trend chart of five results."></figure>
-        <figure class="phone"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="The Wallet: patient summary and vaccination cards for John Doe and his two children."></figure>
+        <figure class="phone">{{shot:m-care:alt.care:eager}}</figure>
+        <figure class="phone">{{shot:m-trend:alt.trend:eager}}</figure>
+        <figure class="phone">{{shot:m-wallet:alt.wallet:eager}}</figure>
       </div>
     </div>
   </section>
@@ -35,19 +28,19 @@
   <section class="section" aria-labelledby="patients-title">
     <div class="wrap grid">
       <div class="head">
-        <h2 class="h2" id="patients-title">What patients see</h2>
-        <p class="muted">Their own record, in plain language, from the systems their clinic already uses.</p>
+        <h2 class="h2" id="patients-title">{{t:home.patients.title}}</h2>
+        <p class="muted">{{t:home.patients.lead}}</p>
       </div>
       <div class="body">
         <ul class="ruled">
-          <li><h3>My care</h3><p>The next appointment, with directions and add to calendar, plus active prescriptions and referrals.</p></li>
-          <li><h3>Medical history</h3><p>Allergies, conditions, medicines, immunizations, lab results with trend charts, imaging reports and documents.</p></li>
-          <li><h3>Inbox</h3><p>New results, documents and appointment reminders in one list.</p></li>
-          <li><h3>Family access</h3><p>Parents and carers switch between the records they’re allowed to see.</p></li>
-          <li><h3>Wallet</h3><p>Share codes that open a patient summary or vaccination history in a clinician’s browser, with no account and nothing stored online.</p></li>
-          <li><h3>Clear results</h3><p>Lab values rounded sensibly, in the reader’s own number format, with high and low flags worked out from the exact value.</p></li>
+          <li><h3>{{t:home.p1.t}}</h3><p>{{t:home.p1.b}}</p></li>
+          <li><h3>{{t:home.p2.t}}</h3><p>{{t:home.p2.b}}</p></li>
+          <li><h3>{{t:home.p3.t}}</h3><p>{{t:home.p3.b}}</p></li>
+          <li><h3>{{t:home.p4.t}}</h3><p>{{t:home.p4.b}}</p></li>
+          <li><h3>{{t:home.p5.t}}</h3><p>{{t:home.p5.b}}</p></li>
+          <li><h3>{{t:home.p6.t}}</h3><p>{{t:home.p6.b}}</p></li>
         </ul>
-        <p class="after-list"><a href="/features">See every feature</a></p>
+        <p class="after-list"><a href="{{base}}/features">{{t:home.patients.more}}</a></p>
       </div>
     </div>
   </section>
@@ -55,20 +48,20 @@
   <section class="languages" aria-labelledby="lang-title">
     <div class="wrap grid">
       <div class="head">
-        <h2 class="h2" id="lang-title">18 languages</h2>
+        <h2 class="h2" id="lang-title">{{t:home.lang.title}}</h2>
       </div>
       <div class="body">
-        <p class="lead">Including right-to-left Arabic, Persian and Urdu. The languages cover most of the world’s speakers, and the people who struggle most in a second language come first.</p>
+        <p class="lead">{{t:home.lang.lead}}</p>
       </div>
-      <ul class="lang-list" aria-label="“Your health record” in eight of the app’s languages">
-        <li lang="en"><span class="phrase">Your health record</span><span class="name">English</span></li>
+      <ul class="lang-list" aria-label="{{attr:home.lang.listLabel}}">
+        <li lang="en" dir="ltr"><span class="phrase">Your health record</span><span class="name">English</span></li>
         <li lang="ar" dir="rtl"><span class="phrase">سجلك الصحي</span><span class="name">العربية</span></li>
-        <li lang="hi"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
-        <li lang="zh"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
-        <li lang="sw"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
-        <li lang="bn"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
-        <li lang="ru"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
-        <li lang="ja"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
+        <li lang="hi" dir="ltr"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
+        <li lang="zh" dir="ltr"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
+        <li lang="sw" dir="ltr"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
+        <li lang="bn" dir="ltr"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
+        <li lang="ru" dir="ltr"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
+        <li lang="ja" dir="ltr"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
       </ul>
     </div>
   </section>
@@ -76,36 +69,36 @@
   <section class="section" aria-labelledby="systems-title" style="border-top: 0">
     <div class="wrap grid">
       <div class="head">
-        <h2 class="h2" id="systems-title">For health systems and developers</h2>
-        <p class="muted">A static web app that reads from the FHIR server you already run.</p>
+        <h2 class="h2" id="systems-title">{{t:home.sys.title}}</h2>
+        <p class="muted">{{t:home.sys.lead}}</p>
       </div>
       <div class="body">
         <ul class="ruled">
-          <li><h3>Works with any compliant server</h3><p>The app reads the server’s capability statement and adapts to what each facility shares.</p></li>
-          <li><h3>Read-only by design</h3><p>It can’t change clinical records.</p></li>
-          <li><h3>No backend</h3><p>A static web build you can host anywhere, at low cost. No servers hold patient data.</p></li>
-          <li><h3>Configured with environment variables</h3><p>Add a facility without changing any code.</p></li>
+          <li><h3>{{t:home.s1.t}}</h3><p>{{t:home.s1.b}}</p></li>
+          <li><h3>{{t:home.s2.t}}</h3><p>{{t:home.s2.b}}</p></li>
+          <li><h3>{{t:home.s3.t}}</h3><p>{{t:home.s3.b}}</p></li>
+          <li><h3>{{t:home.s4.t}}</h3><p>{{t:home.s4.b}}</p></li>
         </ul>
-        <div class="standards" aria-label="Standards and terminologies">
-          <span class="chip">HL7 FHIR R4</span><span class="chip">SMART on FHIR with PKCE</span><span class="chip">International Patient Summary</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
+        <div class="standards" aria-label="{{attr:home.sys.standards}}">
+          <span class="chip">HL7 FHIR R4</span><span class="chip">{{t:home.sys.smart}}</span><span class="chip">{{t:home.sys.ips}}</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
         </div>
-        <figure class="screen screen-desktop"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="The app on a computer screen, showing My care with the navigation down the left side."></figure>
-        <p class="after-list" style="margin-top: 32px"><a href="/install">How to install and connect it</a></p>
+        <figure class="screen screen-desktop">{{shot:d-care:alt.desktop}}</figure>
+        <p class="after-list" style="margin-top: 32px"><a href="{{base}}/install">{{t:home.sys.more}}</a></p>
       </div>
     </div>
   </section>
 
   <section class="section band" aria-labelledby="why-title">
     <div class="wrap grid">
-      <div class="head"><h2 class="h2" id="why-title">Why we built it</h2></div>
+      <div class="head"><h2 class="h2" id="why-title">{{t:home.why.title}}</h2></div>
       <div class="body">
         <ul class="ruled">
-          <li><h3>Patients get their own data</h3><p>From systems they already use, without facilities buying new software.</p></li>
-          <li><h3>Built on open standards</h3><p>So it can be reused across countries and vendors.</p></li>
-          <li><h3>Summaries that travel</h3><p>Portable summaries follow patients between facilities, including across borders through the International Patient Summary.</p></li>
-          <li><h3>Ready for verified credentials</h3><p>Signed vaccination certificates, such as WHO’s digital yellow card or SMART Health Cards, could appear in the Wallet once issuers provide them.</p></li>
-          <li><h3>Low cost to run and fork</h3><p>No licence fees, and no servers holding patient data.</p></li>
-          <li><h3>Open source</h3><p>Code under the MPL 2.0 licence, with open Figma designs and a design system generated from the same tokens as the code.</p></li>
+          <li><h3>{{t:home.w1.t}}</h3><p>{{t:home.w1.b}}</p></li>
+          <li><h3>{{t:home.w2.t}}</h3><p>{{t:home.w2.b}}</p></li>
+          <li><h3>{{t:home.w3.t}}</h3><p>{{t:home.w3.b}}</p></li>
+          <li><h3>{{t:home.w4.t}}</h3><p>{{t:home.w4.b}}</p></li>
+          <li><h3>{{t:home.w5.t}}</h3><p>{{t:home.w5.b}}</p></li>
+          <li><h3>{{t:home.w6.t}}</h3><p>{{t:home.w6.b}}</p></li>
         </ul>
       </div>
     </div>
@@ -114,24 +107,24 @@
   <section class="section" aria-labelledby="try-title">
     <div class="wrap grid">
       <div class="head">
-        <h2 class="h2" id="try-title">Try it</h2>
-        <p class="muted">Open the live demo and choose one of two providers on the sign-in screen.</p>
+        <h2 class="h2" id="try-title">{{t:home.try.title}}</h2>
+        <p class="muted">{{t:home.try.lead}}</p>
       </div>
       <div class="body">
         <div class="demos">
           <div class="demo" style="background: var(--band)">
-            <h3>Demo District Hospital</h3>
-            <p class="who">John Doe and his children Lily, 2, and Grace, 9</p>
-            <p>A made-up family with appointments, prescriptions, lab results, vaccinations and documents. The data is built into the app, so it works offline and nothing is sent anywhere. It’s the quickest way to see every feature.</p>
+            <h3>{{t:home.d1.t}}</h3>
+            <p class="who">{{t:home.d1.who}}</p>
+            <p>{{t:home.d1.b}}</p>
           </div>
           <div class="demo" style="background: var(--band)">
-            <h3>SMART Health IT sandbox</h3>
-            <p class="who">A public test server used by FHIR developers</p>
-            <p>Go through a real SMART on FHIR sign-in, choose a test patient, and the app reads their record from the server, as it would from a hospital. The test patients are computer-generated.</p>
+            <h3>{{t:home.d2.t}}</h3>
+            <p class="who">{{t:home.d2.who}}</p>
+            <p>{{t:home.d2.b}}</p>
           </div>
         </div>
         <div class="actions" style="margin-top: 40px">
-          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Open the live demo</a>
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">{{t:cta.openDemo}}</a>
         </div>
       </div>
     </div>

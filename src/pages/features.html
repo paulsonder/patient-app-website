@@ -1,14 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{lang}}" dir="{{dir}}">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Features · Patient App</title>
-  <meta name="description" content="Everything Patient App does for patients, carers, health systems and developers.">
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  {{head:features.title:features.description}}
 </head>
 <body>
 {{header:features}}
@@ -16,69 +9,69 @@
 
   <section class="page-hero">
     <div class="wrap grid">
-      <h1 class="h1 span-12" style="grid-column: 1 / span 9">Features</h1>
-      <p class="lead span-12">What the app does for patients and the people who care for them, and what it asks of the health system behind it.</p>
+      <h1 class="h1" style="grid-column: 1 / span 9">{{t:features.h1}}</h1>
+      <p class="lead span-12">{{t:features.lead}}</p>
     </div>
   </section>
 
   <section class="wrap" aria-labelledby="for-patients">
-    <div class="blocks-head"><h2 class="h2" id="for-patients">For patients</h2></div>
+    <div class="blocks-head"><h2 class="h2" id="for-patients">{{t:features.patients}}</h2></div>
     <div class="blocks">
       <article class="block w8 blue with-shot">
-        <div class="text">{{icon:event}}<h3>My care</h3><p>The next appointment, with directions and add to calendar. Active prescriptions and referrals sit underneath.</p></div>
-        <figure class="shot"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="My care screen with the next appointment and active prescriptions."></figure>
+        <div class="text">{{icon:event}}<h3>{{t:f.care.t}}</h3><p>{{t:f.care.b}}</p></div>
+        <figure class="shot">{{shot:m-care:alt.care}}</figure>
       </article>
-      <article class="block">{{icon:inbox}}<h3>Inbox</h3><p>New results, documents and appointment reminders, newest first.</p></article>
+      <article class="block">{{icon:inbox}}<h3>{{t:f.inbox.t}}</h3><p>{{t:f.inbox.b}}</p></article>
 
-      <article class="block">{{icon:history}}<h3>Medical history</h3><p>Allergies, conditions, medicines, immunizations, lab results with trend charts, imaging reports and documents.</p></article>
-      <article class="block">{{icon:family_restroom}}<h3>Family access</h3><p>Parents and carers switch between the records they’re allowed to see, and their cards appear in the Wallet.</p></article>
-      <article class="block">{{icon:picture_as_pdf}}<h3>Download a summary</h3><p>A PDF summary for schools, employers or travel clinics.</p></article>
+      <article class="block">{{icon:history}}<h3>{{t:f.history.t}}</h3><p>{{t:f.history.b}}</p></article>
+      <article class="block">{{icon:family_restroom}}<h3>{{t:f.family.t}}</h3><p>{{t:f.family.b}}</p></article>
+      <article class="block">{{icon:picture_as_pdf}}<h3>{{t:f.pdf.t}}</h3><p>{{t:f.pdf.b}}</p></article>
 
       <article class="block w6 warm with-shot">
-        <div class="text">{{icon:wallet}}<h3>Wallet</h3><p>Share codes for users and the people they care for. Each shows a QR code that opens their International Patient Summary or vaccination history in a clinician’s browser, with no account and nothing stored online. Users choose which vaccines to include.</p></div>
-        <figure class="shot"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="The Wallet with patient summary and vaccination cards for three family members." loading="lazy"></figure>
+        <div class="text">{{icon:wallet}}<h3>{{t:f.wallet.t}}</h3><p>{{t:f.wallet.b}}</p></div>
+        <figure class="shot">{{shot:m-wallet:alt.wallet}}</figure>
       </article>
       <article class="block w6 with-shot">
-        <div class="text">{{icon:lab_research}}<h3>Clear results</h3><p>Lab values rounded sensibly and shown in the reader’s own number format, with high and low flags worked out from the exact value.</p></div>
-        <figure class="shot"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="An HbA1c result flagged above range, with a trend chart." loading="lazy"></figure>
+        <div class="text">{{icon:lab_research}}<h3>{{t:f.results.t}}</h3><p>{{t:f.results.b}}</p></div>
+        <figure class="shot">{{shot:m-trend:alt.trend}}</figure>
       </article>
 
       <article class="block w8 solid with-shot">
-        <div class="text">{{icon:translate}}<h3>18 languages</h3><p>Including right-to-left support for Arabic, Persian and Urdu. The whole layout mirrors, not just the words.</p></div>
-        <figure class="shot"><img src="/assets/img/app-m-ar.webp" width="780" height="1688" alt="My care screen in Arabic, laid out right to left." loading="lazy"></figure>
+        <div class="text">{{icon:translate}}<h3>{{t:f.lang.t}}</h3><p>{{t:f.lang.b}}</p></div>
+        <figure class="shot">{{shot:m-ar:alt.arabic}}</figure>
       </article>
       <article class="block tall with-shot" style="flex-direction: column">
-        <div class="text" style="flex: 0 0 auto">{{icon:contrast}}<h3>Light and dark themes</h3><p>Following the device setting by default, with every text colour tested against WCAG AA contrast in both.</p></div>
-        <figure class="shot" style="align-self: center; width: 80%"><img src="/assets/img/app-md-care.webp" width="780" height="1688" alt="My care screen in the dark theme." loading="lazy"></figure>
+        <div class="text" style="flex: 0 0 auto">{{icon:contrast}}<h3>{{t:f.themes.t}}</h3><p>{{t:f.themes.b}}</p></div>
+        <figure class="shot" style="align-self: center; width: 80%">{{shot:md-care:alt.themes}}</figure>
       </article>
-      <article class="block w8">{{icon:chat_info}}<h3>Plain-language wording</h3><p class="measure">Written for patients, with safety notes such as “Don’t stop a medicine without talking to your care team”.</p></article>
+      <article class="block w8">{{icon:chat_info}}<h3>{{t:f.plain.t}}</h3><p class="measure">{{t:f.plain.b}}</p></article>
     </div>
 
-    <div class="blocks-head"><h2 class="h2" id="for-systems">For health systems and developers</h2><a href="/install">Install and connect</a></div>
+    <div class="blocks-head"><h2 class="h2" id="for-systems">{{t:features.systems}}</h2><a href="{{base}}/install">{{t:cta.install}}</a></div>
     <div class="blocks" aria-labelledby="for-systems">
-      <article class="block w6 blue">{{icon:hub}}<h3>Standards-based</h3><p>HL7 FHIR R4 with SMART on FHIR sign-in: standalone patient launch with PKCE.</p></article>
-      <article class="block w6">{{icon:settings_ethernet}}<h3>Works with any compliant server</h3><p>The app reads the server’s capability statement and adapts to what each facility shares. Anything a server doesn’t offer is explained to the patient, not shown as an error.</p></article>
+      <article class="block w6 blue">{{icon:hub}}<h3>{{t:f.standards.t}}</h3><p>{{t:f.standards.b}}</p></article>
+      <article class="block w6">{{icon:settings_ethernet}}<h3>{{t:f.server.t}}</h3><p>{{t:f.server.b}}</p></article>
 
-      <article class="block">{{icon:lock}}<h3>Read-only by design</h3><p>It can’t change clinical records.</p></article>
-      <article class="block">{{icon:cloud_off}}<h3>No backend</h3><p>A static web build you can host anywhere, at low cost.</p></article>
-      <article class="block">{{icon:code}}<h3>Configured with environment variables</h3><p>Add a facility without changing any code.</p></article>
+      <article class="block">{{icon:lock}}<h3>{{t:f.readonly.t}}</h3><p>{{t:f.readonly.b}}</p></article>
+      <article class="block">{{icon:cloud_off}}<h3>{{t:f.backend.t}}</h3><p>{{t:f.backend.b}}</p></article>
+      <article class="block">{{icon:code}}<h3>{{t:f.env.t}}</h3><p>{{t:f.env.b}}</p></article>
 
-      <article class="block">{{icon:menu_book}}<h3>Standard terminologies</h3><p>SNOMED CT, LOINC, WHO ATC, CVX and UCUM.</p></article>
-      <article class="block">{{icon:dataset}}<h3>Synthetic demo data</h3><p>FHIR transaction Bundles, checked against the official HL7 validator.</p></article>
-      <article class="block warm">{{icon:account_tree}}<h3>Ozone HIS first</h3><p>The first planned reference integration is Ozone HIS, built on OpenMRS 3.</p></article>
+      <article class="block">{{icon:menu_book}}<h3>{{t:f.terms.t}}</h3><p>{{t:f.terms.b}}</p></article>
+      <article class="block">{{icon:dataset}}<h3>{{t:f.demo.t}}</h3><p>{{t:f.demo.b}}</p></article>
+      <article class="block warm">{{icon:account_tree}}<h3>{{t:f.ozone.t}}</h3><p>{{t:f.ozone.b}}</p></article>
 
-      <article class="block">{{icon:fact_check}}<h3>Tech stack</h3><p>React, TypeScript, Material Design 3, TanStack Query and Vite.</p></article>
-      <article class="block">{{icon:palette}}<h3>Open design</h3><p>Figma designs and a live <a href="/design-system">design system</a> generated from the same tokens as the code.</p></article>
-      <article class="block solid">{{icon:public}}<h3>Open source</h3><p>MPL 2.0 licence. <a href="https://github.com/paulsonder/patient-app-web" style="color: inherit">Read the code on GitHub</a>.</p></article>
+      <article class="block">{{icon:fact_check}}<h3>{{t:f.stack.t}}</h3><p>{{t:f.stack.b}}</p></article>
+      <article class="block">{{icon:palette}}<h3>{{t:f.design.t}}</h3><p>{{t:f.design.b}}</p></article>
+      <article class="block solid">{{icon:public}}<h3>{{t:f.source.t}}</h3><p>{{t:f.source.b}}</p></article>
     </div>
   </section>
 
   <section class="closing">
     <div class="wrap grid">
-      <p class="h1">See it with a made-up family, or connect your own server.</p>
+      <p class="h1">{{t:features.closing}}</p>
       <div class="actions">
-        <a class="btn btn-filled" href="https://patient-app-web.vercel.app">Try the live demo</a>
-        <a class="btn btn-outlined" href="/install">Install and connect</a>
+        <a class="btn btn-filled" href="https://patient-app-web.vercel.app">{{t:cta.demo}}</a>
+        <a class="btn btn-outlined" href="{{base}}/install">{{t:cta.install}}</a>
       </div>
     </div>
   </section>

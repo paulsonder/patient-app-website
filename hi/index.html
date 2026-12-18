@@ -1,0 +1,206 @@
+<!-- Built from src/pages/index.html and src/i18n/hi.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient App: किसी भी FHIR सर्वर के लिए एक ओपन-सोर्स मरीज़ ऐप</title>
+  <meta name="description" content="मरीज़ अपने क्लिनिक या अस्पताल से साइन इन करते हैं और किसी भी फ़ोन या कंप्यूटर पर अपना स्वास्थ्य रिकॉर्ड देखते हैं। कुछ इंस्टॉल नहीं करना, कोई बैकएंड नहीं, किसी विक्रेता पर निर्भरता नहीं।">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/hi/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="मुख्य मेनू">
+      <a href="/hi/features" data-page="features">सुविधाएँ</a>
+      <a href="/hi/design-system" data-page="design-system">डिज़ाइन सिस्टम</a>
+      <a href="/hi/install" data-page="install">इंस्टॉल करें और जोड़ें</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">भाषा: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>हिन्दी</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="डार्क थीम पर जाएँ" title="डार्क थीम पर जाएँ" data-to-dark="डार्क थीम पर जाएँ" data-to-light="लाइट थीम पर जाएँ"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap grid">
+      <h1 class="display" id="hero-title">किसी भी FHIR सर्वर के लिए मरीज़&nbsp;ऐप</h1>
+      <div class="hero-intro">
+        <p class="lead">मरीज़ अपने क्लिनिक या अस्पताल से साइन इन करते हैं और किसी भी फ़ोन या कंप्यूटर पर अपना स्वास्थ्य रिकॉर्ड देखते हैं। कुछ इंस्टॉल नहीं करना, कोई बैकएंड नहीं और किसी विक्रेता पर निर्भरता नहीं।</p>
+        <div class="actions">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">लाइव डेमो आज़माएँ</a>
+          <a class="btn btn-outlined" href="/hi/install">इंस्टॉल करें और जोड़ें</a>
+        </div>
+      </div>
+      <div class="phones">
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="मेरी देखभाल स्क्रीन: रास्ते और कैलेंडर में जोड़ने के विकल्प के साथ अगली अपॉइंटमेंट, और सक्रिय पर्चे।"></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-trend.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="7.2 प्रतिशत का HbA1c लैब नतीजा, सीमा से अधिक के रूप में चिह्नित, पाँच नतीजों के ट्रेंड चार्ट के साथ।"></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-wallet.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="वॉलेट: जॉन डो और उनके दो बच्चों के रोगी सारांश और टीकाकरण कार्ड।"></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="patients-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="patients-title">मरीज़ क्या देखते हैं</h2>
+        <p class="muted">अपना ही रिकॉर्ड, सरल भाषा में, उन्हीं सिस्टम से जिन्हें उनका क्लिनिक पहले से इस्तेमाल करता है।</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>मेरी देखभाल</h3><p>अगली अपॉइंटमेंट, रास्ते और कैलेंडर में जोड़ने के विकल्प के साथ, साथ में सक्रिय पर्चे और रेफ़रल।</p></li>
+          <li><h3>चिकित्सा इतिहास</h3><p>एलर्जी, बीमारियाँ, दवाएँ, टीकाकरण, ट्रेंड चार्ट के साथ लैब नतीजे, इमेजिंग रिपोर्ट और दस्तावेज़।</p></li>
+          <li><h3>संदेश</h3><p>नए नतीजे, दस्तावेज़ और अपॉइंटमेंट रिमाइंडर एक ही सूची में।</p></li>
+          <li><h3>परिवार के लिए पहुँच</h3><p>माता-पिता और देखभाल करने वाले उन रिकॉर्ड के बीच बदल सकते हैं जिन्हें देखने की उन्हें अनुमति है।</p></li>
+          <li><h3>वॉलेट</h3><p>शेयर कोड जो डॉक्टर के ब्राउज़र में रोगी सारांश या टीकाकरण इतिहास खोलते हैं, बिना खाते के और बिना कुछ ऑनलाइन सहेजे।</p></li>
+          <li><h3>साफ़ नतीजे</h3><p>लैब मान समझदारी से राउंड किए जाते हैं, पढ़ने वाले के अपने नंबर फ़ॉर्मेट में, और अधिक-कम के निशान सटीक मान से तय होते हैं।</p></li>
+        </ul>
+        <p class="after-list"><a href="/hi/features">सभी सुविधाएँ देखें</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="languages" aria-labelledby="lang-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="lang-title">18 भाषाएँ</h2>
+      </div>
+      <div class="body">
+        <p class="lead">दाएँ से बाएँ लिखी जाने वाली अरबी, फ़ारसी और उर्दू सहित। ये भाषाएँ दुनिया के ज़्यादातर बोलने वालों तक पहुँचती हैं, और उन्हें प्राथमिकता देती हैं जिन्हें दूसरी भाषा में सबसे ज़्यादा कठिनाई होती है।</p>
+      </div>
+      <ul class="lang-list" aria-label="ऐप की आठ भाषाओं में “आपका स्वास्थ्य रिकॉर्ड”">
+        <li lang="en" dir="ltr"><span class="phrase">Your health record</span><span class="name">English</span></li>
+        <li lang="ar" dir="rtl"><span class="phrase">سجلك الصحي</span><span class="name">العربية</span></li>
+        <li lang="hi" dir="ltr"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
+        <li lang="zh" dir="ltr"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
+        <li lang="sw" dir="ltr"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
+        <li lang="bn" dir="ltr"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
+        <li lang="ru" dir="ltr"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
+        <li lang="ja" dir="ltr"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="systems-title" style="border-top: 0">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="systems-title">स्वास्थ्य प्रणालियों और डेवलपर्स के लिए</h2>
+        <p class="muted">एक स्टैटिक वेब ऐप जो उसी FHIR सर्वर से पढ़ता है जो आप पहले से चला रहे हैं।</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>किसी भी अनुरूप सर्वर के साथ काम करता है</h3><p>ऐप सर्वर का capability statement पढ़ता है और हर संस्थान जो साझा करता है, उसके अनुसार ढल जाता है।</p></li>
+          <li><h3>सिर्फ़ पढ़ने के लिए, जान-बूझकर</h3><p>यह क्लिनिकल रिकॉर्ड नहीं बदल सकता।</p></li>
+          <li><h3>कोई बैकएंड नहीं</h3><p>एक स्टैटिक वेब बिल्ड जिसे आप कहीं भी कम लागत में होस्ट कर सकते हैं। कोई सर्वर मरीज़ों का डेटा नहीं रखता।</p></li>
+          <li><h3>एनवायरनमेंट वेरिएबल से कॉन्फ़िगर</h3><p>बिना कोड बदले नया संस्थान जोड़ें।</p></li>
+        </ul>
+        <div class="standards" aria-label="मानक और शब्दावलियाँ">
+          <span class="chip">HL7 FHIR R4</span><span class="chip">PKCE के साथ SMART on FHIR</span><span class="chip">International Patient Summary</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
+        </div>
+        <figure class="screen screen-desktop"><picture><source srcset="/assets/img/app-dd-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="कंप्यूटर स्क्रीन पर ऐप, बाईं ओर नेविगेशन के साथ मेरी देखभाल दिखाता हुआ।" loading="lazy"></picture></figure>
+        <p class="after-list" style="margin-top: 32px"><a href="/hi/install">इसे कैसे इंस्टॉल करें और जोड़ें</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="why-title">
+    <div class="wrap grid">
+      <div class="head"><h2 class="h2" id="why-title">हमने इसे क्यों बनाया</h2></div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>मरीज़ों को अपना डेटा मिलता है</h3><p>उन्हीं सिस्टम से जिन्हें वे पहले से इस्तेमाल करते हैं, बिना संस्थानों के नया सॉफ़्टवेयर ख़रीदे।</p></li>
+          <li><h3>खुले मानकों पर बना</h3><p>ताकि इसे अलग-अलग देशों और विक्रेताओं के साथ फिर से इस्तेमाल किया जा सके।</p></li>
+          <li><h3>साथ चलने वाले सारांश</h3><p>पोर्टेबल सारांश संस्थानों के बीच मरीज़ के साथ चलते हैं, International Patient Summary के ज़रिए देश की सीमाओं के पार भी।</p></li>
+          <li><h3>सत्यापित प्रमाणपत्रों के लिए तैयार</h3><p>हस्ताक्षरित टीकाकरण प्रमाणपत्र, जैसे WHO का डिजिटल पीला कार्ड या SMART Health Cards, जारी करने वाले उपलब्ध कराने पर वॉलेट में दिख सकते हैं।</p></li>
+          <li><h3>चलाने और फ़ोर्क करने में सस्ता</h3><p>कोई लाइसेंस शुल्क नहीं, और कोई सर्वर मरीज़ों का डेटा नहीं रखता।</p></li>
+          <li><h3>ओपन सोर्स</h3><p>MPL 2.0 लाइसेंस के तहत कोड, खुले Figma डिज़ाइन और कोड जैसे ही टोकन से बना डिज़ाइन सिस्टम।</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="try-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="try-title">आज़माएँ</h2>
+        <p class="muted">लाइव डेमो खोलें और साइन-इन स्क्रीन पर दो में से एक प्रदाता चुनें।</p>
+      </div>
+      <div class="body">
+        <div class="demos">
+          <div class="demo" style="background: var(--band)">
+            <h3>Demo District Hospital</h3>
+            <p class="who">जॉन डो और उनके बच्चे लिली (2) और ग्रेस (9)</p>
+            <p>अपॉइंटमेंट, पर्चे, लैब नतीजे, टीकाकरण और दस्तावेज़ों वाला एक काल्पनिक परिवार। डेटा ऐप के अंदर ही है, इसलिए यह ऑफ़लाइन चलता है और कुछ भी कहीं नहीं भेजा जाता। हर सुविधा देखने का सबसे तेज़ तरीका।</p>
+          </div>
+          <div class="demo" style="background: var(--band)">
+            <h3>SMART Health IT सैंडबॉक्स</h3>
+            <p class="who">FHIR डेवलपर्स का एक सार्वजनिक टेस्ट सर्वर</p>
+            <p>असली SMART on FHIR साइन-इन से गुज़रें, एक टेस्ट मरीज़ चुनें, और ऐप सर्वर से उसका रिकॉर्ड पढ़ेगा, जैसे किसी अस्पताल से पढ़ता। टेस्ट मरीज़ कंप्यूटर से बनाए गए हैं।</p>
+          </div>
+        </div>
+        <div class="actions" style="margin-top: 40px">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">लाइव डेमो खोलें</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/hi/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">किसी भी FHIR सर्वर के लिए एक ओपन-सोर्स मरीज़ ऐप।</p>
+    </div>
+    <nav aria-label="फ़ुटर">
+      <ul>
+        <li><a href="/hi/features">सुविधाएँ</a></li>
+        <li><a href="/hi/design-system">डिज़ाइन सिस्टम</a></li>
+        <li><a href="/hi/install">इंस्टॉल करें और जोड़ें</a></li>
+        <li><a href="https://patient-app-web.vercel.app">लाइव डेमो</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub पर सोर्स कोड</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Mozilla Public License 2.0 के तहत जारी।</p>
+      <p style="margin-top: 12px">डेमो में काल्पनिक मरीज़ हैं। इस साइट पर कोई असली स्वास्थ्य डेटा नहीं दिखाया जाता।</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

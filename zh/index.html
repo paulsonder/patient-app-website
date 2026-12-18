@@ -1,0 +1,206 @@
+<!-- Built from src/pages/index.html and src/i18n/zh.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient App：适用于任何 FHIR 服务器的开源患者应用</title>
+  <meta name="description" content="患者通过自己的诊所或医院登录，在任何手机或电脑上查看健康档案。无需安装，没有后端，也不受供应商绑定。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="主菜单">
+      <a href="/zh/features" data-page="features">功能</a>
+      <a href="/zh/design-system" data-page="design-system">设计系统</a>
+      <a href="/zh/install" data-page="install">安装与连接</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">语言: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>中文（简体）</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文（简体）</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="切换到深色主题" title="切换到深色主题" data-to-dark="切换到深色主题" data-to-light="切换到浅色主题"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap grid">
+      <h1 class="display" id="hero-title">适用于任何 FHIR 服务器的患者应用</h1>
+      <div class="hero-intro">
+        <p class="lead">患者通过自己的诊所或医院登录，在任何手机或电脑上查看健康档案。无需安装，没有后端，也不受供应商绑定。</p>
+        <div class="actions">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">试用在线演示</a>
+          <a class="btn btn-outlined" href="/zh/install">安装与连接</a>
+        </div>
+      </div>
+      <div class="phones">
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-care.webp" width="780" height="1688" alt="“我的护理”页面：下次预约，含路线和加入日历，以及有效处方。"></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-trend.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-trend.webp" width="780" height="1688" alt="一项 HbA1c 化验结果为 7.2%，标记为高于范围，并附五次结果的趋势图。"></picture></figure>
+        <figure class="phone"><picture><source srcset="/assets/img/app-md-wallet.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-m-wallet.webp" width="780" height="1688" alt="卡包：John Doe 和两个孩子的患者摘要与疫苗接种卡。"></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="patients-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="patients-title">患者能看到什么</h2>
+        <p class="muted">他们自己的档案，用通俗的语言呈现，来自诊所已在使用的系统。</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>我的护理</h3><p>下次预约，含路线和加入日历，以及有效处方和转诊。</p></li>
+          <li><h3>病历</h3><p>过敏、疾病、用药、疫苗接种、带趋势图的化验结果、影像报告和文件。</p></li>
+          <li><h3>消息</h3><p>新结果、文件和预约提醒集中在一个列表里。</p></li>
+          <li><h3>家人访问</h3><p>父母和照护者可以在有权查看的档案之间切换。</p></li>
+          <li><h3>卡包</h3><p>分享码可在医护人员的浏览器中打开患者摘要或疫苗接种记录，无需账户，也不在网上存储任何内容。</p></li>
+          <li><h3>清晰的结果</h3><p>化验数值合理取整，使用读者熟悉的数字格式，偏高和偏低标记按精确数值判断。</p></li>
+        </ul>
+        <p class="after-list"><a href="/zh/features">查看全部功能</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="languages" aria-labelledby="lang-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="lang-title">18 种语言</h2>
+      </div>
+      <div class="body">
+        <p class="lead">包括从右到左书写的阿拉伯语、波斯语和乌尔都语。这些语言覆盖了世界上大多数人，并优先照顾最难用第二语言交流的人群。</p>
+      </div>
+      <ul class="lang-list" aria-label="应用中八种语言的“您的健康档案”">
+        <li lang="en" dir="ltr"><span class="phrase">Your health record</span><span class="name">English</span></li>
+        <li lang="ar" dir="rtl"><span class="phrase">سجلك الصحي</span><span class="name">العربية</span></li>
+        <li lang="hi" dir="ltr"><span class="phrase">आपका स्वास्थ्य रिकॉर्ड</span><span class="name">हिन्दी</span></li>
+        <li lang="zh" dir="ltr"><span class="phrase">您的健康档案</span><span class="name">中文</span></li>
+        <li lang="sw" dir="ltr"><span class="phrase">Rekodi yako ya afya</span><span class="name">Kiswahili</span></li>
+        <li lang="bn" dir="ltr"><span class="phrase">আপনার স্বাস্থ্য রেকর্ড</span><span class="name">বাংলা</span></li>
+        <li lang="ru" dir="ltr"><span class="phrase">Ваша медкарта</span><span class="name">Русский</span></li>
+        <li lang="ja" dir="ltr"><span class="phrase">あなたの健康記録</span><span class="name">日本語</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="systems-title" style="border-top: 0">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="systems-title">面向医疗体系和开发者</h2>
+        <p class="muted">一个静态 Web 应用，读取您已在运行的 FHIR 服务器。</p>
+      </div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>兼容任何符合规范的服务器</h3><p>应用会读取服务器的 capability statement，并根据每家机构共享的内容自动调整。</p></li>
+          <li><h3>设计上只读</h3><p>它无法修改临床记录。</p></li>
+          <li><h3>没有后端</h3><p>静态 Web 构建，可低成本托管在任何地方。没有服务器保存患者数据。</p></li>
+          <li><h3>通过环境变量配置</h3><p>无需改代码即可添加机构。</p></li>
+        </ul>
+        <div class="standards" aria-label="标准与术语">
+          <span class="chip">HL7 FHIR R4</span><span class="chip">带 PKCE 的 SMART on FHIR</span><span class="chip">国际患者摘要（IPS）</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
+        </div>
+        <figure class="screen screen-desktop"><picture><source srcset="/assets/img/app-dd-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="电脑屏幕上的应用，显示“我的护理”，导航位于左侧。" loading="lazy"></picture></figure>
+        <p class="after-list" style="margin-top: 32px"><a href="/zh/install">如何安装与连接</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="why-title">
+    <div class="wrap grid">
+      <div class="head"><h2 class="h2" id="why-title">我们为什么做它</h2></div>
+      <div class="body">
+        <ul class="ruled">
+          <li><h3>患者拿到自己的数据</h3><p>来自他们已在使用的系统，机构无需购买新软件。</p></li>
+          <li><h3>基于开放标准</h3><p>因此可以在不同国家和供应商之间复用。</p></li>
+          <li><h3>随身携带的摘要</h3><p>可携带的摘要跟随患者在机构之间流转，借助国际患者摘要（IPS）还可跨境使用。</p></li>
+          <li><h3>为可验证凭证做好准备</h3><p>一旦签发方提供，经过签名的疫苗接种证书（如世卫组织的数字黄皮书或 SMART Health Cards）就可以出现在卡包中。</p></li>
+          <li><h3>运行和分叉成本低</h3><p>没有许可费用，也没有保存患者数据的服务器。</p></li>
+          <li><h3>开源</h3><p>代码采用 MPL 2.0 许可，附带开放的 Figma 设计，以及与代码使用同一套 token 生成的设计系统。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="try-title">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 class="h2" id="try-title">试一试</h2>
+        <p class="muted">打开在线演示，在登录页面选择两个服务提供方之一。</p>
+      </div>
+      <div class="body">
+        <div class="demos">
+          <div class="demo" style="background: var(--band)">
+            <h3>Demo District Hospital</h3>
+            <p class="who">John Doe 和他的孩子 Lily（2 岁）与 Grace（9 岁）</p>
+            <p>一个虚构的家庭，有预约、处方、化验结果、疫苗接种和文件。数据内置在应用中，因此可离线使用，不会发送任何内容。这是看到全部功能最快的方式。</p>
+          </div>
+          <div class="demo" style="background: var(--band)">
+            <h3>SMART Health IT 沙盒</h3>
+            <p class="who">FHIR 开发者使用的公共测试服务器</p>
+            <p>完成一次真实的 SMART on FHIR 登录，选择一名测试患者，应用就会像连接医院一样从服务器读取其档案。测试患者由计算机生成。</p>
+          </div>
+        </div>
+        <div class="actions" style="margin-top: 40px">
+          <a class="btn btn-filled" href="https://patient-app-web.vercel.app">打开在线演示</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/zh/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">适用于任何 FHIR 服务器的开源患者应用。</p>
+    </div>
+    <nav aria-label="页脚">
+      <ul>
+        <li><a href="/zh/features">功能</a></li>
+        <li><a href="/zh/design-system">设计系统</a></li>
+        <li><a href="/zh/install">安装与连接</a></li>
+        <li><a href="https://patient-app-web.vercel.app">在线演示</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub 上的源代码</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>依据 Mozilla Public License 2.0 发布。</p>
+      <p style="margin-top: 12px">演示使用虚构患者。本网站不显示任何真实健康数据。</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

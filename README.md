@@ -11,6 +11,14 @@ It's a static site: plain HTML, CSS and one small script, with no CMS and no bac
 | Design system, with the theme generator and accessibility checker | `design-system.html` |
 | Install and connect | `install.html` |
 
+## Languages and themes
+
+The site is in the app's 18 languages. English is at the root and every other language has its own folder (`/de/`, `/ar/` and so on), with a language menu in the header. Arabic, Persian and Urdu are laid out right to left. Screenshots of the app stay in English.
+
+Visitors can switch between light and dark in the header; by default the site follows their device. App screenshots switch with it.
+
+The translations were written for this site and should be reviewed by native speakers, especially the medical wording, before launch. Wording for the app's own screens (My care, Wallet and so on) is taken from the app's translations so the two match.
+
 ## Editing
 
 Edit the pages in `src/pages/` and the shared header and footer in `src/partials/`, then build:
@@ -23,7 +31,9 @@ npm start       # http://localhost:8080
 
 | Path | What it is |
 | --- | --- |
-| `src/pages/*.html` | Page sources. `{{header:page}}`, `{{footer}}` and `{{icon:name}}` are filled in by `scripts/build.mjs`. |
+| `src/pages/*.html` | Page templates. Text is `{{t:key}}`; `scripts/build.mjs` fills it in from `src/i18n/` for each language. |
+| `src/i18n/en.json` | English text. Add a key here first; other languages fall back to English until translated, and the build lists what's missing. |
+| `src/i18n/<code>.json`, `src/i18n/languages.json` | Translations and the language list (same codes as the app) |
 | `assets/css/site.css` | Layout and type: a 12-column grid, Noto Sans, Material 3 controls |
 | `assets/css/tokens.css` | Colour roles, generated from `data/theme.json`. Don't edit by hand. |
 | `src/js/theme-tool.js` | The design system page's generator and checker, bundled to `assets/js/theme-tool.js` |

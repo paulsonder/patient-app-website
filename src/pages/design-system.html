@@ -1,14 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{lang}}" dir="{{dir}}">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Design system · Patient App</title>
-  <meta name="description" content="Patient App's colours and type, and a tool to make your own theme from one colour and check it for accessibility.">
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  {{head:ds.title:ds.description}}
   <script type="module" src="/assets/js/theme-tool.js"></script>
 </head>
 <body>
@@ -17,63 +10,59 @@
 
   <section class="page-hero">
     <div class="wrap grid">
-      <h1 class="h1" style="grid-column: 1 / span 9">Design system</h1>
-      <p class="lead span-12">Material Design 3, set in Noto Sans. The app and this site read their colours from the same file, <code>src/theme/theme.json</code>, and every pairing is tested for contrast in light and dark.</p>
+      <h1 class="h1" style="grid-column: 1 / span 9">{{t:ds.h1}}</h1>
+      <p class="lead span-12">{{t:ds.lead}}</p>
     </div>
   </section>
 
   <section class="section" id="theme" aria-labelledby="tool-title">
     <div class="wrap">
       <div class="grid">
-        <div class="head">
-          <h2 class="h2" id="tool-title">Make a theme</h2>
-        </div>
-        <div class="body">
-          <p class="lead">Choose your organisation’s colour. The tool builds both themes with Material 3’s colour method, checks every pairing against the app’s accessibility rules, and gives you a file to drop into the app.</p>
-        </div>
+        <div class="head"><h2 class="h2" id="tool-title">{{t:ds.tool.title}}</h2></div>
+        <div class="body"><p class="lead">{{t:ds.tool.lead}}</p></div>
       </div>
 
       <div class="tool">
         <form class="tool-controls" id="tool-form" novalidate>
           <div class="field">
-            <label for="seed-hex">Brand colour</label>
+            <label for="seed-hex">{{t:ds.tool.colour}}</label>
             <div class="colour-input">
-              <input type="color" id="seed-picker" value="#005eb8" aria-label="Pick a brand colour">
-              <input class="text-input" id="seed-hex" value="#005eb8" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="seed-hint">
+              <input type="color" id="seed-picker" value="#005eb8" aria-label="{{attr:ds.tool.picker}}">
+              <input class="text-input" id="seed-hex" value="#005eb8" dir="ltr" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="seed-hint">
             </div>
-            <p class="hint" id="seed-hint">A hex colour, such as #005eb8.</p>
+            <p class="hint" id="seed-hint" data-invalid="{{attr:ds.tool.hintInvalid}}">{{t:ds.tool.hint}}</p>
           </div>
           <div class="field">
-            <span id="presets-label" style="font-weight: 600">Or start from one of these</span>
+            <span id="presets-label" style="font-weight: 600">{{t:ds.tool.presets}}</span>
             <div class="presets" role="group" aria-labelledby="presets-label">
-              <button type="button" data-seed="#005eb8" style="background:#005eb8" aria-label="Patient App blue, #005eb8"></button>
-              <button type="button" data-seed="#00796b" style="background:#00796b" aria-label="Teal, #00796b"></button>
-              <button type="button" data-seed="#2e7d32" style="background:#2e7d32" aria-label="Green, #2e7d32"></button>
-              <button type="button" data-seed="#7b1fa2" style="background:#7b1fa2" aria-label="Purple, #7b1fa2"></button>
-              <button type="button" data-seed="#c62828" style="background:#c62828" aria-label="Red, #c62828"></button>
-              <button type="button" data-seed="#e65100" style="background:#e65100" aria-label="Orange, #e65100"></button>
+              <button type="button" data-seed="#005eb8" style="background:#005eb8" aria-label="{{attr:ds.preset.blue}}, #005eb8"></button>
+              <button type="button" data-seed="#00796b" style="background:#00796b" aria-label="{{attr:ds.preset.teal}}, #00796b"></button>
+              <button type="button" data-seed="#2e7d32" style="background:#2e7d32" aria-label="{{attr:ds.preset.green}}, #2e7d32"></button>
+              <button type="button" data-seed="#7b1fa2" style="background:#7b1fa2" aria-label="{{attr:ds.preset.purple}}, #7b1fa2"></button>
+              <button type="button" data-seed="#c62828" style="background:#c62828" aria-label="{{attr:ds.preset.red}}, #c62828"></button>
+              <button type="button" data-seed="#e65100" style="background:#e65100" aria-label="{{attr:ds.preset.orange}}, #e65100"></button>
             </div>
           </div>
           <div id="verdict" class="verdict" role="status" aria-live="polite"></div>
           <div class="actions">
-            <button type="button" class="btn btn-filled" id="download">{{icon:download}}Download theme.json</button>
+            <button type="button" class="btn btn-filled" id="download">{{icon:download}}{{t:ds.tool.download}}</button>
           </div>
-          <p class="small muted">Save it as <code>src/theme/theme.json</code> in the app, then run <code>npm test</code>. The same file comes from <code>npm run theme -- "<span id="cmd-seed">#005eb8</span>"</code> in the app repository.</p>
+          <p class="small muted">{{t:ds.tool.save}}</p>
           <div class="field" style="border-top: 1px solid var(--outline-variant); padding-top: 28px">
-            <label for="upload">Check a theme file you’ve edited</label>
+            <label for="upload">{{t:ds.upload.label}}</label>
             <input type="file" id="upload" accept=".json,application/json" class="small">
-            <p class="hint" id="upload-hint">Choose a theme.json to preview it and run the same checks. It stays in your browser.</p>
+            <p class="hint" id="upload-hint">{{t:ds.upload.hint}}</p>
           </div>
         </form>
 
         <div class="tool-output">
           <div class="previews">
-            <div><p class="preview-label">Light</p><div class="preview" data-preview="light"></div></div>
-            <div><p class="preview-label">Dark</p><div class="preview" data-preview="dark"></div></div>
+            <div><p class="preview-label">{{t:ds.light}}</p><div class="preview" data-preview="light"></div></div>
+            <div><p class="preview-label">{{t:ds.dark}}</p><div class="preview" data-preview="dark"></div></div>
           </div>
           <div>
-            <h3 class="h3" style="margin-bottom: 8px">Accessibility checks</h3>
-            <p class="muted small" style="margin-bottom: 16px">WCAG 2.2 contrast: 4.5:1 for text, 3:1 for outlines and the main button, and 7:1 for avatar initials. If a check fails at Material’s standard contrast, the tool tries the medium and then the high contrast level, as the app’s own script does.</p>
+            <h3 class="h3" style="margin-bottom: 8px">{{t:ds.checks.title}}</h3>
+            <p class="muted small" style="margin-bottom: 16px">{{t:ds.checks.lead}}</p>
             <div id="checks"></div>
           </div>
         </div>
@@ -84,43 +73,45 @@
   <section class="section band" aria-labelledby="colour-title">
     <div class="wrap">
       <div class="grid">
-        <div class="head"><h2 class="h2" id="colour-title">Colour roles</h2></div>
+        <div class="head"><h2 class="h2" id="colour-title">{{t:ds.roles.title}}</h2></div>
         <div class="body">
-          <p class="lead">Components use roles, never raw colours. These are the app’s current values.</p>
-          <div class="seg" role="group" aria-label="Theme" style="margin-top: 32px">
-            <button type="button" aria-pressed="true" data-mode="light">Light</button>
-            <button type="button" aria-pressed="false" data-mode="dark">Dark</button>
+          <p class="lead">{{t:ds.roles.lead}}</p>
+          <div class="seg" role="group" aria-label="{{attr:ds.roles.group}}" style="margin-top: 32px">
+            <button type="button" aria-pressed="true" data-mode="light">{{t:ds.light}}</button>
+            <button type="button" aria-pressed="false" data-mode="dark">{{t:ds.dark}}</button>
           </div>
         </div>
       </div>
-      <div class="swatches" id="swatches"></div>
+      <div class="swatches" id="swatches" dir="ltr"></div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="type-title">
     <div class="wrap grid">
       <div class="head">
-        <h2 class="h2" id="type-title">Type</h2>
-        <p class="muted">The Material 3 type scale in Noto Sans, which covers every script the app is translated into. Headings are Medium so they lead the card titles below them.</p>
+        <h2 class="h2" id="type-title">{{t:ds.type.title}}</h2>
+        <p class="muted">{{t:ds.type.lead}}</p>
       </div>
       <div class="body">
         <ul class="type-specimen">
-          <li><span class="meta"><b>Display small</b>36 / 44, Regular</span><span style="font-size:36px;line-height:44px">Your health record</span></li>
-          <li><span class="meta"><b>Headline medium</b>28 / 36, Medium</span><span style="font-size:28px;line-height:36px;font-weight:500">Medical history</span></li>
-          <li><span class="meta"><b>Headline small</b>24 / 32, Medium</span><span style="font-size:24px;line-height:32px;font-weight:500">Mon, Dec 21 · 10:00 AM</span></li>
-          <li><span class="meta"><b>Title large</b>22 / 28, Medium</span><span style="font-size:22px;line-height:28px;font-weight:500">Next appointment</span></li>
-          <li><span class="meta"><b>Title medium</b>16 / 24, Medium</span><span style="font-size:16px;line-height:24px;font-weight:500">Metformin 500 mg tablets</span></li>
-          <li><span class="meta"><b>Body large</b>16 / 24, Regular</span><span style="font-size:16px;line-height:24px">Don’t stop a medicine without talking to your care team.</span></li>
-          <li><span class="meta"><b>Body medium</b>14 / 20, Regular</span><span style="font-size:14px;line-height:20px">5 repeats allowed, valid until May 17, 2027</span></li>
-          <li><span class="meta"><b>Label large</b>14 / 20, Medium</span><span style="font-size:14px;line-height:20px;font-weight:500">Share summary with provider</span></li>
-          <li><span class="meta"><b>Label small</b>11 / 16, Medium</span><span style="font-size:11px;line-height:16px;font-weight:500">In 3 days</span></li>
+          <li><span class="meta" dir="ltr"><b>Display small</b>36 / 44, Regular</span><span style="font-size:36px;line-height:44px">{{t:ds.type.s1}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Headline medium</b>28 / 36, Medium</span><span style="font-size:28px;line-height:36px;font-weight:500">{{t:ds.type.s2}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Headline small</b>24 / 32, Medium</span><span style="font-size:24px;line-height:32px;font-weight:500">{{t:ds.type.s3}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Title large</b>22 / 28, Medium</span><span style="font-size:22px;line-height:28px;font-weight:500">{{t:ds.type.s4}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Title medium</b>16 / 24, Medium</span><span style="font-size:16px;line-height:24px;font-weight:500">{{t:ds.type.s5}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Body large</b>16 / 24, Regular</span><span style="font-size:16px;line-height:24px">{{t:ds.type.s6}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Body medium</b>14 / 20, Regular</span><span style="font-size:14px;line-height:20px">{{t:ds.type.s7}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Label large</b>14 / 20, Medium</span><span style="font-size:14px;line-height:20px;font-weight:500">{{t:ds.type.s8}}</span></li>
+          <li><span class="meta" dir="ltr"><b>Label small</b>11 / 16, Medium</span><span style="font-size:11px;line-height:16px;font-weight:500">{{t:ds.type.s9}}</span></li>
         </ul>
-        <p class="small muted" style="margin-top: 32px">This site uses the same family at larger sizes, on a 12-column grid, for reading at a distance.</p>
+        <p class="small muted" style="margin-top: 32px">{{t:ds.type.note}}</p>
       </div>
     </div>
   </section>
 
 </main>
 {{footer}}
+<script type="application/json" id="strings">{{strings:js.}}</script>
+<script type="application/json" id="preview-strings">{{strings:p.}}</script>
 </body>
 </html>

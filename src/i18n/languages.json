@@ -1,0 +1,20 @@
+[
+  { "code": "en", "name": "English", "tag": "en" },
+  { "code": "de", "name": "Deutsch", "tag": "de" },
+  { "code": "es", "name": "Español", "tag": "es" },
+  { "code": "fr", "name": "Français", "tag": "fr" },
+  { "code": "id", "name": "Bahasa Indonesia", "tag": "id" },
+  { "code": "sw", "name": "Kiswahili", "tag": "sw" },
+  { "code": "pt", "name": "Português", "tag": "pt-BR" },
+  { "code": "vi", "name": "Tiếng Việt", "tag": "vi" },
+  { "code": "tr", "name": "Türkçe", "tag": "tr" },
+  { "code": "ru", "name": "Русский", "tag": "ru" },
+  { "code": "hi", "name": "हिन्दी", "tag": "hi" },
+  { "code": "bn", "name": "বাংলা", "tag": "bn" },
+  { "code": "zh", "name": "中文（简体）", "tag": "zh-Hans" },
+  { "code": "ja", "name": "日本語", "tag": "ja" },
+  { "code": "ko", "name": "한국어", "tag": "ko" },
+  { "code": "ar", "name": "العربية", "tag": "ar", "dir": "rtl" },
+  { "code": "fa", "name": "فارسی", "tag": "fa", "dir": "rtl" },
+  { "code": "ur", "name": "اردو", "tag": "ur", "dir": "rtl" }
+]

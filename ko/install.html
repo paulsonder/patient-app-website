@@ -1,0 +1,213 @@
+<!-- Built from src/pages/install.html and src/i18n/ko.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>설치 및 연결 · Patient App</title>
+  <meta name="description" content="Patient App을 실행하고, SMART on FHIR로 FHIR 서버에 연결하고, 정적 사이트로 호스팅하는 방법.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/install">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/install">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/install">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/install">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/install">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/install">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/install">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/install">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/install">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/install">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/install">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/install">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/install">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/install">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/install">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/install">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/install">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/install">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/install">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="/ko/features" data-page="features">기능</a>
+      <a href="/ko/design-system" data-page="design-system">디자인 시스템</a>
+      <a href="/ko/install" data-page="install" aria-current="page">설치 및 연결</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">언어: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>한국어</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/install" lang="en" hreflang="en">English</a></li><li><a href="/de/install" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/install" lang="es" hreflang="es">Español</a></li><li><a href="/fr/install" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/install" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/install" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/install" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/install" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/install" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/install" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/install" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/install" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/install" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/install" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/install" lang="ko" hreflang="ko" aria-current="true">한국어</a></li><li><a href="/ar/install" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/install" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/install" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="어두운 테마로 전환" title="어두운 테마로 전환" data-to-dark="어두운 테마로 전환" data-to-light="밝은 테마로 전환"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">설치 및 연결</h1>
+      <p class="lead span-12">도입 담당자를 위한 안내입니다. 앱은 정적 웹 빌드입니다. ID 서버에 등록하고, 환경 변수 몇 개를 설정하고, 파일을 호스팅하면 됩니다. 백엔드를 운영할 필요가 없습니다.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="단계">
+    <ol class="steps">
+      <li>
+        <div class="step-head">
+          <h2>FHIR 서버 확인하기</h2>
+          <p class="muted">앱이 데이터를 읽기 전에 서버에 필요한 것.</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>SMART App Launch를 지원하는 FHIR R4: PKCE를 사용하는 공개 클라이언트로서의 독립형 환자 실행</li>
+            <li>환자 범위의 읽기 권한(예: <code>patient/*.read</code>)</li>
+            <li>앱을 호스팅할 도메인을 허용하는 CORS</li>
+            <li>아래 리소스에서 <code>patient</code>로 검색</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">화면</th><th scope="col">리소스</th></tr></thead>
+              <tbody>
+                <tr><td>내 진료</td><td dir="ltr">Appointment, MedicationRequest, ServiceRequest</td></tr>
+                <tr><td>병력</td><td dir="ltr">Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
+                <tr><td>검사 결과</td><td dir="ltr">Observation (<code>category=laboratory</code>)</td></tr>
+                <tr><td>영상 검사</td><td>DiagnosticReport(영상의학 분류)</td></tr>
+                <tr><td>문서</td><td dir="ltr">DocumentReference</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">앱은 서버의 CapabilityStatement를 읽습니다. 지원하지 않는 리소스가 있으면 해당 영역에 ‘이용 중인 기관에서 제공하지 않습니다’라는 안내가 표시됩니다.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>코드 받기</h2>
+          <p class="muted">Node 20 이상.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>git clone https://github.com/paulsonder/patient-app-web.git
+cd patient-app-web
+npm install
+npm run dev</code></pre>
+          <p><code>http://localhost:5173</code>을 열고 Demo District Hospital을 고르면, 아무것도 연결하지 않고 합성 데이터로 앱을 볼 수 있습니다.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>ID 서버에 앱 등록하기</h2>
+          <p class="muted">예: Ozone HIS 앞에 둔 Keycloak.</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>PKCE를 사용하는 공개 클라이언트(시크릿 없음)를 만들고 클라이언트 ID를 적어 두세요.</li>
+            <li>리디렉션 URI <code>https://&lt;your-domain&gt;/callback</code>을 허용하세요.</li>
+            <li>스코프 <code>openid fhirUser launch/patient patient/*.read offline_access</code>를 부여하세요.</li>
+          </ul>
+          <p class="note">미리보기 배포는 매번 URL이 바뀌므로 고정 도메인을 등록하세요. ID 서버가 지원한다면 와일드카드도 쓸 수 있습니다.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>설정하기</h2>
+          <p class="muted"><code>.env.example</code>을 <code>.env.local</code>로 복사하거나, 호스팅 설정에서 값을 지정하세요.</p>
+        </div>
+        <div class="step-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">변수</th><th scope="col">설정 내용</th></tr></thead>
+              <tbody>
+                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>로그인 화면에 표시할 기관 이름. 그 아래에 <code>VITE_PROVIDER_DESCRIPTION</code> 표시</td></tr>
+                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>기관의 FHIR 기본 URL</td></tr>
+                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>3단계의 클라이언트 ID. 기본값: <code>fhir-patient-app</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>다른 값이 필요할 때의 SMART 스코프</td></tr>
+                <tr><td><code>VITE_APP_NAME</code></td><td>로그인 화면에 표시할 앱 이름. 기본값: Your health record</td></tr>
+                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>합성 데모 제공처를 표시합니다. 실제 배포에서는 <code>false</code>로 설정하세요.</td></tr>
+              </tbody>
+            </table>
+          </div>
+<pre dir="ltr"><code>VITE_PROVIDER_NAME="Acme District Hospital"
+VITE_PROVIDER_DESCRIPTION="Ozone HIS"
+VITE_PROVIDER_ISS=https://ozone.example.org/openmrs/ws/fhir2/R4
+VITE_PROVIDER_CLIENT_ID=patient-app
+VITE_ENABLE_DEMO=false</code></pre>
+          <p class="note">이 값들은 사용자가 내려받는 파일에 포함되므로 공개됩니다. 시크릿은 절대 넣지 마세요.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>빌드하고 호스팅하기</h2>
+          <p class="muted">어떤 정적 호스팅이든 됩니다.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run build    # 사이트를 dist/에 생성</code></pre>
+          <p><code>dist/</code>를 호스팅에 올리세요. 파일이 아닌 모든 경로를 <code>index.html</code>로 보내야 로그인 후 <code>/callback</code>으로의 리디렉션이 앱에 도달합니다.</p>
+          <p><strong>Vercel에서는</strong> 저장소를 새 프로젝트로 가져오세요. 함께 들어 있는 <code>vercel.json</code>에 빌드, 위의 리디렉션, 보안 헤더가 이미 설정되어 있습니다. Settings에서 환경 변수를 추가한 뒤 배포하세요.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>기관 색 사용하기</h2>
+          <p class="muted">선택 사항.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run theme -- "#005eb8"</code></pre>
+          <p>한 가지 색으로 밝은 테마와 어두운 테마를 만들고, 모든 대비 검사를 통과할 때만 파일을 씁니다. <a href="/ko/design-system#theme">브라우저에서 테마를 만들고 검사</a>할 수도 있습니다.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="closing">
+    <div class="wrap grid">
+      <p class="h1">막혔거나, 새로운 종류의 서버를 연결하고 있나요?</p>
+      <p class="lead span-12" style="margin-top: 24px">시도한 내용을 적어 issue를 열어 주세요. README에 각 단계가 더 자세히 나와 있습니다.</p>
+      <div class="actions">
+        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">issue 열기</a>
+        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">README 읽기</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/ko/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">모든 FHIR 서버를 위한 오픈 소스 환자 앱.</p>
+    </div>
+    <nav aria-label="푸터">
+      <ul>
+        <li><a href="/ko/features">기능</a></li>
+        <li><a href="/ko/design-system">디자인 시스템</a></li>
+        <li><a href="/ko/install">설치 및 연결</a></li>
+        <li><a href="https://patient-app-web.vercel.app">라이브 데모</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub 소스 코드</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Mozilla Public License 2.0으로 배포됩니다.</p>
+      <p style="margin-top: 12px">데모는 가상의 환자를 사용합니다. 이 사이트에는 실제 건강 데이터가 표시되지 않습니다.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

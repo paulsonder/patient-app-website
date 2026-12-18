@@ -1,12 +1,19 @@
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{t:skip}}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
-    <nav class="nav" aria-label="Main">
-      <a href="/features" data-page="features">Features</a>
-      <a href="/design-system" data-page="design-system">Design system</a>
-      <a href="/install" data-page="install">Install and connect</a>
-      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    <a class="brand" href="{{base}}/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="{{attr:nav.main}}">
+      <a href="{{base}}/features" data-page="features">{{t:nav.features}}</a>
+      <a href="{{base}}/design-system" data-page="design-system">{{t:nav.designSystem}}</a>
+      <a href="{{base}}/install" data-page="install">{{t:nav.install}}</a>
+      <a href="https://github.com/paulsonder/patient-app-web">{{t:nav.github}}</a>
     </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">{{t:lang.label}}: </span>{{icon:translate}}<span>{{langname}}</span>{{icon:keyboard_arrow_down}}</summary>
+        <ul>{{langlinks}}</ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="{{attr:theme.toDark}}" title="{{attr:theme.toDark}}" data-to-dark="{{attr:theme.toDark}}" data-to-light="{{attr:theme.toLight}}">{{icon:dark_mode}}{{icon:light_mode}}</button>
+    </div>
   </div>
 </header>

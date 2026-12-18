@@ -1,0 +1,213 @@
+<!-- Built from src/pages/install.html and src/i18n/zh.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>安装与连接 · Patient App</title>
+  <meta name="description" content="如何运行 Patient App，通过 SMART on FHIR 连接您的 FHIR 服务器，并作为静态网站托管。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/install">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/install">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/install">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/install">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/install">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/install">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/install">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/install">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/install">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/install">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/install">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/install">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/install">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/install">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/install">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/install">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/install">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/install">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/install">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="主菜单">
+      <a href="/zh/features" data-page="features">功能</a>
+      <a href="/zh/design-system" data-page="design-system">设计系统</a>
+      <a href="/zh/install" data-page="install" aria-current="page">安装与连接</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">语言: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>中文（简体）</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/install" lang="en" hreflang="en">English</a></li><li><a href="/de/install" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/install" lang="es" hreflang="es">Español</a></li><li><a href="/fr/install" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/install" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/install" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/install" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/install" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/install" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/install" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/install" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/install" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/install" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文（简体）</a></li><li><a href="/ja/install" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/install" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/install" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/install" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/install" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="切换到深色主题" title="切换到深色主题" data-to-dark="切换到深色主题" data-to-light="切换到浅色主题"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">安装与连接</h1>
+      <p class="lead span-12">面向实施人员。应用是一个静态 Web 构建：在身份服务器上注册，设置几个环境变量，然后托管文件即可。您不需要运行后端。</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="步骤">
+    <ol class="steps">
+      <li>
+        <div class="step-head">
+          <h2>检查您的 FHIR 服务器</h2>
+          <p class="muted">应用读取数据之前服务器需要满足的条件。</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>支持 SMART App Launch 的 FHIR R4：独立患者启动，作为带 PKCE 的公共客户端</li>
+            <li>限定在患者范围内的读取权限，例如 <code>patient/*.read</code></li>
+            <li>允许应用托管域名的 CORS</li>
+            <li>下列资源支持按 <code>patient</code> 搜索</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">页面</th><th scope="col">资源</th></tr></thead>
+              <tbody>
+                <tr><td>我的护理</td><td dir="ltr">Appointment, MedicationRequest, ServiceRequest</td></tr>
+                <tr><td>病历</td><td dir="ltr">Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
+                <tr><td>化验结果</td><td dir="ltr">Observation (<code>category=laboratory</code>)</td></tr>
+                <tr><td>影像检查</td><td>DiagnosticReport（放射类别）</td></tr>
+                <tr><td>文件</td><td dir="ltr">DocumentReference</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">应用会读取服务器的 CapabilityStatement。如果某个资源不受支持，患者会在该部分看到“您的服务提供方未提供”的提示。</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>获取代码</h2>
+          <p class="muted">需要 Node 20 或更高版本。</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>git clone https://github.com/paulsonder/patient-app-web.git
+cd patient-app-web
+npm install
+npm run dev</code></pre>
+          <p>打开 <code>http://localhost:5173</code>，选择 Demo District Hospital，在连接任何服务器之前先用合成数据看看应用。</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>在身份服务器上注册应用</h2>
+          <p class="muted">例如部署在 Ozone HIS 前面的 Keycloak。</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>创建一个带 PKCE 的公共客户端（无密钥），记下它的客户端 ID。</li>
+            <li>允许重定向 URI <code>https://&lt;your-domain&gt;/callback</code>。</li>
+            <li>授予 scope：<code>openid fhirUser launch/patient patient/*.read offline_access</code>。</li>
+          </ul>
+          <p class="note">预览部署每次都会得到新的 URL，因此请注册一个固定域名；如果身份服务器支持，也可以使用通配符。</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>配置</h2>
+          <p class="muted">将 <code>.env.example</code> 复制为 <code>.env.local</code>，或在托管服务的设置中填写这些值。</p>
+        </div>
+        <div class="step-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">变量</th><th scope="col">作用</th></tr></thead>
+              <tbody>
+                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>登录页面上显示的服务提供方名称，其下方为 <code>VITE_PROVIDER_DESCRIPTION</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>服务提供方的 FHIR 基础 URL</td></tr>
+                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>第 3 步中的客户端 ID。默认值：<code>fhir-patient-app</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>SMART scope，如需不同设置时使用</td></tr>
+                <tr><td><code>VITE_APP_NAME</code></td><td>登录页面上显示的应用名称。默认值：Your health record</td></tr>
+                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>显示合成演示服务提供方。正式部署时请设为 <code>false</code>。</td></tr>
+              </tbody>
+            </table>
+          </div>
+<pre dir="ltr"><code>VITE_PROVIDER_NAME="Acme District Hospital"
+VITE_PROVIDER_DESCRIPTION="Ozone HIS"
+VITE_PROVIDER_ISS=https://ozone.example.org/openmrs/ws/fhir2/R4
+VITE_PROVIDER_CLIENT_ID=patient-app
+VITE_ENABLE_DEMO=false</code></pre>
+          <p class="note">这些值会被编译进用户下载的文件中，因此是公开的。切勿在这里放入任何密钥。</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>构建并托管</h2>
+          <p class="muted">任何静态托管服务都可以。</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run build    # 将网站写入 dist/</code></pre>
+          <p>将 <code>dist/</code> 上传到托管服务。把所有不是文件的路径都指向 <code>index.html</code>，这样登录后重定向到 <code>/callback</code> 时才能回到应用。</p>
+          <p><strong>在 Vercel 上</strong>，将仓库导入为新项目。仓库自带的 <code>vercel.json</code> 已设置好构建、上述重定向和安全响应头。在 Settings 中添加环境变量，然后部署。</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>使用您自己的颜色</h2>
+          <p class="muted">可选。</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run theme -- "#005eb8"</code></pre>
+          <p>从一种颜色生成浅色和深色主题，只有在所有对比度检查都通过时才写入文件。您也可以<a href="/zh/design-system#theme">在浏览器中生成并检查主题</a>。</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="closing">
+    <div class="wrap grid">
+      <p class="h1">遇到问题，或在连接一种新的服务器？</p>
+      <p class="lead span-12" style="margin-top: 24px">提交一个 issue，说明您尝试过的步骤。README 对每一步都有更详细的说明。</p>
+      <div class="actions">
+        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">提交 issue</a>
+        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">阅读 README</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/zh/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">适用于任何 FHIR 服务器的开源患者应用。</p>
+    </div>
+    <nav aria-label="页脚">
+      <ul>
+        <li><a href="/zh/features">功能</a></li>
+        <li><a href="/zh/design-system">设计系统</a></li>
+        <li><a href="/zh/install">安装与连接</a></li>
+        <li><a href="https://patient-app-web.vercel.app">在线演示</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">GitHub 上的源代码</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>依据 Mozilla Public License 2.0 发布。</p>
+      <p style="margin-top: 12px">演示使用虚构患者。本网站不显示任何真实健康数据。</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

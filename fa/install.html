@@ -1,0 +1,213 @@
+<!-- Built from src/pages/install.html and src/i18n/fa.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نصب و اتصال · Patient App</title>
+  <meta name="description" content="چگونه Patient App را اجرا کنید، با SMART on FHIR به سرور FHIR خود وصل کنید و آن را به‌صورت سایت ایستا میزبانی کنید.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/install">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/install">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/install">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/install">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/install">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/install">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/install">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/install">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/install">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/install">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/install">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/install">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/install">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/install">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/install">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/install">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/install">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/install">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/install">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/fa/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="منوی اصلی">
+      <a href="/fa/features" data-page="features">امکانات</a>
+      <a href="/fa/design-system" data-page="design-system">سیستم طراحی</a>
+      <a href="/fa/install" data-page="install" aria-current="page">نصب و اتصال</a>
+      <a href="https://github.com/paulsonder/patient-app-web">GitHub</a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">زبان: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>فارسی</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/install" lang="en" hreflang="en">English</a></li><li><a href="/de/install" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/install" lang="es" hreflang="es">Español</a></li><li><a href="/fr/install" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/install" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/install" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/install" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/install" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/install" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/install" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/install" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/install" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/install" lang="zh-Hans" hreflang="zh-Hans">中文（简体）</a></li><li><a href="/ja/install" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/install" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/install" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/install" lang="fa" hreflang="fa" aria-current="true">فارسی</a></li><li><a href="/ur/install" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="رفتن به پوسته تیره" title="رفتن به پوسته تیره" data-to-dark="رفتن به پوسته تیره" data-to-light="رفتن به پوسته روشن"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">نصب و اتصال</h1>
+      <p class="lead span-12">برای پیاده‌سازان. اپ یک بیلد وب ایستاست: آن را در سرور هویت ثبت می‌کنید، چند متغیر محیطی تنظیم می‌کنید و فایل‌ها را میزبانی می‌کنید. نیازی به اجرای بک‌اند ندارید.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="گام‌ها">
+    <ol class="steps">
+      <li>
+        <div class="step-head">
+          <h2>سرور FHIR خود را بررسی کنید</h2>
+          <p class="muted">آنچه سرور پیش از خواندن داده توسط اپ نیاز دارد.</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>FHIR R4 با SMART App Launch: راه‌اندازی مستقل بیمار، به‌عنوان کلاینت عمومی با PKCE</li>
+            <li>دسترسی خواندن در محدوده بیمار، مانند <code>patient/*.read</code></li>
+            <li>CORS که دامنه میزبان اپ را مجاز کند</li>
+            <li>جست‌وجو با <code>patient</code> در منابع زیر</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">صفحه</th><th scope="col">منابع</th></tr></thead>
+              <tbody>
+                <tr><td>مراقبت من</td><td dir="ltr">Appointment, MedicationRequest, ServiceRequest</td></tr>
+                <tr><td>سابقه پزشکی</td><td dir="ltr">Patient, AllergyIntolerance, Condition, MedicationStatement, Immunization</td></tr>
+                <tr><td>نتایج آزمایشگاه</td><td dir="ltr">Observation (<code>category=laboratory</code>)</td></tr>
+                <tr><td>تصویربرداری</td><td>DiagnosticReport (دسته‌های رادیولوژی)</td></tr>
+                <tr><td>اسناد</td><td dir="ltr">DocumentReference</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">اپ CapabilityStatement سرور را می‌خواند. اگر منبعی پشتیبانی نشود، بیمار به‌جای آن بخش پیامی می‌بیند که این مورد از سوی ارائه‌دهنده‌اش در دسترس نیست.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>کد را بگیرید</h2>
+          <p class="muted">Node 20 یا جدیدتر.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>git clone https://github.com/paulsonder/patient-app-web.git
+cd patient-app-web
+npm install
+npm run dev</code></pre>
+          <p><code>http://localhost:5173</code> را باز کنید و Demo District Hospital را انتخاب کنید تا پیش از وصل کردن هر چیزی اپ را با داده مصنوعی ببینید.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>اپ را در سرور هویت ثبت کنید</h2>
+          <p class="muted">برای نمونه Keycloak جلوی Ozone HIS.</p>
+        </div>
+        <div class="step-body">
+          <ul class="ruled one">
+            <li>یک کلاینت عمومی (بدون secret) با PKCE بسازید و شناسه کلاینت را یادداشت کنید.</li>
+            <li>نشانی بازگشت <code>https://&lt;your-domain&gt;/callback</code> را مجاز کنید.</li>
+            <li>دامنه‌های دسترسی <code>openid fhirUser launch/patient patient/*.read offline_access</code> را بدهید.</li>
+          </ul>
+          <p class="note">استقرارهای پیش‌نمایش هر بار نشانی تازه‌ای می‌گیرند، پس یک دامنه ثابت ثبت کنید، یا اگر سرور هویتتان پشتیبانی می‌کند یک الگوی عام.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>پیکربندی کنید</h2>
+          <p class="muted"><code>.env.example</code> را به <code>.env.local</code> کپی کنید، یا این مقادیر را در تنظیمات میزبان وارد کنید.</p>
+        </div>
+        <div class="step-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">متغیر</th><th scope="col">چه چیزی را تنظیم می‌کند</th></tr></thead>
+              <tbody>
+                <tr><td><code>VITE_PROVIDER_NAME</code></td><td>نام ارائه‌دهنده شما در صفحه ورود، با <code>VITE_PROVIDER_DESCRIPTION</code> زیر آن</td></tr>
+                <tr><td><code>VITE_PROVIDER_ISS</code></td><td>نشانی پایه FHIR ارائه‌دهنده شما</td></tr>
+                <tr><td><code>VITE_PROVIDER_CLIENT_ID</code></td><td>شناسه کلاینت از گام ۳. پیش‌فرض: <code>fhir-patient-app</code></td></tr>
+                <tr><td><code>VITE_PROVIDER_SCOPE</code></td><td>دامنه‌های SMART، اگر به مقادیر دیگری نیاز دارید</td></tr>
+                <tr><td><code>VITE_APP_NAME</code></td><td>نام اپ در صفحه ورود. پیش‌فرض: Your health record</td></tr>
+                <tr><td><code>VITE_ENABLE_DEMO</code></td><td>ارائه‌دهنده نمایشی مصنوعی را نشان می‌دهد. در استقرار واقعی آن را <code>false</code> کنید.</td></tr>
+              </tbody>
+            </table>
+          </div>
+<pre dir="ltr"><code>VITE_PROVIDER_NAME="Acme District Hospital"
+VITE_PROVIDER_DESCRIPTION="Ozone HIS"
+VITE_PROVIDER_ISS=https://ozone.example.org/openmrs/ws/fhir2/R4
+VITE_PROVIDER_CLIENT_ID=patient-app
+VITE_ENABLE_DEMO=false</code></pre>
+          <p class="note">این مقادیر در فایل‌هایی که مردم دانلود می‌کنند گنجانده می‌شوند، پس عمومی‌اند. هرگز secret اینجا نگذارید.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>بیلد و میزبانی کنید</h2>
+          <p class="muted">هر میزبان ایستایی کار می‌کند.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run build    # سایت را در dist/ می‌نویسد</code></pre>
+          <p><code>dist/</code> را در میزبان بارگذاری کنید. هر مسیری را که فایل نیست به <code>index.html</code> بفرستید تا بازگشت پس از ورود به <code>/callback</code> به اپ برسد.</p>
+          <p><strong>در Vercel</strong>، مخزن را به‌عنوان پروژه تازه وارد کنید. فایل <code>vercel.json</code> همراه، بیلد، این بازگشت و سرآیندهای امنیتی را از پیش تنظیم کرده است. متغیرهای محیطی را در Settings بیفزایید و سپس منتشر کنید.</p>
+        </div>
+      </li>
+
+      <li>
+        <div class="step-head">
+          <h2>از رنگ‌های خودتان استفاده کنید</h2>
+          <p class="muted">اختیاری.</p>
+        </div>
+        <div class="step-body">
+<pre dir="ltr"><code>npm run theme -- "#005eb8"</code></pre>
+          <p>از یک رنگ پوسته روشن و تیره می‌سازد و فقط وقتی همه بررسی‌های تضاد قبول شوند آن‌ها را می‌نویسد. همچنین می‌توانید <a href="/fa/design-system#theme">در مرورگر خود پوسته بسازید و بررسی کنید</a>.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="closing">
+    <div class="wrap grid">
+      <p class="h1">گیر کرده‌اید، یا نوع تازه‌ای از سرور را وصل می‌کنید؟</p>
+      <p class="lead span-12" style="margin-top: 24px">یک issue باز کنید و بنویسید چه چیزهایی را امتحان کرده‌اید. README هر گام را با جزئیات بیشتر توضیح می‌دهد.</p>
+      <div class="actions">
+        <a class="btn btn-filled" href="https://github.com/paulsonder/patient-app-web/issues">باز کردن issue</a>
+        <a class="btn btn-outlined" href="https://github.com/paulsonder/patient-app-web#readme">خواندن README</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/fa/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">اپ متن‌باز بیمار برای هر سرور FHIR.</p>
+    </div>
+    <nav aria-label="پانویس">
+      <ul>
+        <li><a href="/fa/features">امکانات</a></li>
+        <li><a href="/fa/design-system">سیستم طراحی</a></li>
+        <li><a href="/fa/install">نصب و اتصال</a></li>
+        <li><a href="https://patient-app-web.vercel.app">نسخه نمایشی</a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web">کد منبع در GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>منتشرشده با مجوز Mozilla Public License 2.0.</p>
+      <p style="margin-top: 12px">نسخه نمایشی از بیماران ساختگی استفاده می‌کند. هیچ داده سلامت واقعی در این سایت نمایش داده نمی‌شود.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
