@@ -132,7 +132,7 @@
   "ds.title": "Sistem desain · Patient App",
   "ds.description": "Warna dan tipografi Patient App, serta alat untuk membuat tema Anda sendiri dari satu warna dan memeriksa aksesibilitasnya.",
   "ds.h1": "Sistem desain",
-  "ds.lead": "Material Design 3, dengan huruf Noto Sans. Aplikasi dan situs ini membaca warnanya dari file yang sama, <code>src/theme/theme.json</code>, dan setiap pasangan warna diuji kontrasnya dalam tema terang dan gelap.",
+  "ds.lead": "Berbasis Material Design 3, dengan huruf Noto Sans, dan setiap pasangan warna diuji kontrasnya dalam tema terang dan gelap.",
   "ds.tool.title": "Buat tema",
   "ds.tool.lead": "Pilih warna organisasi Anda. Alat ini membuat kedua tema dengan metode warna Material 3, memeriksa setiap pasangan terhadap aturan aksesibilitas aplikasi, dan memberi Anda file untuk dimasukkan ke aplikasi.",
   "ds.tool.colour": "Warna merek",

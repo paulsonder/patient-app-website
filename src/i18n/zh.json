@@ -132,7 +132,7 @@
   "ds.title": "设计系统 · Patient App",
   "ds.description": "Patient App 的颜色与字体，以及一个用单一颜色生成主题并检查无障碍性的工具。",
   "ds.h1": "设计系统",
-  "ds.lead": "采用 Noto Sans 字体的 Material Design 3。应用和本网站从同一个文件 <code>src/theme/theme.json</code> 读取颜色，每一组颜色搭配都在浅色和深色下检查对比度。",
+  "ds.lead": "基于 Material Design 3，采用 Noto Sans 字体，每一组颜色搭配都在浅色和深色下检查过对比度。",
   "ds.tool.title": "生成主题",
   "ds.tool.lead": "选择您机构的颜色。工具会用 Material 3 的配色方法生成两套主题，按照应用的无障碍规则检查每一组搭配，并给您一个可直接放进应用的文件。",
   "ds.tool.colour": "品牌色",

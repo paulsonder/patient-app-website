@@ -132,7 +132,7 @@
   "ds.title": "Tasarım sistemi · Patient App",
   "ds.description": "Patient App'in renkleri ve yazı tipi, ayrıca tek bir renkten kendi temanızı oluşturup erişilebilirliğini kontrol eden bir araç.",
   "ds.h1": "Tasarım sistemi",
-  "ds.lead": "Noto Sans ile Material Design 3. Uygulama ve bu site renklerini aynı dosyadan, <code>src/theme/theme.json</code>, okur ve her renk çifti açık ile koyu temada kontrast açısından test edilir.",
+  "ds.lead": "Material Design 3 temel alınarak Noto Sans ile hazırlandı; her renk çifti açık ve koyu temada kontrast açısından test edildi.",
   "ds.tool.title": "Tema oluşturun",
   "ds.tool.lead": "Kurumunuzun rengini seçin. Araç, Material 3'ün renk yöntemiyle iki temayı da oluşturur, her çifti uygulamanın erişilebilirlik kurallarına göre denetler ve uygulamaya koyacağınız bir dosya verir.",
   "ds.tool.colour": "Marka rengi",

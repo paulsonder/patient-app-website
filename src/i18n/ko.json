@@ -132,7 +132,7 @@
   "ds.title": "디자인 시스템 · Patient App",
   "ds.description": "Patient App의 색과 글꼴, 그리고 한 가지 색으로 테마를 만들고 접근성을 확인하는 도구.",
   "ds.h1": "디자인 시스템",
-  "ds.lead": "Noto Sans로 구성한 Material Design 3. 앱과 이 사이트는 같은 파일 <code>src/theme/theme.json</code>에서 색을 읽고, 모든 색 조합의 대비를 밝은 테마와 어두운 테마에서 검사합니다.",
+  "ds.lead": "Material Design 3를 기반으로 Noto Sans를 사용하며, 모든 색 조합의 대비를 밝은 테마와 어두운 테마에서 검사했습니다.",
   "ds.tool.title": "테마 만들기",
   "ds.tool.lead": "기관의 색을 고르세요. 도구가 Material 3의 색상 방식으로 두 테마를 만들고, 앱의 접근성 규칙으로 모든 조합을 검사한 뒤 앱에 넣을 파일을 줍니다.",
   "ds.tool.colour": "브랜드 색",

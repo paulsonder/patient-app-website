@@ -132,7 +132,7 @@
   "ds.title": "Mfumo wa usanifu · Patient App",
   "ds.description": "Rangi na herufi za Patient App, na zana ya kutengeneza mandhari yako kutoka kwa rangi moja na kuikagua kwa ufikivu.",
   "ds.h1": "Mfumo wa usanifu",
-  "ds.lead": "Material Design 3, kwa herufi za Noto Sans. Programu na tovuti hii husoma rangi zao kutoka kwenye faili moja, <code>src/theme/theme.json</code>, na kila jozi ya rangi hukaguliwa utofautishaji katika mandhari angavu na meusi.",
+  "ds.lead": "Imejengwa juu ya Material Design 3, kwa herufi za Noto Sans, na kila jozi ya rangi imekaguliwa utofautishaji katika mandhari angavu na meusi.",
   "ds.tool.title": "Tengeneza mandhari",
   "ds.tool.lead": "Chagua rangi ya shirika lako. Zana hii hutengeneza mandhari yote mawili kwa mbinu ya rangi ya Material 3, hukagua kila jozi dhidi ya kanuni za ufikivu za programu, na kukupa faili ya kuweka kwenye programu.",
   "ds.tool.colour": "Rangi ya chapa",

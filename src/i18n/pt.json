@@ -132,7 +132,7 @@
   "ds.title": "Design system · Patient App",
   "ds.description": "As cores e a tipografia do Patient App, e uma ferramenta para criar seu próprio tema a partir de uma cor e verificar a acessibilidade.",
   "ds.h1": "Design system",
-  "ds.lead": "Material Design 3, em Noto Sans. O app e este site leem as cores do mesmo arquivo, <code>src/theme/theme.json</code>, e cada combinação é testada quanto ao contraste no claro e no escuro.",
+  "ds.lead": "Baseado no Material Design 3, em Noto Sans, com cada combinação de cores testada quanto ao contraste no claro e no escuro.",
   "ds.tool.title": "Crie um tema",
   "ds.tool.lead": "Escolha a cor da sua organização. A ferramenta cria os dois temas com o método de cores do Material 3, verifica cada combinação com as regras de acessibilidade do app e entrega um arquivo pronto para o app.",
   "ds.tool.colour": "Cor da marca",
