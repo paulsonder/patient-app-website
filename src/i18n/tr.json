@@ -123,7 +123,7 @@
   "f.stack.t": "Teknoloji",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query ve Vite.",
   "f.design.t": "Açık tasarım",
-  "f.design.b": "Figma tasarımları ve kodla aynı token'lardan üretilen canlı bir <a href=\"{{base}}/design-system\">tasarım sistemi</a>.",
+  "f.design.b": "Tarafsız, sezgisel ve erişilebilir tasarım. Kodla aynı token’lardan üretilen canlı <a href=\"{{base}}/design-system\">tasarım sistemine</a> göz atın.",
   "f.source.t": "Açık kaynak",
   "f.source.b": "MPL 2.0 lisansı. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">Kodu GitHub'da okuyun</a>.",
   "features.closing": "Kurgusal bir aileyle görün ya da kendi sunucunuzu bağlayın.",

@@ -123,7 +123,7 @@
   "f.stack.t": "技术栈",
   "f.stack.b": "React、TypeScript、Material Design 3、TanStack Query 和 Vite。",
   "f.design.t": "开放设计",
-  "f.design.b": "Figma 设计和实时<a href=\"{{base}}/design-system\">设计系统</a>，与代码使用同一套 token 生成。",
+  "f.design.b": "中立、直观且无障碍的设计。查看由与代码相同的令牌生成的实时<a href=\"{{base}}/design-system\">设计系统</a>。",
   "f.source.t": "开源",
   "f.source.b": "MPL 2.0 许可。<a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">在 GitHub 上阅读代码</a>。",
   "features.closing": "用一个虚构的家庭看看效果，或连接您自己的服务器。",

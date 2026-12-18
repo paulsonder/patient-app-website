@@ -123,7 +123,7 @@
   "f.stack.t": "Tech stack",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query and Vite.",
   "f.design.t": "Open design",
-  "f.design.b": "Figma designs and a live <a href=\"{{base}}/design-system\">design system</a> generated from the same tokens as the code.",
+  "f.design.b": "Neutral, intuitive and accessible design. View the live <a href=\"{{base}}/design-system\">design system</a> generated from the same tokens as the code.",
   "f.source.t": "Open source",
   "f.source.b": "MPL 2.0 licence. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">Read the code on GitHub</a>.",
   "features.closing": "See it with a made-up family, or connect your own server.",

@@ -123,7 +123,7 @@
   "f.stack.t": "التقنيات",
   "f.stack.b": "React وTypeScript وMaterial Design 3 وTanStack Query وVite.",
   "f.design.t": "تصميم مفتوح",
-  "f.design.b": "تصاميم Figma و<a href=\"{{base}}/design-system\">نظام تصميم</a> حيّ يُولَّد من الرموز نفسها التي تستخدمها الشيفرة.",
+  "f.design.b": "تصميم محايد وبديهي وسهل الوصول. اطّلع على <a href=\"{{base}}/design-system\">نظام التصميم</a> الحيّ المُولَّد من الرموز نفسها التي تستخدمها الشيفرة.",
   "f.source.t": "مفتوح المصدر",
   "f.source.b": "رخصة MPL 2.0. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">اقرأ الشيفرة على GitHub</a>.",
   "features.closing": "جرّبه مع عائلة وهمية، أو اربطه بخادمك.",

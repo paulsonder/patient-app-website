@@ -123,7 +123,7 @@
   "f.stack.t": "فناوری‌ها",
   "f.stack.b": "React، TypeScript، Material Design 3، TanStack Query و Vite.",
   "f.design.t": "طراحی باز",
-  "f.design.b": "طراحی‌های Figma و <a href=\"{{base}}/design-system\">سیستم طراحی</a> زنده که از همان توکن‌های کد ساخته می‌شوند.",
+  "f.design.b": "طراحی بی‌طرف، شهودی و دسترس‌پذیر. <a href=\"{{base}}/design-system\">سامانهٔ طراحی</a> زنده را ببینید که از همان توکن‌های کد ساخته می‌شود.",
   "f.source.t": "متن‌باز",
   "f.source.b": "مجوز MPL 2.0. <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">کد را در GitHub بخوانید</a>.",
   "features.closing": "با یک خانواده ساختگی ببینید، یا سرور خودتان را وصل کنید.",

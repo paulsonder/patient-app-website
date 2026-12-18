@@ -123,7 +123,7 @@
   "f.stack.t": "প্রযুক্তি",
   "f.stack.b": "React, TypeScript, Material Design 3, TanStack Query ও Vite।",
   "f.design.t": "উন্মুক্ত ডিজাইন",
-  "f.design.b": "Figma ডিজাইন এবং একটি লাইভ <a href=\"{{base}}/design-system\">ডিজাইন সিস্টেম</a>, কোডের একই টোকেন থেকে তৈরি।",
+  "f.design.b": "নিরপেক্ষ, সহজবোধ্য ও সবার জন্য ব্যবহারযোগ্য ডিজাইন। কোডের একই টোকেন থেকে তৈরি লাইভ <a href=\"{{base}}/design-system\">ডিজাইন সিস্টেম</a> দেখুন।",
   "f.source.t": "ওপেন সোর্স",
   "f.source.b": "MPL 2.0 লাইসেন্স। <a href=\"https://github.com/paulsonder/patient-app-web\" style=\"color: inherit\">GitHub-এ কোড পড়ুন</a>।",
   "features.closing": "একটি কাল্পনিক পরিবার দিয়ে দেখুন, অথবা আপনার নিজের সার্ভার যুক্ত করুন।",
