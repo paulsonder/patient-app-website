@@ -55,9 +55,6 @@
   "home.s3.b": "Toleo tuli la wavuti mnaloweza kuhifadhi popote kwa gharama nafuu. Hakuna seva inayohifadhi data za wagonjwa.",
   "home.s4.t": "Inawekwa kwa vigezo vya mazingira",
   "home.s4.b": "Ongeza kituo bila kubadilisha msimbo wowote.",
-  "home.sys.standards": "Viwango na istilahi",
-  "home.sys.ips": "International Patient Summary",
-  "home.sys.smart": "SMART on FHIR pamoja na PKCE",
   "home.sys.more": "Jinsi ya kuisakinisha na kuiunganisha",
   "home.why.title": "Kwa nini tuliijenga",
   "home.w1.t": "Wagonjwa wanapata data zao",
@@ -283,5 +280,9 @@
   "news.lead": "Taarifa mpya kutoka mradi, na njia unazoweza kusaidia.",
   "news.inEnglish": "Makala ziko kwa Kiingereza.",
   "news.back": "Habari zote",
-  "og.siteAlt": "“A patient app for any FHIR server”, kando ya skrini ya Huduma yangu ya programu kwenye simu."
+  "og.siteAlt": "“A patient app for any FHIR server”, kando ya skrini ya Huduma yangu ya programu kwenye simu.",
+  "home.s5.t": "Imejengwa juu ya viwango",
+  "home.s5.b": "HL7 FHIR R4, pamoja na kuingia kwa SMART on FHIR kwa kutumia PKCE. Wagonjwa wanaweza kushiriki Muhtasari wa Kimataifa wa Mgonjwa.",
+  "home.s6.t": "Istilahi sanifu",
+  "home.s6.b": "SNOMED CT kwa magonjwa na mzio, LOINC kwa vipimo vya maabara, WHO ATC kwa dawa, CVX kwa chanjo na UCUM kwa vipimo."
 }

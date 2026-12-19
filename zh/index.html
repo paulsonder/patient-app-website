@@ -158,14 +158,13 @@
       </div>
       <div class="body">
         <ul class="ruled">
+          <li><h3>基于标准</h3><p>采用 HL7 FHIR R4，通过使用 PKCE 的 SMART on FHIR 登录。患者可以分享国际患者摘要。</p></li>
           <li><h3>兼容任何符合规范的服务器</h3><p>应用会读取服务器的 capability statement，并根据每家机构共享的内容自动调整。</p></li>
+          <li><h3>标准术语</h3><p>SNOMED CT 用于疾病和过敏，LOINC 用于化验，WHO ATC 用于药物，CVX 用于疫苗，UCUM 用于单位。</p></li>
           <li><h3>设计上只读</h3><p>它无法修改临床记录。</p></li>
           <li><h3>没有后端</h3><p>静态 Web 构建，可低成本托管在任何地方。没有服务器保存患者数据。</p></li>
           <li><h3>通过环境变量配置</h3><p>无需改代码即可添加机构。</p></li>
         </ul>
-        <div class="standards" aria-label="标准与术语">
-          <span class="chip">HL7 FHIR R4</span><span class="chip">带 PKCE 的 SMART on FHIR</span><span class="chip">国际患者摘要（IPS）</span><span class="chip">SNOMED CT</span><span class="chip">LOINC</span><span class="chip">WHO ATC</span><span class="chip">CVX</span><span class="chip">UCUM</span>
-        </div>
         <figure class="screen screen-desktop"><picture><source srcset="/assets/img/app-dd-care.webp" media="(prefers-color-scheme: dark)" data-theme-source="dark"><img src="/assets/img/app-d-care.webp" width="2560" height="1600" alt="电脑屏幕上的应用，显示“我的护理”，导航位于左侧。" loading="lazy"></picture></figure>
         <p class="after-list" style="margin-top: 32px"><a href="/zh/install">如何安装与连接</a></p>
       </div>

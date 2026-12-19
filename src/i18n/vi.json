@@ -55,9 +55,6 @@
   "home.s3.b": "Bản build web tĩnh có thể lưu trữ ở bất cứ đâu với chi phí thấp. Không máy chủ nào giữ dữ liệu người bệnh.",
   "home.s4.t": "Cấu hình bằng biến môi trường",
   "home.s4.b": "Thêm cơ sở mới mà không cần sửa mã.",
-  "home.sys.standards": "Tiêu chuẩn và thuật ngữ",
-  "home.sys.ips": "International Patient Summary",
-  "home.sys.smart": "SMART on FHIR với PKCE",
   "home.sys.more": "Cách cài đặt và kết nối",
   "home.why.title": "Vì sao chúng tôi làm ứng dụng này",
   "home.w1.t": "Người bệnh có được dữ liệu của mình",
@@ -283,5 +280,9 @@
   "news.lead": "Tin mới từ dự án và những cách bạn có thể giúp.",
   "news.inEnglish": "Các bài viết bằng tiếng Anh.",
   "news.back": "Tất cả tin tức",
-  "og.siteAlt": "“A patient app for any FHIR server”, bên cạnh màn hình Chăm sóc của tôi trên điện thoại."
+  "og.siteAlt": "“A patient app for any FHIR server”, bên cạnh màn hình Chăm sóc của tôi trên điện thoại.",
+  "home.s5.t": "Dựa trên tiêu chuẩn",
+  "home.s5.b": "HL7 FHIR R4, đăng nhập bằng SMART on FHIR với PKCE. Bệnh nhân có thể chia sẻ Bản tóm tắt bệnh nhân quốc tế.",
+  "home.s6.t": "Thuật ngữ chuẩn",
+  "home.s6.b": "SNOMED CT cho bệnh và dị ứng, LOINC cho xét nghiệm, WHO ATC cho thuốc, CVX cho vắc-xin và UCUM cho đơn vị đo."
 }

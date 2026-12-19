@@ -55,9 +55,6 @@
   "home.s3.b": "Build web statis yang bisa di-host di mana saja dengan biaya rendah. Tidak ada server yang menyimpan data pasien.",
   "home.s4.t": "Diatur lewat variabel lingkungan",
   "home.s4.b": "Tambahkan fasilitas tanpa mengubah kode.",
-  "home.sys.standards": "Standar dan terminologi",
-  "home.sys.ips": "International Patient Summary",
-  "home.sys.smart": "SMART on FHIR dengan PKCE",
   "home.sys.more": "Cara memasang dan menghubungkannya",
   "home.why.title": "Mengapa kami membuatnya",
   "home.w1.t": "Pasien mendapatkan datanya sendiri",
@@ -283,5 +280,9 @@
   "news.lead": "Kabar terbaru dari proyek, dan cara Anda bisa membantu.",
   "news.inEnglish": "Artikel ditulis dalam bahasa Inggris.",
   "news.back": "Semua berita",
-  "og.siteAlt": "“A patient app for any FHIR server”, di samping layar Perawatan saya pada ponsel."
+  "og.siteAlt": "“A patient app for any FHIR server”, di samping layar Perawatan saya pada ponsel.",
+  "home.s5.t": "Berbasis standar",
+  "home.s5.b": "HL7 FHIR R4, dengan masuk melalui SMART on FHIR menggunakan PKCE. Pasien dapat membagikan Ringkasan Pasien Internasional.",
+  "home.s6.t": "Terminologi standar",
+  "home.s6.b": "SNOMED CT untuk penyakit dan alergi, LOINC untuk tes laboratorium, WHO ATC untuk obat, CVX untuk vaksin, dan UCUM untuk satuan."
 }
