@@ -18,7 +18,7 @@
   "cta.install": "Pasang dan hubungkan",
   "cta.openDemo": "Buka demo langsung",
   "home.title": "Patient App: aplikasi pasien sumber terbuka untuk server FHIR apa pun",
-  "home.description": "Pasien masuk melalui klinik atau rumah sakit mereka sendiri dan melihat rekam kesehatan di ponsel atau komputer apa pun. Tanpa instalasi, tanpa backend, tanpa terikat vendor.",
+  "home.description": "Pasien memiliki rekam kesehatannya sendiri dan membawanya ke mana pun, dari satu klinik ke klinik lain dan dari satu negara ke negara lain. Tidak ada yang perlu dipasang, tanpa backend, dan tanpa ketergantungan pada vendor.",
   "home.hero.title": "Aplikasi pasien untuk server FHIR apa&nbsp;pun",
   "home.hero.lead": "Pasien memiliki rekam kesehatannya sendiri dan membawanya ke mana pun, dari satu klinik ke klinik lain dan dari satu negara ke negara lain. Tidak ada yang perlu dipasang, tanpa backend, dan tanpa ketergantungan pada vendor.",
   "alt.care": "Layar Perawatan saya: janji temu berikutnya dengan petunjuk arah dan tambah ke kalender, serta resep aktif.",
@@ -282,5 +282,6 @@
   "news.h1": "Berita",
   "news.lead": "Kabar terbaru dari proyek, dan cara Anda bisa membantu.",
   "news.inEnglish": "Artikel ditulis dalam bahasa Inggris.",
-  "news.back": "Semua berita"
+  "news.back": "Semua berita",
+  "og.siteAlt": "“A patient app for any FHIR server”, di samping layar Perawatan saya pada ponsel."
 }

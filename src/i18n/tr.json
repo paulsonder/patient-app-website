@@ -18,7 +18,7 @@
   "cta.install": "Kur ve bağla",
   "cta.openDemo": "Canlı demoyu aç",
   "home.title": "Patient App: her FHIR sunucusu için açık kaynaklı bir hasta uygulaması",
-  "home.description": "Hastalar kendi kliniği veya hastanesiyle giriş yapar ve sağlık kayıtlarını her telefonda ya da bilgisayarda görür. Kurulacak bir şey yok, backend yok, tek bir sağlayıcıya bağımlılık yok.",
+  "home.description": "Hastalar sağlık kayıtlarının sahibidir ve onları bir klinikten diğerine, bir ülkeden başka bir ülkeye yanlarında taşır. Kurulacak bir şey, arka uç ya da bir sağlayıcıya bağımlılık yoktur.",
   "home.hero.title": "Her FHIR sunucusu için bir hasta&nbsp;uygulaması",
   "home.hero.lead": "Hastalar sağlık kayıtlarının sahibidir ve onları bir klinikten diğerine, bir ülkeden başka bir ülkeye yanlarında taşır. Kurulacak bir şey, arka uç ya da bir sağlayıcıya bağımlılık yoktur.",
   "alt.care": "Bakımım ekranı: yol tarifi ve takvime ekleme ile sonraki randevu, ayrıca etkin reçeteler.",
@@ -282,5 +282,6 @@
   "news.h1": "Haberler",
   "news.lead": "Projeden haberler ve nasıl yardım edebileceğiniz.",
   "news.inEnglish": "Yazılar İngilizcedir.",
-  "news.back": "Tüm haberler"
+  "news.back": "Tüm haberler",
+  "og.siteAlt": "“A patient app for any FHIR server”, telefonda uygulamanın Bakımım ekranının yanında."
 }

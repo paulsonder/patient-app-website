@@ -18,7 +18,7 @@
   "cta.install": "Sakinisha na unganisha",
   "cta.openDemo": "Fungua onyesho",
   "home.title": "Patient App: programu huria ya wagonjwa kwa seva yoyote ya FHIR",
-  "home.description": "Wagonjwa huingia kupitia kliniki au hospitali yao na kuona rekodi yao ya afya kwenye simu au kompyuta yoyote. Hakuna cha kusakinisha, hakuna backend wala kufungwa kwa mtoa huduma mmoja.",
+  "home.description": "Wagonjwa wanamiliki rekodi zao za afya na kuzibeba popote, kutoka kliniki moja hadi nyingine na kutoka nchi moja hadi nyingine. Hakuna cha kusakinisha, hakuna backend wala kufungwa kwa mtoa huduma mmoja.",
   "home.hero.title": "Programu ya wagonjwa kwa seva yoyote ya&nbsp;FHIR",
   "home.hero.lead": "Wagonjwa wanamiliki rekodi zao za afya na kuzibeba popote, kutoka kliniki moja hadi nyingine na kutoka nchi moja hadi nyingine. Hakuna cha kusakinisha, hakuna backend wala kufungwa kwa mtoa huduma mmoja.",
   "alt.care": "Skrini ya Huduma yangu: miadi ijayo pamoja na maelekezo na kuongeza kwenye kalenda, na maagizo hai ya dawa.",
@@ -282,5 +282,6 @@
   "news.h1": "Habari",
   "news.lead": "Taarifa mpya kutoka mradi, na njia unazoweza kusaidia.",
   "news.inEnglish": "Makala ziko kwa Kiingereza.",
-  "news.back": "Habari zote"
+  "news.back": "Habari zote",
+  "og.siteAlt": "“A patient app for any FHIR server”, kando ya skrini ya Huduma yangu ya programu kwenye simu."
 }

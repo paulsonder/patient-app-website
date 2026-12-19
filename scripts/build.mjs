@@ -67,6 +67,35 @@ for (const lang of languages) {
   const inEnglish = lang.code === "en" ? "" : ' lang="en" dir="ltr"';
   if (base) mkdirSync(`${root}${lang.code}/news`, { recursive: true });
 
+  // Open Graph and X card tags, so links shared in chats and social posts show a title, text and image.
+  const ogLocale = (l) => l.tag.replace("-", "_");
+  const social = ({ title, description, slug, image, imageAlt, article }) => {
+    const url = `${SITE}${base}/${slug}`;
+    const tags = [
+      // An article's text is the same English in every language, so its copies point to the English page.
+      `<link rel="canonical" href="${article ? `${SITE}/${slug}` : url}">`,
+      `<meta property="og:type" content="${article ? "article" : "website"}">`,
+      `<meta property="og:site_name" content="Patient App">`,
+      `<meta property="og:title" content="${title}">`,
+      `<meta property="og:description" content="${description}">`,
+      `<meta property="og:url" content="${url}">`,
+      `<meta property="og:locale" content="${ogLocale(lang)}">`,
+      ...languages.filter((l) => l.code !== lang.code).map((l) => `<meta property="og:locale:alternate" content="${ogLocale(l)}">`),
+      `<meta property="og:image" content="${SITE}/assets/img/og/${image}.png">`,
+      `<meta property="og:image:type" content="image/png">`,
+      `<meta property="og:image:width" content="1200">`,
+      `<meta property="og:image:height" content="630">`,
+      `<meta property="og:image:alt" content="${imageAlt}">`,
+      ...(article ? [`<meta property="article:published_time" content="${article.date}">`, `<meta property="article:section" content="News">`] : []),
+      `<meta name="twitter:card" content="summary_large_image">`,
+      `<meta name="twitter:title" content="${title}">`,
+      `<meta name="twitter:description" content="${description}">`,
+      `<meta name="twitter:image" content="${SITE}/assets/img/og/${image}.png">`,
+      `<meta name="twitter:image:alt" content="${imageAlt}">`,
+    ];
+    return tags.join("\n  ");
+  };
+
   const render = (source, slug, out, label, head) => {
     const langLinks = languages.map((l) => {
       const href = `${l.code === "en" ? "" : `/${l.code}`}/${slug}`;
@@ -74,7 +103,13 @@ for (const lang of languages) {
     }).join("");
     const alternates = languages.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}${l.code === "en" ? "" : `/${l.code}`}/${slug}">`).join("\n  ") +
       `\n  <link rel="alternate" hreflang="x-default" href="${SITE}/${slug}">`;
-    const fillHead = (title, desc) => partials.head.replace("{{title}}", title.replace(/&nbsp;/g, " ")).replace("{{description}}", attr(desc)).replace("{{alternates}}", alternates);
+    const fillHead = (title, desc) => {
+      const plain = title.replace(/&nbsp;/g, " ");
+      // The share title drops the " · Patient App" suffix: og:site_name already says it.
+      const shareTitle = attr(plain.replace(/ · Patient App$/, ""));
+      const tags = social({ title: shareTitle, description: attr(desc), slug, image: head?.image ?? "site", imageAlt: attr(head?.imageAlt ?? t("og.siteAlt")), article: head?.article });
+      return partials.head.replace("{{title}}", plain).replace("{{social}}", () => tags).replace("{{description}}", attr(desc)).replace("{{alternates}}", alternates);
+    };
 
     let html = source
       .replace("{{head:raw}}", () => fillHead(head.title, head.description))
@@ -110,7 +145,7 @@ for (const lang of languages) {
         date: a.date, dateLabel: dateLabel(a.date), lang: inEnglish, title: a.title, summary: a.summary, body: a.body,
         note: lang.code === "en" ? "" : `<p class="news-note">${t("news.inEnglish")}</p>`,
       })[k]);
-    render(page, `news/${a.slug}`, `news/${a.slug}.html`, `src/news/${a.slug}.html`, { title: `${a.title} · Patient App`, description: a.summary });
+    render(page, `news/${a.slug}`, `news/${a.slug}.html`, `src/news/${a.slug}.html`, { title: `${a.title} · Patient App`, description: a.summary, image: `news-${a.slug}`, imageAlt: `“${a.title}”, beside the app’s My care screen on a phone.`, article: a });
   }
 }
 console.log(`Built ${pages.length} pages and ${articles.length} articles in ${languages.length} languages.`);

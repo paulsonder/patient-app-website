@@ -34,6 +34,7 @@ npm start       # http://localhost:8080
 | `src/pages/*.html` | Page templates. Text is `{{t:key}}`; `scripts/build.mjs` fills it in from `src/i18n/` for each language. |
 | `src/news/*.html` | News articles, in English. A short header (`title`, `date` as YYYY-MM-DD, `summary`) between `---` lines, then the HTML body. The build adds each one to the news page, newest first, and makes `news/<file name>` in every language, with the page around it translated. |
 | `src/templates/article.html` | The layout for a news article |
+| `assets/img/og/` | Share images for link previews (1200×630): `site.png` for the pages and `news-<slug>.png` for each article. Remake them with `python3 scripts/og-images.py` after adding an article or changing a title. The build adds the Open Graph and X card tags to every page. |
 | `src/i18n/en.json` | English text. Add a key here first; other languages fall back to English until translated, and the build lists what's missing. |
 | `src/i18n/<code>.json`, `src/i18n/languages.json` | Translations and the language list (same codes as the app) |
 | `assets/css/site.css` | Layout and type: a 12-column grid, Noto Sans, Material 3 controls |
