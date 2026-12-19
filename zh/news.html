@@ -1,0 +1,96 @@
+<!-- Built from src/pages/news.html and src/i18n/zh.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新闻 · Patient App</title>
+  <meta name="description" content="Patient App 项目的最新动态。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/news">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/news">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/news">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/news">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/news">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/news">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/news">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/news">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/news">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/news">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/news">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/news">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/news">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/news">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/news">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/news">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/news">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/news">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/news">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="主菜单">
+      <a href="/zh/features" data-page="features">功能</a>
+      <a href="/zh/design-system" data-page="design-system">设计系统</a>
+      <a href="/zh/install" data-page="install">安装与连接</a>
+      <a href="/zh/news" data-page="news" aria-current="page">新闻</a>
+      <a href="https://github.com/paulsonder/patient-app-web" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (在新标签页中打开)</span></a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">语言: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>中文（简体）</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/news" lang="en" hreflang="en">English</a></li><li><a href="/de/news" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/news" lang="es" hreflang="es">Español</a></li><li><a href="/fr/news" lang="fr" hreflang="fr">Français</a></li><li><a href="/id/news" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/sw/news" lang="sw" hreflang="sw">Kiswahili</a></li><li><a href="/pt/news" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/vi/news" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/tr/news" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/ru/news" lang="ru" hreflang="ru">Русский</a></li><li><a href="/hi/news" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/bn/news" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/zh/news" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文（简体）</a></li><li><a href="/ja/news" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/news" lang="ko" hreflang="ko">한국어</a></li><li><a href="/ar/news" lang="ar" hreflang="ar">العربية</a></li><li><a href="/fa/news" lang="fa" hreflang="fa">فارسی</a></li><li><a href="/ur/news" lang="ur" hreflang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="切换到深色主题" title="切换到深色主题" data-to-dark="切换到深色主题" data-to-light="切换到浅色主题"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">新闻</h1>
+      <p class="lead span-12">项目的最新动态，以及你可以如何参与。</p>
+    </div>
+  </section>
+  <section class="wrap" aria-labelledby="news-list-title">
+    <h2 class="visually-hidden" id="news-list-title">新闻</h2>
+    <p class="news-note">文章为英文。</p><ol class="news-list">
+      <li><time datetime="2026-12-19">2026年12月19日</time><div><h3 class="h3" lang="en" dir="ltr"><a href="/zh/news/help-check-translations">Help us check our translations</a></h3><p lang="en" dir="ltr">Patient App and this website are available in 18 languages. If you speak one of them, you can help make sure they read naturally and use the right medical words.</p></div></li>
+      <li><time datetime="2026-12-19">2026年12月19日</time><div><h3 class="h3" lang="en" dir="ltr"><a href="/zh/news/introducing-patient-app">Introducing Patient App</a></h3><p lang="en" dir="ltr">An open-source app that lets patients see their own health record and take it with them, built on the FHIR servers clinics already run.</p></div></li></ol>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/zh/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">适用于任何 FHIR 服务器的开源患者应用。</p>
+    </div>
+    <nav aria-label="页脚">
+      <ul>
+        <li><a href="/zh/features">功能</a></li>
+        <li><a href="/zh/design-system">设计系统</a></li>
+        <li><a href="/zh/install">安装与连接</a></li>
+        <li><a href="/zh/news">新闻</a></li>
+        <li><a href="https://patient-app-web.vercel.app" target="_blank" rel="noopener">在线演示<span class="visually-hidden"> (在新标签页中打开)</span></a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web" target="_blank" rel="noopener">GitHub 上的源代码<span class="visually-hidden"> (在新标签页中打开)</span></a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>依据 Mozilla Public License 2.0 发布。</p>
+      <p style="margin-top: 12px">演示使用虚构患者。本网站不显示任何真实健康数据。</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

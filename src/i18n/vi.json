@@ -275,5 +275,12 @@
   "js.adjust.onDark": "{ratio} trên nền tối",
   "js.adjust.low": "quá thấp cho chữ",
   "f.security.t": "An toàn ngay từ đầu",
-  "f.security.b": "Đăng nhập dùng SMART on FHIR với PKCE, và ứng dụng chỉ kết nối tới các máy chủ bạn cấu hình. Content Security Policy chỉ cho phép chạy mã của chính ứng dụng. Dữ liệu phiên chỉ nằm trong thẻ trình duyệt và bị xóa khi đăng xuất; mặc định không có token dài hạn, phân tích hay lệnh gọi tới bên thứ ba. Dữ liệu từ máy chủ luôn hiển thị dưới dạng văn bản, không bao giờ dưới dạng HTML."
+  "f.security.b": "Đăng nhập dùng SMART on FHIR với PKCE, và ứng dụng chỉ kết nối tới các máy chủ bạn cấu hình. Content Security Policy chỉ cho phép chạy mã của chính ứng dụng. Dữ liệu phiên chỉ nằm trong thẻ trình duyệt và bị xóa khi đăng xuất; mặc định không có token dài hạn, phân tích hay lệnh gọi tới bên thứ ba. Dữ liệu từ máy chủ luôn hiển thị dưới dạng văn bản, không bao giờ dưới dạng HTML.",
+  "nav.news": "Tin tức",
+  "news.title": "Tin tức · Patient App",
+  "news.description": "Tin mới từ dự án Patient App.",
+  "news.h1": "Tin tức",
+  "news.lead": "Tin mới từ dự án và những cách bạn có thể giúp.",
+  "news.inEnglish": "Các bài viết bằng tiếng Anh.",
+  "news.back": "Tất cả tin tức"
 }

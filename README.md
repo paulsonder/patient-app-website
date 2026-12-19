@@ -32,6 +32,8 @@ npm start       # http://localhost:8080
 | Path | What it is |
 | --- | --- |
 | `src/pages/*.html` | Page templates. Text is `{{t:key}}`; `scripts/build.mjs` fills it in from `src/i18n/` for each language. |
+| `src/news/*.html` | News articles, in English. A short header (`title`, `date` as YYYY-MM-DD, `summary`) between `---` lines, then the HTML body. The build adds each one to the news page, newest first, and makes `news/<file name>` in every language, with the page around it translated. |
+| `src/templates/article.html` | The layout for a news article |
 | `src/i18n/en.json` | English text. Add a key here first; other languages fall back to English until translated, and the build lists what's missing. |
 | `src/i18n/<code>.json`, `src/i18n/languages.json` | Translations and the language list (same codes as the app) |
 | `assets/css/site.css` | Layout and type: a 12-column grid, Noto Sans, Material 3 controls |

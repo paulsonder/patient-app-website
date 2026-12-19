@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+  {{head:news.title:news.description}}
+</head>
+<body>
+{{header:news}}
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap grid">
+      <h1 class="h1" style="grid-column: 1 / span 9">{{t:news.h1}}</h1>
+      <p class="lead span-12">{{t:news.lead}}</p>
+    </div>
+  </section>
+  <section class="wrap" aria-labelledby="news-list-title">
+    <h2 class="visually-hidden" id="news-list-title">{{t:news.h1}}</h2>
+    {{newsnote}}<ol class="news-list">{{newslist}}</ol>
+  </section>
+</main>
+{{footer}}
+</body>
+</html>

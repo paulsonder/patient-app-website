@@ -11,6 +11,9 @@
 //                         (add :invert to show the other theme, :eager to skip lazy loading)
 //   {{base}}              the language's path prefix: "" for English, "/fr" for French
 //   {{strings:prefix}}    the strings whose keys start with prefix, as JSON, for scripts
+//   {{newslist}}          the news articles in src/news/, newest first (news page)
+//
+// News articles in src/news/*.html become news/<slug>.html through src/templates/article.html.
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -37,6 +40,16 @@ const shot = (name, alt, opts) => {
     `<img src="/assets/img/app-${light}.webp" width="${w}" height="${h}" alt="${alt}"${opts.includes("eager") ? "" : ' loading="lazy"'}></picture>`;
 };
 
+// News articles: src/news/<slug>.html, a short header (title, date, summary) then the HTML body.
+// They're written in English; other languages show them with translated page chrome and a note.
+const articles = readdirSync(`${root}src/news`).filter((f) => f.endsWith(".html")).map((f) => {
+  const [, head, body] = read(`src/news/${f}`).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  const meta = Object.fromEntries(head.split("\n").map((l) => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()]));
+  return { slug: f.replace(/\.html$/, ""), ...meta, body: body.trim() };
+}).sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+const articleTemplate = read("src/templates/article.html");
+mkdirSync(`${root}news`, { recursive: true });
+
 const missing = new Map(); // language → keys shown in English
 for (const lang of languages) {
   const dict = lang.code === "en" ? en : JSON.parse(read(`src/i18n/${lang.code}.json`));
@@ -49,23 +62,30 @@ for (const lang of languages) {
     return en[key];
   };
   const attr = (s) => s.replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/"/g, "&quot;");
-  if (base) mkdirSync(`${root}${lang.code}`, { recursive: true });
+  // Western digits and the Gregorian calendar everywhere, as in the app.
+  const dateLabel = (iso) => new Intl.DateTimeFormat(`${lang.tag}-u-nu-latn-ca-gregory`, { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${iso}T00:00:00Z`));
+  const inEnglish = lang.code === "en" ? "" : ' lang="en" dir="ltr"';
+  if (base) mkdirSync(`${root}${lang.code}/news`, { recursive: true });
 
-  for (const file of pages) {
-    const slug = file === "index.html" ? "" : file.replace(/\.html$/, "");
+  const render = (source, slug, out, label, head) => {
     const langLinks = languages.map((l) => {
       const href = `${l.code === "en" ? "" : `/${l.code}`}/${slug}`;
       return `<li><a href="${href}" lang="${l.tag}" hreflang="${l.tag}"${l.code === lang.code ? ' aria-current="true"' : ""}>${l.name}</a></li>`;
     }).join("");
     const alternates = languages.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}${l.code === "en" ? "" : `/${l.code}`}/${slug}">`).join("\n  ") +
       `\n  <link rel="alternate" hreflang="x-default" href="${SITE}/${slug}">`;
+    const fillHead = (title, desc) => partials.head.replace("{{title}}", title.replace(/&nbsp;/g, " ")).replace("{{description}}", attr(desc)).replace("{{alternates}}", alternates);
 
-    let html = read(`src/pages/${file}`)
-      .replace(/\{\{head:([\w.]+):([\w.]+)\}\}/, (_, title, desc) => partials.head.replace("{{title}}", t(title).replace(/&nbsp;/g, " ")).replace("{{description}}", attr(t(desc))).replace("{{alternates}}", alternates))
+    let html = source
+      .replace("{{head:raw}}", () => fillHead(head.title, head.description))
+      .replace(/\{\{head:([\w.]+):([\w.]+)\}\}/, (_, title, desc) => fillHead(t(title), t(desc)))
       .replace(/\{\{header:([\w-]+)\}\}/, (_, page) => partials.header.replace(new RegExp(`(data-page="${page}")`), '$1 aria-current="page"'))
       .replace("{{footer}}", partials.footer)
       .replace("{{langlinks}}", langLinks)
       .replace(/\{\{langname\}\}/g, lang.name)
+      .replace("{{newsnote}}", () => lang.code === "en" ? "" : `<p class="news-note">${t("news.inEnglish")}</p>`)
+      .replace("{{newslist}}", () => articles.map((a) => `
+      <li><time datetime="${a.date}">${dateLabel(a.date)}</time><div><h3 class="h3"${inEnglish}><a href="{{base}}/news/${a.slug}">${a.title}</a></h3><p${inEnglish}>${a.summary}</p></div></li>`).join(""))
       .replace(/\{\{strings:([\w.]+)\}\}/g, (_, prefix) => JSON.stringify(Object.fromEntries(Object.keys(en).filter((k) => k.startsWith(prefix)).map((k) => [k, t(k)]))).replace(/</g, "\\u003c"))
       .replace(/\{\{shot:([\w-]+):([\w.]+)((?::\w+)*)\}\}/g, (_, name, alt, opts) => shot(name, attr(t(alt)), opts))
       .replace(/\{\{attr:([\w.]+)\}\}/g, (_, key) => attr(t(key)))
@@ -78,9 +98,20 @@ for (const lang of languages) {
       .replace(/<a ([^>]*href="https:\/\/(?:github\.com|patient-app-web\.vercel\.app)[^"]*"[^>]*)>([\s\S]*?)<\/a>/g, (whole, attrs, text) =>
         /target=/.test(attrs) ? whole : `<a ${attrs} target="_blank" rel="noopener">${text}<span class="visually-hidden"> (${t("a11y.newTab")})</span></a>`);
     const leftover = html.match(/\{\{[^}]+\}\}/);
-    if (leftover) throw new Error(`${lang.code}/${file}: unfilled placeholder ${leftover[0]}`);
-    writeFileSync(`${root}${base ? `${lang.code}/` : ""}${file}`, `<!-- Built from src/pages/${file} and src/i18n/${lang.code}.json by scripts/build.mjs. Edit those, then run npm run build. -->\n${html}`);
+    if (leftover) throw new Error(`${lang.code}/${out}: unfilled placeholder ${leftover[0]}`);
+    writeFileSync(`${root}${base ? `${lang.code}/` : ""}${out}`, `<!-- Built from ${label} and src/i18n/${lang.code}.json by scripts/build.mjs. Edit those, then run npm run build. -->\n${html}`);
+  };
+
+  for (const file of pages) render(read(`src/pages/${file}`), file === "index.html" ? "" : file.replace(/\.html$/, ""), file, `src/pages/${file}`);
+  for (const a of articles) {
+    // Article text may contain {{base}}; the rest of the template is filled by render().
+    const page = articleTemplate
+      .replace(/\{\{article:(date|dateLabel|lang|title|summary|note|body)\}\}/g, (_, k) => ({
+        date: a.date, dateLabel: dateLabel(a.date), lang: inEnglish, title: a.title, summary: a.summary, body: a.body,
+        note: lang.code === "en" ? "" : `<p class="news-note">${t("news.inEnglish")}</p>`,
+      })[k]);
+    render(page, `news/${a.slug}`, `news/${a.slug}.html`, `src/news/${a.slug}.html`, { title: `${a.title} · Patient App`, description: a.summary });
   }
 }
-console.log(`Built ${pages.length} pages in ${languages.length} languages.`);
+console.log(`Built ${pages.length} pages and ${articles.length} articles in ${languages.length} languages.`);
 for (const [code, keys] of missing) console.log(`  ${code}: ${keys.size} strings not translated yet, shown in English`);
