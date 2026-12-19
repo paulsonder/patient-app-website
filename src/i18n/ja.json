@@ -55,9 +55,6 @@
   "home.s3.b": "どこにでも低コストでホスティングできる静的な Web ビルド。患者データを保持するサーバーはありません。",
   "home.s4.t": "環境変数で設定",
   "home.s4.b": "コードを変更せずに施設を追加できます。",
-  "home.sys.standards": "標準と用語体系",
-  "home.sys.ips": "国際患者サマリー（IPS）",
-  "home.sys.smart": "PKCE 対応の SMART on FHIR",
   "home.sys.more": "導入と接続の方法",
   "home.why.title": "このアプリをつくった理由",
   "home.w1.t": "患者が自分のデータを手にできる",
@@ -283,5 +280,9 @@
   "news.lead": "プロジェクトの最新情報と、ご協力いただける方法。",
   "news.inEnglish": "記事は英語です。",
   "news.back": "ニュース一覧",
-  "og.siteAlt": "「A patient app for any FHIR server」の文字と、スマートフォンに表示したアプリの「マイケア」画面。"
+  "og.siteAlt": "「A patient app for any FHIR server」の文字と、スマートフォンに表示したアプリの「マイケア」画面。",
+  "home.s5.t": "標準規格に準拠",
+  "home.s5.b": "HL7 FHIR R4 に対応し、PKCE を使った SMART on FHIR でサインインします。患者は国際患者サマリーを共有できます。",
+  "home.s6.t": "標準用語体系",
+  "home.s6.b": "病名とアレルギーに SNOMED CT、検査に LOINC、医薬品に WHO ATC、ワクチンに CVX、単位に UCUM を使用します。"
 }

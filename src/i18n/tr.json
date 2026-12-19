@@ -55,9 +55,6 @@
   "home.s3.b": "Her yerde düşük maliyetle barındırabileceğiniz statik bir web derlemesi. Hiçbir sunucu hasta verisi tutmaz.",
   "home.s4.t": "Ortam değişkenleriyle yapılandırılır",
   "home.s4.b": "Kod değiştirmeden yeni bir kurum ekleyin.",
-  "home.sys.standards": "Standartlar ve terminolojiler",
-  "home.sys.ips": "International Patient Summary",
-  "home.sys.smart": "PKCE ile SMART on FHIR",
   "home.sys.more": "Nasıl kurulur ve bağlanır",
   "home.why.title": "Neden geliştirdik",
   "home.w1.t": "Hastalar kendi verilerine ulaşır",
@@ -283,5 +280,9 @@
   "news.lead": "Projeden haberler ve nasıl yardım edebileceğiniz.",
   "news.inEnglish": "Yazılar İngilizcedir.",
   "news.back": "Tüm haberler",
-  "og.siteAlt": "“A patient app for any FHIR server”, telefonda uygulamanın Bakımım ekranının yanında."
+  "og.siteAlt": "“A patient app for any FHIR server”, telefonda uygulamanın Bakımım ekranının yanında.",
+  "home.s5.t": "Standartlara dayalı",
+  "home.s5.b": "HL7 FHIR R4 ve PKCE kullanan SMART on FHIR ile oturum açma. Hastalar Uluslararası Hasta Özeti paylaşabilir.",
+  "home.s6.t": "Standart terminolojiler",
+  "home.s6.b": "Hastalıklar ve alerjiler için SNOMED CT, laboratuvar testleri için LOINC, ilaçlar için WHO ATC, aşılar için CVX ve birimler için UCUM."
 }

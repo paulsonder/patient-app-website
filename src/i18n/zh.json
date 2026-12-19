@@ -55,9 +55,6 @@
   "home.s3.b": "静态 Web 构建，可低成本托管在任何地方。没有服务器保存患者数据。",
   "home.s4.t": "通过环境变量配置",
   "home.s4.b": "无需改代码即可添加机构。",
-  "home.sys.standards": "标准与术语",
-  "home.sys.ips": "国际患者摘要（IPS）",
-  "home.sys.smart": "带 PKCE 的 SMART on FHIR",
   "home.sys.more": "如何安装与连接",
   "home.why.title": "我们为什么做它",
   "home.w1.t": "患者拿到自己的数据",
@@ -283,5 +280,9 @@
   "news.lead": "项目的最新动态，以及你可以如何参与。",
   "news.inEnglish": "文章为英文。",
   "news.back": "全部新闻",
-  "og.siteAlt": "“A patient app for any FHIR server”，旁边是手机上应用的“我的护理”页面。"
+  "og.siteAlt": "“A patient app for any FHIR server”，旁边是手机上应用的“我的护理”页面。",
+  "home.s5.t": "基于标准",
+  "home.s5.b": "采用 HL7 FHIR R4，通过使用 PKCE 的 SMART on FHIR 登录。患者可以分享国际患者摘要。",
+  "home.s6.t": "标准术语",
+  "home.s6.b": "SNOMED CT 用于疾病和过敏，LOINC 用于化验，WHO ATC 用于药物，CVX 用于疫苗，UCUM 用于单位。"
 }

@@ -55,9 +55,6 @@
   "home.s3.b": "A static web build you can host anywhere, at low cost. No servers hold patient data.",
   "home.s4.t": "Configured with environment variables",
   "home.s4.b": "Add a facility without changing any code.",
-  "home.sys.standards": "Standards and terminologies",
-  "home.sys.ips": "International Patient Summary",
-  "home.sys.smart": "SMART on FHIR with PKCE",
   "home.sys.more": "How to install and connect it",
   "home.why.title": "Why we built it",
   "home.w1.t": "Patients get their own data",
@@ -283,5 +280,9 @@
   "news.lead": "Updates from the project, and ways you can help.",
   "news.inEnglish": "Articles are in English.",
   "news.back": "All news",
-  "og.siteAlt": "“A patient app for any FHIR server”, beside the app’s My care screen on a phone."
+  "og.siteAlt": "“A patient app for any FHIR server”, beside the app’s My care screen on a phone.",
+  "home.s5.t": "Standards-based",
+  "home.s5.b": "HL7 FHIR R4, with SMART on FHIR sign-in using PKCE. Patients can share an International Patient Summary.",
+  "home.s6.t": "Standard terminologies",
+  "home.s6.b": "SNOMED CT for conditions and allergies, LOINC for lab tests, WHO ATC for medicines, CVX for vaccines and UCUM for units."
 }

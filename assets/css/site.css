@@ -206,8 +206,6 @@ pre { background: var(--surface-container-high); padding: 20px 24px; overflow-x:
 /* Screens beside text ---------------------------------------------------- */
 .screen { border: 1px solid var(--outline-variant); background: var(--surface); }
 .screen-desktop { margin-top: 56px; }
-.standards { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 40px; }
-.chip { display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border: 1px solid var(--outline); border-radius: 8px; font-size: var(--t-small); font-weight: 500; color: var(--on-surface-variant); }
 
 /* Demo providers ---------------------------------------------------------- */
 .demos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); margin-top: 8px; }
