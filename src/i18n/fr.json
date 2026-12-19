@@ -18,7 +18,7 @@
   "cta.install": "Installer et connecter",
   "cta.openDemo": "Ouvrir la démo",
   "home.title": "Patient App : une application patient open source pour tout serveur FHIR",
-  "home.description": "Les patients se connectent auprès de leur propre clinique ou hôpital et consultent leur dossier santé sur n’importe quel téléphone ou ordinateur. Rien à installer, pas de backend, aucune dépendance à un fournisseur.",
+  "home.description": "Les patients sont propriétaires de leur dossier de santé et l’emportent avec eux, d’une clinique à l’autre et d’un pays à l’autre. Rien à installer, aucun backend, aucune dépendance à un fournisseur.",
   "home.hero.title": "Une application patient pour tout serveur&nbsp;FHIR",
   "home.hero.lead": "Les patients sont propriétaires de leur dossier de santé et l’emportent avec eux, d’une clinique à l’autre et d’un pays à l’autre. Rien à installer, aucun backend, aucune dépendance à un fournisseur.",
   "alt.care": "Écran Mes soins : le prochain rendez-vous avec itinéraire et ajout au calendrier, et les ordonnances en cours.",
@@ -282,5 +282,6 @@
   "news.h1": "Actualités",
   "news.lead": "Les nouvelles du projet, et comment vous pouvez aider.",
   "news.inEnglish": "Les articles sont en anglais.",
-  "news.back": "Toutes les actualités"
+  "news.back": "Toutes les actualités",
+  "og.siteAlt": "« A patient app for any FHIR server », à côté de l’écran Mes soins de l’application sur un téléphone."
 }

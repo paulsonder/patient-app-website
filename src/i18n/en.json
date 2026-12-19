@@ -18,7 +18,7 @@
   "cta.install": "Install and connect",
   "cta.openDemo": "Open the live demo",
   "home.title": "Patient App: an open-source patient app for any FHIR server",
-  "home.description": "Patients sign in with their own clinic or hospital and see their health record on any phone or computer. Nothing to install, no backend and no lock-in.",
+  "home.description": "Patients own their health record and take it with them, from one clinic to the next and from one country to another. There’s nothing to install, no backend and no lock-in.",
   "home.hero.title": "A patient app for any FHIR&nbsp;server",
   "home.hero.lead": "Patients own their health record and take it with them, from one clinic to the next and from one country to another. There’s nothing to install, no backend and no lock-in.",
   "alt.care": "My care screen: the next appointment with directions and add to calendar, and active prescriptions.",
@@ -282,5 +282,6 @@
   "news.h1": "News",
   "news.lead": "Updates from the project, and ways you can help.",
   "news.inEnglish": "Articles are in English.",
-  "news.back": "All news"
+  "news.back": "All news",
+  "og.siteAlt": "“A patient app for any FHIR server”, beside the app’s My care screen on a phone."
 }

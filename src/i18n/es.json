@@ -18,7 +18,7 @@
   "cta.install": "Instalar y conectar",
   "cta.openDemo": "Abrir la demo",
   "home.title": "Patient App: una app de pacientes de código abierto para cualquier servidor FHIR",
-  "home.description": "Los pacientes inician sesión con su propia clínica u hospital y ven su historia clínica en cualquier teléfono u ordenador. Sin instalar nada, sin backend y sin depender de un proveedor.",
+  "home.description": "Los pacientes son dueños de su historia clínica y la llevan consigo, de una clínica a otra y de un país a otro. No hay nada que instalar, ni backend, ni dependencia de un proveedor.",
   "home.hero.title": "Una app de pacientes para cualquier servidor&nbsp;FHIR",
   "home.hero.lead": "Los pacientes son dueños de su historia clínica y la llevan consigo, de una clínica a otra y de un país a otro. No hay nada que instalar, ni backend, ni dependencia de un proveedor.",
   "alt.care": "Pantalla Mi atención: la próxima cita con indicaciones para llegar y opción de añadirla al calendario, y las recetas activas.",
@@ -282,5 +282,6 @@
   "news.h1": "Noticias",
   "news.lead": "Novedades del proyecto y formas de ayudar.",
   "news.inEnglish": "Los artículos están en inglés.",
-  "news.back": "Todas las noticias"
+  "news.back": "Todas las noticias",
+  "og.siteAlt": "«A patient app for any FHIR server», junto a la pantalla Mi atención de la app en un teléfono."
 }
