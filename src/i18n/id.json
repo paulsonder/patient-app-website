@@ -275,5 +275,12 @@
   "js.adjust.onDark": "{ratio} di latar gelap",
   "js.adjust.low": "terlalu rendah untuk teks",
   "f.security.t": "Aman sejak awal",
-  "f.security.b": "Masuk menggunakan SMART on FHIR dengan PKCE, dan aplikasi hanya terhubung ke server yang Anda konfigurasikan. Content Security Policy hanya mengizinkan skrip milik aplikasi itu sendiri. Data sesi tetap di tab browser dan dihapus saat keluar; secara bawaan tidak ada token jangka panjang, analitik, atau panggilan ke pihak ketiga. Data dari server selalu ditampilkan sebagai teks, tidak pernah sebagai HTML."
+  "f.security.b": "Masuk menggunakan SMART on FHIR dengan PKCE, dan aplikasi hanya terhubung ke server yang Anda konfigurasikan. Content Security Policy hanya mengizinkan skrip milik aplikasi itu sendiri. Data sesi tetap di tab browser dan dihapus saat keluar; secara bawaan tidak ada token jangka panjang, analitik, atau panggilan ke pihak ketiga. Data dari server selalu ditampilkan sebagai teks, tidak pernah sebagai HTML.",
+  "nav.news": "Berita",
+  "news.title": "Berita · Patient App",
+  "news.description": "Kabar terbaru dari proyek Patient App.",
+  "news.h1": "Berita",
+  "news.lead": "Kabar terbaru dari proyek, dan cara Anda bisa membantu.",
+  "news.inEnglish": "Artikel ditulis dalam bahasa Inggris.",
+  "news.back": "Semua berita"
 }

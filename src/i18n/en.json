@@ -275,5 +275,12 @@
   "js.adjust.onDark": "{ratio} on the dark background",
   "js.adjust.low": "too low for text",
   "f.security.t": "Secure by default",
-  "f.security.b": "Sign-in uses SMART on FHIR with PKCE, and the app only connects to the servers you configure. A Content Security Policy lets it run only its own scripts. Session data stays in the browser tab and is cleared on sign-out, with no long-lived tokens, analytics or third-party calls by default. Data from the server is always shown as text, never as HTML."
+  "f.security.b": "Sign-in uses SMART on FHIR with PKCE, and the app only connects to the servers you configure. A Content Security Policy lets it run only its own scripts. Session data stays in the browser tab and is cleared on sign-out, with no long-lived tokens, analytics or third-party calls by default. Data from the server is always shown as text, never as HTML.",
+  "nav.news": "News",
+  "news.title": "News · Patient App",
+  "news.description": "Updates from the Patient App project.",
+  "news.h1": "News",
+  "news.lead": "Updates from the project, and ways you can help.",
+  "news.inEnglish": "Articles are in English.",
+  "news.back": "All news"
 }

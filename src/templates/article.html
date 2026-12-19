@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+  {{head:raw}}
+</head>
+<body>
+{{header:news}}
+<main id="main">
+  <article class="article">
+    <header class="page-hero">
+      <div class="wrap grid">
+        <p class="article-meta"><a href="{{base}}/news">{{t:news.back}}</a><time datetime="{{article:date}}">{{article:dateLabel}}</time></p>
+        <h1 class="h1 article-title"{{article:lang}}>{{article:title}}</h1>
+        <p class="lead article-lead"{{article:lang}}>{{article:summary}}</p>
+      </div>
+    </header>
+    <div class="wrap grid">
+      {{article:note}}<div class="prose"{{article:lang}}>{{article:body}}</div>
+    </div>
+  </article>
+</main>
+{{footer}}
+</body>
+</html>

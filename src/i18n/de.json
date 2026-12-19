@@ -275,5 +275,12 @@
   "js.adjust.onDark": "{ratio} auf dunklem Hintergrund",
   "js.adjust.low": "zu gering für Text",
   "f.security.t": "Standardmäßig sicher",
-  "f.security.b": "Die Anmeldung nutzt SMART on FHIR mit PKCE, und die App verbindet sich nur mit den Servern, die Sie konfigurieren. Eine Content Security Policy lässt nur ihre eigenen Skripte laufen. Sitzungsdaten bleiben im Browser-Tab und werden beim Abmelden gelöscht; standardmäßig gibt es keine langlebigen Tokens, keine Analyse und keine Aufrufe an Dritte. Daten vom Server werden immer als Text angezeigt, nie als HTML."
+  "f.security.b": "Die Anmeldung nutzt SMART on FHIR mit PKCE, und die App verbindet sich nur mit den Servern, die Sie konfigurieren. Eine Content Security Policy lässt nur ihre eigenen Skripte laufen. Sitzungsdaten bleiben im Browser-Tab und werden beim Abmelden gelöscht; standardmäßig gibt es keine langlebigen Tokens, keine Analyse und keine Aufrufe an Dritte. Daten vom Server werden immer als Text angezeigt, nie als HTML.",
+  "nav.news": "Neuigkeiten",
+  "news.title": "Neuigkeiten · Patient App",
+  "news.description": "Aktuelles aus dem Projekt Patient App.",
+  "news.h1": "Neuigkeiten",
+  "news.lead": "Aktuelles aus dem Projekt und Möglichkeiten, mitzuhelfen.",
+  "news.inEnglish": "Die Artikel sind auf Englisch.",
+  "news.back": "Alle Neuigkeiten"
 }
