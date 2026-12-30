@@ -68,7 +68,7 @@
   "home.w5.t": "Peu coûteuse à exploiter et à forker",
   "home.w5.b": "Pas de frais de licence, et aucun serveur ne détient de données patients.",
   "home.w6.t": "Open source",
-  "home.w6.b": "Du code sous licence MPL 2.0, avec des maquettes Figma ouvertes et un système de design généré à partir des mêmes tokens que le code.",
+  "home.w6.b": "Code sous licence MPL 2.0, avec un design system public généré à partir des mêmes tokens que le code.",
   "home.try.title": "Essayer",
   "home.try.lead": "Ouvrez la démo et choisissez l’un des deux fournisseurs sur l’écran de connexion.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "Fondé sur des standards",
   "home.s5.b": "HL7 FHIR R4, avec une connexion SMART on FHIR utilisant PKCE. Les patients peuvent partager un résumé patient international.",
   "home.s6.t": "Terminologies standard",
-  "home.s6.b": "SNOMED CT pour les maladies et les allergies, LOINC pour les analyses de laboratoire, WHO ATC pour les médicaments, CVX pour les vaccins et UCUM pour les unités."
+  "home.s6.b": "SNOMED CT pour les maladies et les allergies, LOINC pour les analyses de laboratoire, WHO ATC pour les médicaments, CVX pour les vaccins et UCUM pour les unités.",
+  "nav.involved": "Participer",
+  "nav.faq": "Questions",
+  "nav.a11y": "Accessibilité",
+  "nav.privacy": "Confidentialité",
+  "docs.inEnglish": "Cette page est en anglais.",
+  "news.feed": "Suivre les actualités par RSS"
 }

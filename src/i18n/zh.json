@@ -68,7 +68,7 @@
   "home.w5.t": "运行和分叉成本低",
   "home.w5.b": "没有许可费用，也没有保存患者数据的服务器。",
   "home.w6.t": "开源",
-  "home.w6.b": "代码采用 MPL 2.0 许可，附带开放的 Figma 设计，以及与代码使用同一套 token 生成的设计系统。",
+  "home.w6.b": "代码采用 MPL 2.0 许可，并有一套由与代码相同的令牌生成的公开设计系统。",
   "home.try.title": "试一试",
   "home.try.lead": "打开在线演示，在登录页面选择两个服务提供方之一。",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "基于标准",
   "home.s5.b": "采用 HL7 FHIR R4，通过使用 PKCE 的 SMART on FHIR 登录。患者可以分享国际患者摘要。",
   "home.s6.t": "标准术语",
-  "home.s6.b": "SNOMED CT 用于疾病和过敏，LOINC 用于化验，WHO ATC 用于药物，CVX 用于疫苗，UCUM 用于单位。"
+  "home.s6.b": "SNOMED CT 用于疾病和过敏，LOINC 用于化验，WHO ATC 用于药物，CVX 用于疫苗，UCUM 用于单位。",
+  "nav.involved": "参与",
+  "nav.faq": "常见问题",
+  "nav.a11y": "无障碍",
+  "nav.privacy": "隐私",
+  "docs.inEnglish": "此页面为英文。",
+  "news.feed": "通过 RSS 关注新闻"
 }

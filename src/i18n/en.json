@@ -68,7 +68,7 @@
   "home.w5.t": "Low cost to run and fork",
   "home.w5.b": "No licence fees, and no servers holding patient data.",
   "home.w6.t": "Open source",
-  "home.w6.b": "Code under the MPL 2.0 licence, with open Figma designs and a design system generated from the same tokens as the code.",
+  "home.w6.b": "Code under the MPL 2.0 licence, with a public design system generated from the same tokens as the code.",
   "home.try.title": "Try it",
   "home.try.lead": "Open the live demo and choose one of two providers on the sign-in screen.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "Standards-based",
   "home.s5.b": "HL7 FHIR R4, with SMART on FHIR sign-in using PKCE. Patients can share an International Patient Summary.",
   "home.s6.t": "Standard terminologies",
-  "home.s6.b": "SNOMED CT for conditions and allergies, LOINC for lab tests, WHO ATC for medicines, CVX for vaccines and UCUM for units."
+  "home.s6.b": "SNOMED CT for conditions and allergies, LOINC for lab tests, WHO ATC for medicines, CVX for vaccines and UCUM for units.",
+  "nav.involved": "Get involved",
+  "nav.faq": "Questions",
+  "nav.a11y": "Accessibility",
+  "nav.privacy": "Privacy",
+  "docs.inEnglish": "This page is in English.",
+  "news.feed": "Follow the news with RSS"
 }

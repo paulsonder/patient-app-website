@@ -42,11 +42,15 @@ const shot = (name, alt, opts) => {
 
 // News articles: src/news/<slug>.html, a short header (title, date, summary) then the HTML body.
 // They're written in English; other languages show them with translated page chrome and a note.
-const articles = readdirSync(`${root}src/news`).filter((f) => f.endsWith(".html")).map((f) => {
-  const [, head, body] = read(`src/news/${f}`).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+const readFolder = (dir) => readdirSync(`${root}${dir}`).filter((f) => f.endsWith(".html")).map((f) => {
+  const [, head, body] = read(`${dir}/${f}`).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const meta = Object.fromEntries(head.split("\n").map((l) => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()]));
   return { slug: f.replace(/\.html$/, ""), ...meta, body: body.trim() };
-}).sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+});
+const articles = readFolder("src/news").sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+// Pages such as Get involved and Privacy: src/docs/<slug>.html becomes /<slug>, in English with translated chrome.
+const docs = readFolder("src/docs");
+const docTemplate = read("src/templates/doc.html");
 const articleTemplate = read("src/templates/article.html");
 mkdirSync(`${root}news`, { recursive: true });
 
@@ -153,15 +157,63 @@ for (const lang of languages) {
   };
 
   for (const file of pages) render(read(`src/pages/${file}`), file === "index.html" ? "" : file.replace(/\.html$/, ""), file, `src/pages/${file}`);
+  for (const d of docs) {
+    const page = docTemplate.replace(/\{\{article:(lang|title|summary|note|body)\}\}/g, (_, k) => ({
+      lang: inEnglish, title: d.title, summary: d.summary, body: d.body,
+      note: lang.code === "en" ? "" : `<p class="news-note" lang="${lang.tag}" dir="${lang.dir ?? "ltr"}">${t("docs.inEnglish")}</p>`,
+    })[k]);
+    render(page, d.slug, `${d.slug}.html`, `src/docs/${d.slug}.html`, { title: `${d.title} · Patient App`, description: d.summary });
+  }
   for (const a of articles) {
     // Article text may contain {{base}}; the rest of the template is filled by render().
     const page = articleTemplate
       .replace(/\{\{article:(date|dateLabel|lang|title|summary|note|body)\}\}/g, (_, k) => ({
         date: a.date, dateLabel: dateLabel(a.date), lang: inEnglish, title: a.title, summary: a.summary, body: a.body,
-        note: lang.code === "en" ? "" : `<p class="news-note">${t("news.inEnglish")}</p>`,
+        note: lang.code === "en" ? "" : `<p class="news-note" lang="${lang.tag}" dir="${lang.dir ?? "ltr"}">${t("news.inEnglish")}</p>`,
       })[k]);
     render(page, `news/${a.slug}`, `news/${a.slug}.html`, `src/news/${a.slug}.html`, { title: `${a.title} · Patient App`, description: a.summary, image: `news-${a.slug}`, imageAlt: `“${a.title}”, beside the app’s My care screen on a phone.`, article: a });
   }
 }
-console.log(`Built ${pages.length} pages and ${articles.length} articles in ${languages.length} languages.`);
+// Sitemap with every page in every language, robots.txt, and an RSS feed of the news.
+const xml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const slugs = [
+  ...pages.filter((f) => f !== "404.html").map((f) => (f === "index.html" ? "" : f.replace(/\.html$/, ""))),
+  ...docs.map((d) => d.slug),
+  ...articles.map((a) => `news/${a.slug}`),
+];
+const href = (code, slug) => `${SITE}${code === "en" ? "" : `/${code}`}/${slug}`;
+writeFileSync(`${root}sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${slugs.flatMap((slug) => languages.map((l) => `  <url>
+    <loc>${href(l.code, slug)}</loc>
+${languages.map((o) => `    <xhtml:link rel="alternate" hreflang="${o.tag}" href="${href(o.code, slug)}"/>`).join("\n")}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${href("en", slug)}"/>
+  </url>`)).join("\n")}
+</urlset>
+`);
+writeFileSync(`${root}robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+const rfc822 = (iso) => new Date(`${iso}T09:00:00Z`).toUTCString();
+const absolute = (html) => html.replace(/\{\{base\}\}/g, SITE).replace(/(href|src)="\//g, `$1="${SITE}/`);
+writeFileSync(`${root}news/feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Patient App news</title>
+    <link>${SITE}/news</link>
+    <description>${xml(en["news.description"])}</description>
+    <language>en</language>
+    <atom:link href="${SITE}/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>${rfc822(articles[0].date)}</lastBuildDate>
+${articles.map((a) => `    <item>
+      <title>${xml(a.title)}</title>
+      <link>${SITE}/news/${a.slug}</link>
+      <guid isPermaLink="true">${SITE}/news/${a.slug}</guid>
+      <pubDate>${rfc822(a.date)}</pubDate>
+      <description>${xml(a.summary)}</description>
+      <content:encoded><![CDATA[${absolute(a.body)}]]></content:encoded>
+    </item>`).join("\n")}
+  </channel>
+</rss>
+`);
+
+console.log(`Built ${pages.length} pages, ${docs.length} documents and ${articles.length} articles in ${languages.length} languages, plus sitemap.xml, robots.txt and news/feed.xml.`);
 for (const [code, keys] of missing) console.log(`  ${code}: ${keys.size} strings not translated yet, shown in English`);

@@ -68,7 +68,7 @@
   "home.w5.t": "Gharama ndogo kuendesha na kunakili",
   "home.w5.b": "Hakuna ada za leseni, na hakuna seva zinazohifadhi data za wagonjwa.",
   "home.w6.t": "Chanzo huria",
-  "home.w6.b": "Msimbo chini ya leseni ya MPL 2.0, pamoja na miundo huria ya Figma na mfumo wa usanifu uliotengenezwa kutoka kwa tokeni zilezile za msimbo.",
+  "home.w6.b": "Msimbo chini ya leseni ya MPL 2.0, pamoja na mfumo wa muundo wa umma unaotengenezwa kutoka tokeni zilezile za msimbo.",
   "home.try.title": "Ijaribu",
   "home.try.lead": "Fungua onyesho na uchague mmoja wa watoa huduma wawili kwenye skrini ya kuingia.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "Imejengwa juu ya viwango",
   "home.s5.b": "HL7 FHIR R4, pamoja na kuingia kwa SMART on FHIR kwa kutumia PKCE. Wagonjwa wanaweza kushiriki Muhtasari wa Kimataifa wa Mgonjwa.",
   "home.s6.t": "Istilahi sanifu",
-  "home.s6.b": "SNOMED CT kwa magonjwa na mzio, LOINC kwa vipimo vya maabara, WHO ATC kwa dawa, CVX kwa chanjo na UCUM kwa vipimo."
+  "home.s6.b": "SNOMED CT kwa magonjwa na mzio, LOINC kwa vipimo vya maabara, WHO ATC kwa dawa, CVX kwa chanjo na UCUM kwa vipimo.",
+  "nav.involved": "Shiriki",
+  "nav.faq": "Maswali",
+  "nav.a11y": "Ufikivu",
+  "nav.privacy": "Faragha",
+  "docs.inEnglish": "Ukurasa huu uko kwa Kiingereza.",
+  "news.feed": "Fuatilia habari kwa RSS"
 }

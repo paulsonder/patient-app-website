@@ -1,0 +1,164 @@
+<!-- Built from src/docs/accessibility.html and src/i18n/fr.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility · Patient App</title>
+  <meta name="description" content="Patient App is meant for everyone who has a health record. This is what we aim for, what we’ve done so far and how to tell us about a problem.">
+  <link rel="canonical" href="https://patient-app-website.vercel.app/fr/accessibility">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Patient App">
+  <meta property="og:title" content="Accessibility">
+  <meta property="og:description" content="Patient App is meant for everyone who has a health record. This is what we aim for, what we’ve done so far and how to tell us about a problem.">
+  <meta property="og:url" content="https://patient-app-website.vercel.app/fr/accessibility">
+  <meta property="og:locale" content="fr">
+  <meta property="og:locale:alternate" content="en">
+  <meta property="og:locale:alternate" content="de">
+  <meta property="og:locale:alternate" content="es">
+  <meta property="og:locale:alternate" content="id">
+  <meta property="og:locale:alternate" content="sw">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="vi">
+  <meta property="og:locale:alternate" content="tr">
+  <meta property="og:locale:alternate" content="ru">
+  <meta property="og:locale:alternate" content="hi">
+  <meta property="og:locale:alternate" content="bn">
+  <meta property="og:locale:alternate" content="zh_Hans">
+  <meta property="og:locale:alternate" content="ja">
+  <meta property="og:locale:alternate" content="ko">
+  <meta property="og:locale:alternate" content="ar">
+  <meta property="og:locale:alternate" content="fa">
+  <meta property="og:locale:alternate" content="ur">
+  <meta property="og:image" content="https://patient-app-website.vercel.app/assets/img/og/site.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="« A patient app for any FHIR server », à côté de l’écran Mes soins de l’application sur un téléphone.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Accessibility">
+  <meta name="twitter:description" content="Patient App is meant for everyone who has a health record. This is what we aim for, what we’ve done so far and how to tell us about a problem.">
+  <meta name="twitter:image" content="https://patient-app-website.vercel.app/assets/img/og/site.png">
+  <meta name="twitter:image:alt" content="« A patient app for any FHIR server », à côté de l’écran Mes soins de l’application sur un téléphone.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://patient-app-website.vercel.app/accessibility">
+  <link rel="alternate" hreflang="de" href="https://patient-app-website.vercel.app/de/accessibility">
+  <link rel="alternate" hreflang="es" href="https://patient-app-website.vercel.app/es/accessibility">
+  <link rel="alternate" hreflang="fr" href="https://patient-app-website.vercel.app/fr/accessibility">
+  <link rel="alternate" hreflang="id" href="https://patient-app-website.vercel.app/id/accessibility">
+  <link rel="alternate" hreflang="sw" href="https://patient-app-website.vercel.app/sw/accessibility">
+  <link rel="alternate" hreflang="pt-BR" href="https://patient-app-website.vercel.app/pt/accessibility">
+  <link rel="alternate" hreflang="vi" href="https://patient-app-website.vercel.app/vi/accessibility">
+  <link rel="alternate" hreflang="tr" href="https://patient-app-website.vercel.app/tr/accessibility">
+  <link rel="alternate" hreflang="ru" href="https://patient-app-website.vercel.app/ru/accessibility">
+  <link rel="alternate" hreflang="hi" href="https://patient-app-website.vercel.app/hi/accessibility">
+  <link rel="alternate" hreflang="bn" href="https://patient-app-website.vercel.app/bn/accessibility">
+  <link rel="alternate" hreflang="zh-Hans" href="https://patient-app-website.vercel.app/zh/accessibility">
+  <link rel="alternate" hreflang="ja" href="https://patient-app-website.vercel.app/ja/accessibility">
+  <link rel="alternate" hreflang="ko" href="https://patient-app-website.vercel.app/ko/accessibility">
+  <link rel="alternate" hreflang="ar" href="https://patient-app-website.vercel.app/ar/accessibility">
+  <link rel="alternate" hreflang="fa" href="https://patient-app-website.vercel.app/fa/accessibility">
+  <link rel="alternate" hreflang="ur" href="https://patient-app-website.vercel.app/ur/accessibility">
+  <link rel="alternate" hreflang="x-default" href="https://patient-app-website.vercel.app/accessibility">
+  <link rel="alternate" type="application/rss+xml" title="Patient App news" href="/news/feed.xml">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/fr/"><img src="/assets/img/favicon.svg" alt="" width="36" height="36">Patient App</a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="/fr/features" data-page="features">Fonctionnalités</a>
+      <a href="/fr/design-system" data-page="design-system">Système de design</a>
+      <a href="/fr/install" data-page="install">Installer et connecter</a>
+      <a href="/fr/news" data-page="news">Actualités</a>
+      <a href="https://github.com/paulsonder/patient-app-web" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>
+    </nav>
+    <div class="tools">
+      <details class="lang-menu">
+        <summary><span class="visually-hidden">Langue: </span><svg class="icon icon-translate" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m475-80 185-480h79L924-80h-65l-45-117H584L539-80h-64ZM162-201l-42-42 201-201q-51-53-85.5-107.5T183-660h65q16 43 43.5 85t72.5 88q46-48 85-117.5T505-740H40v-60h290v-80h60v80h290v60H567q-17 78-61.5 159.5T406-443l102 104-24 63-121-125-201 200Zm443-51h188l-94-248-94 248Z"/></svg><span>Français</span><svg class="icon icon-keyboard_arrow_down" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-344 240-584l43-43 197 197 197-197 43 43-240 240Z"/></svg></summary>
+        <ul><li><a href="/accessibility" lang="en" hreflang="en" data-lang="en">English</a></li><li><a href="/de/accessibility" lang="de" hreflang="de" data-lang="de">Deutsch</a></li><li><a href="/es/accessibility" lang="es" hreflang="es" data-lang="es">Español</a></li><li><a href="/fr/accessibility" lang="fr" hreflang="fr" data-lang="fr" aria-current="true">Français</a></li><li><a href="/id/accessibility" lang="id" hreflang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/sw/accessibility" lang="sw" hreflang="sw" data-lang="sw">Kiswahili</a></li><li><a href="/pt/accessibility" lang="pt-BR" hreflang="pt-BR" data-lang="pt">Português</a></li><li><a href="/vi/accessibility" lang="vi" hreflang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/tr/accessibility" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ru/accessibility" lang="ru" hreflang="ru" data-lang="ru">Русский</a></li><li><a href="/hi/accessibility" lang="hi" hreflang="hi" data-lang="hi">हिन्दी</a></li><li><a href="/bn/accessibility" lang="bn" hreflang="bn" data-lang="bn">বাংলা</a></li><li><a href="/zh/accessibility" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中文（简体）</a></li><li><a href="/ja/accessibility" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/accessibility" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/accessibility" lang="ar" hreflang="ar" data-lang="ar">العربية</a></li><li><a href="/fa/accessibility" lang="fa" hreflang="fa" data-lang="fa">فارسی</a></li><li><a href="/ur/accessibility" lang="ur" hreflang="ur" data-lang="ur">اردو</a></li></ul>
+      </details>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Passer au thème sombre" title="Passer au thème sombre" data-to-dark="Passer au thème sombre" data-to-light="Passer au thème clair"><svg class="icon icon-dark_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q8 0 17 .5t23 1.5q-36 32-56 79t-20 99q0 90 63 153t153 63q52 0 99-18.5t79-51.5q1 12 1.5 19.5t.5 14.5q0 150-105 255T480-120Zm0-60q109 0 190-67.5T771-406q-25 11-53.67 16.5Q688.67-384 660-384q-114.69 0-195.34-80.66Q384-545.31 384-660q0-24 5-51.5t18-62.5q-98 27-162.5 109.5T180-480q0 125 87.5 212.5T480-180Zm-4-297Z"/></svg><svg class="icon icon-light_mode" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M579-381q41-41 41-99t-41-99q-41-41-99-41t-99 41q-41 41-41 99t41 99q41 41 99 41t99-41Zm-240.5 42.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-450H40v-60h160v60Zm720 0H760v-60h160v60ZM450-760v-160h60v160h-60Zm0 720v-160h60v160h-60ZM262-658l-100-97 43-44 96 100-39 41Zm494 496-98-100 41-41 99 98-42 43Zm-99-537 98-99 44 42-99 98-43-41ZM162-205l99-98 42 42-98 99-43-43Zm318-275Z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <article class="article doc" lang="en" dir="ltr">
+    <header class="page-hero">
+      <div class="wrap grid">
+        <h1 class="h1 article-title">Accessibility</h1>
+        <p class="lead article-lead">Patient App is meant for everyone who has a health record. This is what we aim for, what we’ve done so far and how to tell us about a problem.</p>
+      </div>
+    </header>
+    <div class="wrap grid">
+      <p class="news-note" lang="fr" dir="ltr">Cette page est en anglais.</p><div class="prose"><p>This statement covers the Patient App web app and this website.</p>
+
+<h2>What we aim for</h2>
+<p>We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. A full accessibility check is one of the steps planned before version 1.0. Until then, we can’t claim that the app or this website conforms to WCAG, and some problems may remain.</p>
+
+<h2>What we’ve done so far</h2>
+<ul>
+  <li><strong>Colour contrast is tested automatically.</strong> Every pairing of text and background is checked in light and dark mode: text needs at least 4.5:1 and outlines and buttons at least 3:1. A theme that fails can’t be built. The same checks run on any brand colour you try on the <a href="/fr/design-system">design system page</a>.</li>
+  <li><strong>Real controls.</strong> The app and this website use real buttons and links, and icon-only controls have text labels for screen readers.</li>
+  <li><strong>Keyboard and large text.</strong> The contributing guide asks for every change to be checked with a keyboard and at large text sizes. Focus is always visible, and this website has a link to skip to the main content.</li>
+  <li><strong>Light and dark.</strong> Both follow the device setting, and you can switch between them.</li>
+  <li><strong>Reduced motion.</strong> This website turns off transitions when your device asks for less motion.</li>
+  <li><strong>18 languages.</strong> Including Arabic, Persian and Urdu, laid out from right to left, with fonts for each script.</li>
+  <li><strong>Plain language.</strong> Records are shown in everyday words, with no clinical interpretation.</li>
+</ul>
+
+<h2>Known limitations</h2>
+<ul>
+  <li>The app and this website haven’t yet had a full accessibility check with assistive technologies.</li>
+  <li>The 17 non-English languages haven’t been reviewed by native speakers, so some wording may be unclear.</li>
+  <li>Screenshots of the app on this website are in English.</li>
+  <li>Medical words in a record, such as condition and medicine names, are shown as the clinic recorded them and aren’t simplified.</li>
+</ul>
+
+<h2>Tell us about a problem</h2>
+<p>If something in the app or on this website is hard to use, please tell us. Describe what you were trying to do, what went wrong, and the device, browser and any assistive technology you use. <a href="https://github.com/paulsonder/patient-app-web/issues/new/choose" target="_blank" rel="noopener">Open an issue on GitHub<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>, or email <a href="mailto:paul@sonderdesign.org">paul@sonderdesign.org</a> if you can’t use GitHub. Please don’t include real health information.</p>
+
+<p class="small-print">Last reviewed 30 December 2026.</p></div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap grid">
+    <div class="about">
+      <a class="brand" href="/fr/"><img src="/assets/img/favicon.svg" alt="" width="32" height="32">Patient App</a>
+      <p class="muted" style="margin-top: 16px; max-width: 22em">Une application patient open source pour tout serveur FHIR.</p>
+    </div>
+    <nav aria-label="Pied de page">
+      <ul>
+        <li><a href="/fr/features">Fonctionnalités</a></li>
+        <li><a href="/fr/design-system">Système de design</a></li>
+        <li><a href="/fr/install">Installer et connecter</a></li>
+        <li><a href="/fr/news">Actualités</a></li>
+        <li><a href="https://patient-app-web.vercel.app" target="_blank" rel="noopener">Démo en ligne<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a></li>
+        <li><a href="https://github.com/paulsonder/patient-app-web" target="_blank" rel="noopener">Code source sur GitHub<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a></li>
+      </ul>
+      <ul>
+        <li><a href="/fr/get-involved">Participer</a></li>
+        <li><a href="/fr/faq">Questions</a></li>
+        <li><a href="/fr/accessibility">Accessibilité</a></li>
+        <li><a href="/fr/privacy">Confidentialité</a></li>
+      </ul>
+    </nav>
+    <div class="meta">
+      <p>Publié sous la Mozilla Public License 2.0.</p>
+      <p style="margin-top: 12px">La démo utilise des patients fictifs. Aucune donnée de santé réelle n’est affichée sur ce site.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

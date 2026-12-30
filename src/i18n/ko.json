@@ -68,7 +68,7 @@
   "home.w5.t": "운영과 포크 비용이 낮음",
   "home.w5.b": "라이선스 비용이 없고, 환자 데이터를 보관하는 서버도 없습니다.",
   "home.w6.t": "오픈 소스",
-  "home.w6.b": "MPL 2.0 라이선스의 코드, 공개된 Figma 디자인, 그리고 코드와 같은 토큰으로 생성하는 디자인 시스템.",
+  "home.w6.b": "MPL 2.0 라이선스의 코드와, 코드와 같은 토큰으로 만든 공개 디자인 시스템.",
   "home.try.title": "직접 써 보기",
   "home.try.lead": "라이브 데모를 열고 로그인 화면에서 두 제공처 중 하나를 고르세요.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "표준 기반",
   "home.s5.b": "HL7 FHIR R4를 사용하며, PKCE를 적용한 SMART on FHIR로 로그인합니다. 환자는 국제 환자 요약을 공유할 수 있습니다.",
   "home.s6.t": "표준 용어 체계",
-  "home.s6.b": "질환과 알레르기에 SNOMED CT, 검사에 LOINC, 약품에 WHO ATC, 백신에 CVX, 단위에 UCUM을 사용합니다."
+  "home.s6.b": "질환과 알레르기에 SNOMED CT, 검사에 LOINC, 약품에 WHO ATC, 백신에 CVX, 단위에 UCUM을 사용합니다.",
+  "nav.involved": "참여하기",
+  "nav.faq": "자주 묻는 질문",
+  "nav.a11y": "접근성",
+  "nav.privacy": "개인정보",
+  "docs.inEnglish": "이 페이지는 영어로 되어 있습니다.",
+  "news.feed": "RSS로 소식 받기"
 }

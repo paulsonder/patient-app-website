@@ -68,7 +68,7 @@
   "home.w5.t": "Murah dijalankan dan di-fork",
   "home.w5.b": "Tanpa biaya lisensi, dan tanpa server yang menyimpan data pasien.",
   "home.w6.t": "Sumber terbuka",
-  "home.w6.b": "Kode berlisensi MPL 2.0, dengan desain Figma terbuka dan sistem desain yang dibuat dari token yang sama dengan kodenya.",
+  "home.w6.b": "Kode berlisensi MPL 2.0, dengan sistem desain publik yang dibuat dari token yang sama dengan kodenya.",
   "home.try.title": "Coba sekarang",
   "home.try.lead": "Buka demo langsung dan pilih salah satu dari dua penyedia di layar masuk.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "Berbasis standar",
   "home.s5.b": "HL7 FHIR R4, dengan masuk melalui SMART on FHIR menggunakan PKCE. Pasien dapat membagikan Ringkasan Pasien Internasional.",
   "home.s6.t": "Terminologi standar",
-  "home.s6.b": "SNOMED CT untuk penyakit dan alergi, LOINC untuk tes laboratorium, WHO ATC untuk obat, CVX untuk vaksin, dan UCUM untuk satuan."
+  "home.s6.b": "SNOMED CT untuk penyakit dan alergi, LOINC untuk tes laboratorium, WHO ATC untuk obat, CVX untuk vaksin, dan UCUM untuk satuan.",
+  "nav.involved": "Ikut terlibat",
+  "nav.faq": "Pertanyaan",
+  "nav.a11y": "Aksesibilitas",
+  "nav.privacy": "Privasi",
+  "docs.inEnglish": "Halaman ini dalam bahasa Inggris.",
+  "news.feed": "Ikuti berita lewat RSS"
 }

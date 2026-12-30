@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+  {{head:raw}}
+</head>
+<body>
+{{header:none}}
+<main id="main">
+  <article class="article doc"{{article:lang}}>
+    <header class="page-hero">
+      <div class="wrap grid">
+        <h1 class="h1 article-title">{{article:title}}</h1>
+        <p class="lead article-lead">{{article:summary}}</p>
+      </div>
+    </header>
+    <div class="wrap grid">
+      {{article:note}}<div class="prose">{{article:body}}</div>
+    </div>
+  </article>
+</main>
+{{footer}}
+</body>
+</html>

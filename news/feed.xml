@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Patient App news</title>
+    <link>https://patient-app-website.vercel.app/news</link>
+    <description>Updates from the Patient App project.</description>
+    <language>en</language>
+    <atom:link href="https://patient-app-website.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Help us check our translations</title>
+      <link>https://patient-app-website.vercel.app/news/help-check-translations</link>
+      <guid isPermaLink="true">https://patient-app-website.vercel.app/news/help-check-translations</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Patient App and this website are available in 18 languages. If you speak one of them, you can help make sure they read naturally and use the right medical words.</description>
+      <content:encoded><![CDATA[<p>Patient App and this website are available in 18 languages, but the translations haven’t been checked by native speakers yet. In a health app, small mistakes matter: the wrong word for a medicine or a test result can confuse or worry someone.</p>
+<p>The languages are English, Deutsch, Español, Français, Bahasa Indonesia, Kiswahili, Português, Tiếng Việt, Türkçe, Русский, हिन्दी, বাংলা, 中文, 日本語, 한국어, <bdi lang="ar">العربية</bdi>, <bdi lang="fa">فارسی</bdi> and <bdi lang="ur">اردو</bdi>.</p>
+
+<h2>How to help</h2>
+<ol class="news-steps">
+  <li><strong>Open the demo in your language.</strong> Go to the <a href="https://patient-app-web.vercel.app">live demo</a> and choose your language on the sign-in page, or later in Settings, then Language. Sign in with either demo provider; the patients are made up. You can switch this website to your language with the menu at the top of the page.</li>
+  <li><strong>Read it as a patient would.</strong> Look for words that are wrong, unclear, too formal or too casual, medical terms that aren’t the ones people use where you live, and text that is cut off or in the wrong order. Names, conditions and medicines from the record itself aren’t translated: they are shown exactly as the clinic recorded them.</li>
+  <li><strong>Tell us what to change.</strong> <a href="https://github.com/paulsonder/patient-app-web/issues/new?template=translation.yml">Fill in the translation form on GitHub</a>. Choose your language, then for each problem give the screen or page where you saw it, the text as it is now and what it should say. A screenshot helps. One issue per language is fine.</li>
+</ol>
+
+<h2>If you use GitHub</h2>
+<p>You can also suggest changes directly with a pull request. The app’s text is in <code>src/i18n/strings.ts</code> and <code>src/i18n/locales/</code> in the <a href="https://github.com/paulsonder/patient-app-web">app repository</a>. This website’s text is in <code>src/i18n/</code> in the <a href="https://github.com/paulsonder/patient-app-website">website repository</a>, one file per language. Keep anything in curly braces, such as <code>{date}</code>, exactly as it is: the app fills it in.</p>
+<p>Thank you. Every correction makes the app clearer for the patients who will use it.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing Patient App</title>
+      <link>https://patient-app-website.vercel.app/news/introducing-patient-app</link>
+      <guid isPermaLink="true">https://patient-app-website.vercel.app/news/introducing-patient-app</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 GMT</pubDate>
+      <description>An open-source app that lets patients see their own health record and take it with them, built on the FHIR servers clinics already run.</description>
+      <content:encoded><![CDATA[<p>Most people’s health records are scattered across the clinics and hospitals they have visited. Each keeps its own copy, often behind a separate portal, and little of it follows the patient to a new doctor or a new country.</p>
+<p>Patient App is an open-source web app that puts that record in the patient’s hands. They sign in with their own clinic or hospital and see their record in plain language: appointments, medicines, allergies, lab results and how they have changed, vaccinations and documents. Parents can see their children’s records too. When they see a new provider, they can share an International Patient Summary by showing a QR code, without uploading anything.</p>
+
+<h2>Built on what health systems already run</h2>
+<p>The app reads from a facility’s existing FHIR server, using HL7 FHIR R4 and SMART on FHIR sign-in. It is a static web build with no backend, so there are no servers holding patient data and no new system for facilities to buy. It is read-only, so it can’t change clinical records.</p>
+
+<h2>Open from the start</h2>
+<p>The code is published under the MPL 2.0 licence, the <a href="https://patient-app-website.vercel.app/design-system">design system</a> is public, and the interface is available in 18 languages, including Arabic, Persian and Urdu, which read from right to left.</p>
+
+<h2>Try it</h2>
+<p>Open the <a href="https://patient-app-web.vercel.app">live demo</a>, which uses a made-up family, or read how to <a href="https://patient-app-website.vercel.app/install">install it and connect it</a> to your own FHIR server.</p>
+
+<h2>Who’s behind it</h2>
+<p>Patient App and this website were designed and developed by <a href="https://www.pauladams.design">Paul Adams</a>. I’m looking for collaborators to help grow a community around the project: developers, interoperability specialists, clinicians, translators, terminologists, and health system implementors that would like to try it. If that’s you, see <a href="https://patient-app-website.vercel.app/get-involved">how to get involved</a>.</p>
+<p>Thank you to Dimitri Renault and Ciarán Duffy for their counsel.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

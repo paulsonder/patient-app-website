@@ -68,7 +68,7 @@
   "home.w5.t": "Chi phí thấp để vận hành và fork",
   "home.w5.b": "Không phí bản quyền, không máy chủ nào giữ dữ liệu người bệnh.",
   "home.w6.t": "Mã nguồn mở",
-  "home.w6.b": "Mã theo giấy phép MPL 2.0, kèm thiết kế Figma mở và hệ thống thiết kế được tạo từ cùng bộ token với mã.",
+  "home.w6.b": "Mã nguồn theo giấy phép MPL 2.0, cùng hệ thống thiết kế công khai được tạo từ cùng bộ token với mã.",
   "home.try.title": "Dùng thử",
   "home.try.lead": "Mở bản dùng thử và chọn một trong hai nhà cung cấp ở màn hình đăng nhập.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "Dựa trên tiêu chuẩn",
   "home.s5.b": "HL7 FHIR R4, đăng nhập bằng SMART on FHIR với PKCE. Bệnh nhân có thể chia sẻ Bản tóm tắt bệnh nhân quốc tế.",
   "home.s6.t": "Thuật ngữ chuẩn",
-  "home.s6.b": "SNOMED CT cho bệnh và dị ứng, LOINC cho xét nghiệm, WHO ATC cho thuốc, CVX cho vắc-xin và UCUM cho đơn vị đo."
+  "home.s6.b": "SNOMED CT cho bệnh và dị ứng, LOINC cho xét nghiệm, WHO ATC cho thuốc, CVX cho vắc-xin và UCUM cho đơn vị đo.",
+  "nav.involved": "Tham gia",
+  "nav.faq": "Câu hỏi",
+  "nav.a11y": "Khả năng tiếp cận",
+  "nav.privacy": "Quyền riêng tư",
+  "docs.inEnglish": "Trang này bằng tiếng Anh.",
+  "news.feed": "Theo dõi tin tức qua RSS"
 }

@@ -68,7 +68,7 @@
   "home.w5.t": "Çalıştırması ve fork'laması ucuz",
   "home.w5.b": "Lisans ücreti yok ve hasta verisi tutan sunucu yok.",
   "home.w6.t": "Açık kaynak",
-  "home.w6.b": "MPL 2.0 lisanslı kod; açık Figma tasarımları ve kodla aynı token'lardan üretilen bir tasarım sistemi.",
+  "home.w6.b": "MPL 2.0 lisanslı kod ve kodla aynı token’lardan üretilen herkese açık bir tasarım sistemi.",
   "home.try.title": "Deneyin",
   "home.try.lead": "Canlı demoyu açın ve giriş ekranında iki sağlayıcıdan birini seçin.",
   "home.d1.t": "Demo District Hospital",
@@ -284,5 +284,11 @@
   "home.s5.t": "Standartlara dayalı",
   "home.s5.b": "HL7 FHIR R4 ve PKCE kullanan SMART on FHIR ile oturum açma. Hastalar Uluslararası Hasta Özeti paylaşabilir.",
   "home.s6.t": "Standart terminolojiler",
-  "home.s6.b": "Hastalıklar ve alerjiler için SNOMED CT, laboratuvar testleri için LOINC, ilaçlar için WHO ATC, aşılar için CVX ve birimler için UCUM."
+  "home.s6.b": "Hastalıklar ve alerjiler için SNOMED CT, laboratuvar testleri için LOINC, ilaçlar için WHO ATC, aşılar için CVX ve birimler için UCUM.",
+  "nav.involved": "Katılın",
+  "nav.faq": "Sorular",
+  "nav.a11y": "Erişilebilirlik",
+  "nav.privacy": "Gizlilik",
+  "docs.inEnglish": "Bu sayfa İngilizcedir.",
+  "news.feed": "Haberleri RSS ile takip edin"
 }
