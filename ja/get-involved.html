@@ -1,17 +1,17 @@
-<!-- Built from src/docs/get-involved.html and src/i18n/ja.json by scripts/build.mjs. Edit those, then run npm run build. -->
+<!-- Built from src/docs/get-involved.ja.html and src/i18n/ja.json by scripts/build.mjs. Edit those, then run npm run build. -->
 <!doctype html>
 <html lang="ja" dir="ltr">
 <head>
   <meta charset="utf-8">
   
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Get involved · Patient App</title>
-  <meta name="description" content="Patient App is built in the open, and it needs more than code to grow. Here’s how you can help, whatever your background.">
+  <title>参加する · Patient App</title>
+  <meta name="description" content="Patient App はオープンに開発されており、成長にはコード以外の力も必要です。どんな経歴の方でも、こんな形で協力できます。">
   <link rel="canonical" href="https://patient-app-website.vercel.app/ja/get-involved">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Patient App">
-  <meta property="og:title" content="Get involved">
-  <meta property="og:description" content="Patient App is built in the open, and it needs more than code to grow. Here’s how you can help, whatever your background.">
+  <meta property="og:title" content="参加する">
+  <meta property="og:description" content="Patient App はオープンに開発されており、成長にはコード以外の力も必要です。どんな経歴の方でも、こんな形で協力できます。">
   <meta property="og:url" content="https://patient-app-website.vercel.app/ja/get-involved">
   <meta property="og:locale" content="ja">
   <meta property="og:locale:alternate" content="en">
@@ -37,8 +37,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="「A patient app for any FHIR server」の文字と、スマートフォンに表示したアプリの「マイケア」画面。">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Get involved">
-  <meta name="twitter:description" content="Patient App is built in the open, and it needs more than code to grow. Here’s how you can help, whatever your background.">
+  <meta name="twitter:title" content="参加する">
+  <meta name="twitter:description" content="Patient App はオープンに開発されており、成長にはコード以外の力も必要です。どんな経歴の方でも、こんな形で協力できます。">
   <meta name="twitter:image" content="https://patient-app-website.vercel.app/assets/img/og/site.png">
   <meta name="twitter:image:alt" content="「A patient app for any FHIR server」の文字と、スマートフォンに表示したアプリの「マイケア」画面。">
   <meta name="color-scheme" content="light dark">
@@ -92,43 +92,43 @@
 </header>
 
 <main id="main">
-  <article class="article doc" lang="en" dir="ltr">
+  <article class="article doc">
     <header class="page-hero">
       <div class="wrap grid">
-        <h1 class="h1 article-title">Get involved</h1>
-        <p class="lead article-lead">Patient App is built in the open, and it needs more than code to grow. Here’s how you can help, whatever your background.</p>
+        <h1 class="h1 article-title">参加する</h1>
+        <p class="lead article-lead">Patient App はオープンに開発されており、成長にはコード以外の力も必要です。どんな経歴の方でも、こんな形で協力できます。</p>
       </div>
     </header>
     <div class="wrap grid">
-      <p class="news-note" lang="ja" dir="ltr">このページは英語です。</p><div class="prose"><p>Patient App is an open-source project, started by <a href="https://www.pauladams.design">Paul Adams</a>. It works and you can try it today, but getting it into the hands of patients takes a community: people who know FHIR servers, clinical language, terminology, translation and how health systems adopt new tools.</p>
+      <div class="prose"><p>Patient App は <a href="https://www.pauladams.design">Paul Adams</a> が始めたオープンソースのプロジェクトです。すでに動作し、今日から試せますが、患者さんの手に届けるにはコミュニティが必要です。FHIR サーバー、臨床の言葉、用語体系、翻訳、そして医療機関が新しいツールを導入する流れを知る人たちの力です。</p>
 
-<h2>Developers</h2>
-<p>Fix bugs, improve how the app reads FHIR data, and add tests. The app is a static web build in TypeScript and React, with no backend.</p>
-<p>Start with the <a href="https://github.com/paulsonder/patient-app-web/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contributing guide<span class="visually-hidden"> (新しいタブで開きます)</span></a>, which covers setting up, running the checks and opening a pull request. For anything bigger than a small fix, open an issue first so you can agree on the approach.</p>
+<h2>開発者</h2>
+<p>バグを直し、アプリが FHIR データを読み取る仕組みを改善し、テストを追加してください。アプリは TypeScript と React で作られた静的なウェブビルドで、バックエンドはありません。</p>
+<p>まずは<a href="https://github.com/paulsonder/patient-app-web/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">コントリビューションガイド<span class="visually-hidden"> (新しいタブで開きます)</span></a>をご覧ください。環境の準備、チェックの実行、プルリクエストの作り方を説明しています。小さな修正を超える変更は、進め方をすり合わせるために先に issue を立ててください。</p>
 
-<h2>Interoperability specialists</h2>
-<p>Connect the app to the FHIR servers you work with, and tell us what works and what doesn’t: missing resources, unusual searches, sign-in problems with SMART on FHIR. Every server tested makes the app work better for the next facility.</p>
-<p>The <a href="/ja/install">install guide</a> lists what a server needs. Report what you find with the <a href="https://github.com/paulsonder/patient-app-web/issues/new/choose" target="_blank" rel="noopener">issue forms<span class="visually-hidden"> (新しいタブで開きます)</span></a>.</p>
+<h2>相互運用性の専門家</h2>
+<p>お使いの FHIR サーバーにアプリを接続し、うまくいくこととそうでないことを教えてください。足りないリソース、珍しい検索、SMART on FHIR でのサインインの問題などです。検証したサーバーが増えるほど、次の医療機関でアプリが使いやすくなります。</p>
+<p>サーバーに必要な条件は<a href="/ja/install">インストールガイド</a>にあります。見つけたことは <a href="https://github.com/paulsonder/patient-app-web/issues/new/choose" target="_blank" rel="noopener">issue フォーム<span class="visually-hidden"> (新しいタブで開きます)</span></a>からお知らせください。</p>
 
-<h2>Clinicians</h2>
-<p>Read the app the way your patients would. Is anything confusing, alarming or missing? Are results, medicines and allergies shown in a way that helps a patient understand their care? The app gives no clinical advice or interpretation, and your eye helps keep it that way.</p>
-<p>Try the <a href="https://patient-app-web.vercel.app" target="_blank" rel="noopener">live demo<span class="visually-hidden"> (新しいタブで開きます)</span></a>, which uses a made-up family, and share what you notice in an issue.</p>
+<h2>臨床家</h2>
+<p>患者さんが読むつもりでアプリを読んでみてください。わかりにくい点、不安を与える点、足りない点はありませんか。検査結果、薬、アレルギーは、患者さんが自分の治療を理解しやすい形で表示されていますか。アプリは臨床的な助言や解釈を行いません。その姿勢を保つためにも、あなたの視点が役立ちます。</p>
+<p>架空の家族を使った<a href="https://patient-app-web.vercel.app" target="_blank" rel="noopener">ライブデモ<span class="visually-hidden"> (新しいタブで開きます)</span></a>を試し、気づいたことを issue で共有してください。</p>
 
-<h2>Translators</h2>
-<p>The app and this website are in 18 languages, but the 17 non-English languages haven’t been reviewed by native speakers. In health, small wording mistakes matter.</p>
-<p>Read <a href="/ja/news/help-check-translations">how to check the translations</a>, then use the <a href="https://github.com/paulsonder/patient-app-web/issues/new?template=translation.yml" target="_blank" rel="noopener">translation form<span class="visually-hidden"> (新しいタブで開きます)</span></a>. You can also ask for a new language there.</p>
+<h2>翻訳者</h2>
+<p>アプリとこのウェブサイトは 18 言語に対応していますが、英語以外の 17 言語はまだネイティブスピーカーの確認を受けていません。医療では、小さな言葉の誤りも重要です。</p>
+<p><a href="/ja/news/help-check-translations">翻訳の確認方法</a>を読んでから、<a href="https://github.com/paulsonder/patient-app-web/issues/new?template=translation.yml" target="_blank" rel="noopener">翻訳フォーム<span class="visually-hidden"> (新しいタブで開きます)</span></a>をご利用ください。新しい言語のリクエストもそこからできます。</p>
 
-<h2>Terminologists</h2>
-<p>The app shows codes from SNOMED CT, LOINC, WHO ATC, CVX and UCUM. Help check that codes are displayed and grouped correctly, and that the licence notices for each code system are right for the countries where the app is used.</p>
-<p>The app’s <a href="https://github.com/paulsonder/patient-app-web#terminology-licences" target="_blank" rel="noopener">README<span class="visually-hidden"> (新しいタブで開きます)</span></a> explains how each code system is used today.</p>
+<h2>用語の専門家</h2>
+<p>アプリは SNOMED CT、LOINC、WHO ATC、CVX、UCUM のコードを表示します。コードが正しく表示・分類されているか、各コード体系のライセンス表示がアプリを使う国に合っているかの確認にご協力ください。</p>
+<p>各コード体系の現在の使い方は、アプリの <a href="https://github.com/paulsonder/patient-app-web#terminology-licences" target="_blank" rel="noopener">README<span class="visually-hidden"> (新しいタブで開きます)</span></a> で説明しています。</p>
 
-<h2>Health system implementers</h2>
-<p>If you run a FHIR server and would like to offer patients access to their records, the app is free to deploy. A pilot with a real health system is one of the steps before version 1.0, so early adopters can shape what comes next.</p>
-<p>Read the <a href="/ja/faq">questions health systems ask</a>, then get in touch by <a href="https://github.com/paulsonder/patient-app-web/issues/new/choose" target="_blank" rel="noopener">opening an issue<span class="visually-hidden"> (新しいタブで開きます)</span></a>.</p>
+<h2>医療機関の導入担当者</h2>
+<p>FHIR サーバーを運用していて、患者さんが自分の記録を見られるようにしたい場合、アプリは無料で導入できます。実際の医療機関でのパイロットは 1.0 版に向けたステップの一つなので、早い段階で導入する方は今後の方向づけに関われます。</p>
+<p><a href="/ja/faq">医療機関からよくある質問</a>を読んでから、<a href="https://github.com/paulsonder/patient-app-web/issues/new/choose" target="_blank" rel="noopener">issue を立てて<span class="visually-hidden"> (新しいタブで開きます)</span></a>ご連絡ください。</p>
 
-<h2>Before you start</h2>
-<p>Never share real patient information anywhere in the project: not in issues, screenshots or test files. Use the demo provider or the SMART Health IT sandbox, which only hold made-up people. If you find a security problem, report it privately as the <a href="https://github.com/paulsonder/patient-app-web/security/policy" target="_blank" rel="noopener">security policy<span class="visually-hidden"> (新しいタブで開きます)</span></a> describes, not in a public issue.</p>
-<p>Everyone taking part follows the <a href="https://github.com/paulsonder/patient-app-web/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">code of conduct<span class="visually-hidden"> (新しいタブで開きます)</span></a>.</p></div>
+<h2>始める前に</h2>
+<p>プロジェクトのどこにも、実際の患者情報を載せないでください。issue、スクリーンショット、テストファイルも同様です。架空の人物だけを含むデモプロバイダーか SMART Health IT サンドボックスをお使いください。セキュリティの問題を見つけた場合は、公開の issue ではなく、<a href="https://github.com/paulsonder/patient-app-web/security/policy" target="_blank" rel="noopener">セキュリティポリシー<span class="visually-hidden"> (新しいタブで開きます)</span></a>に沿って非公開で報告してください。</p>
+<p>参加する人は全員、<a href="https://github.com/paulsonder/patient-app-web/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">行動規範<span class="visually-hidden"> (新しいタブで開きます)</span></a>に従います。</p></div>
     </div>
   </article>
 </main>

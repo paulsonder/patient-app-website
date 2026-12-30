@@ -1,0 +1,33 @@
+---
+title: Tham gia
+summary: Patient App được xây dựng công khai, và để phát triển thì cần nhiều hơn mã nguồn. Đây là cách bạn có thể giúp, dù bạn làm trong lĩnh vực nào.
+---
+<p>Patient App là một dự án mã nguồn mở do <a href="https://www.pauladams.design">Paul Adams</a> khởi xướng. Ứng dụng đã hoạt động và bạn có thể dùng thử ngay hôm nay, nhưng để đến tay bệnh nhân thì cần một cộng đồng: những người hiểu về máy chủ FHIR, ngôn ngữ lâm sàng, thuật ngữ, dịch thuật và cách các hệ thống y tế đưa công cụ mới vào sử dụng.</p>
+
+<h2>Lập trình viên</h2>
+<p>Sửa lỗi, cải thiện cách ứng dụng đọc dữ liệu FHIR và viết thêm kiểm thử. Ứng dụng là một bản dựng web tĩnh bằng TypeScript và React, không có backend.</p>
+<p>Hãy bắt đầu với <a href="https://github.com/paulsonder/patient-app-web/blob/main/CONTRIBUTING.md">hướng dẫn đóng góp</a>, trong đó giải thích cách cài đặt, chạy các bước kiểm tra và mở pull request. Với những thay đổi lớn hơn một bản sửa nhỏ, hãy mở issue trước để thống nhất cách làm.</p>
+
+<h2>Chuyên gia khả năng tương tác</h2>
+<p>Kết nối ứng dụng với các máy chủ FHIR bạn đang dùng và cho chúng tôi biết điều gì hoạt động, điều gì không: tài nguyên bị thiếu, truy vấn tìm kiếm bất thường, lỗi đăng nhập với SMART on FHIR. Mỗi máy chủ được thử nghiệm giúp ứng dụng hoạt động tốt hơn cho cơ sở tiếp theo.</p>
+<p><a href="{{base}}/install">Hướng dẫn cài đặt</a> liệt kê những gì máy chủ cần. Hãy báo cáo những gì bạn phát hiện qua <a href="https://github.com/paulsonder/patient-app-web/issues/new/choose">biểu mẫu issue</a>.</p>
+
+<h2>Nhân viên y tế</h2>
+<p>Hãy đọc ứng dụng như bệnh nhân của bạn sẽ đọc. Có điều gì gây khó hiểu, đáng lo hoặc còn thiếu không? Kết quả, thuốc và dị ứng có được trình bày theo cách giúp bệnh nhân hiểu việc chăm sóc của mình không? Ứng dụng không đưa ra lời khuyên hay diễn giải lâm sàng, và góc nhìn của bạn giúp giữ được điều đó.</p>
+<p>Hãy dùng thử <a href="https://patient-app-web.vercel.app">bản demo trực tuyến</a> với một gia đình hư cấu, rồi chia sẻ những gì bạn nhận thấy trong một issue.</p>
+
+<h2>Người dịch</h2>
+<p>Ứng dụng và trang web này có 18 ngôn ngữ, nhưng 17 ngôn ngữ ngoài tiếng Anh chưa được người bản ngữ rà soát. Trong y tế, những lỗi dùng từ nhỏ cũng rất quan trọng.</p>
+<p>Hãy đọc <a href="{{base}}/news/help-check-translations">cách kiểm tra bản dịch</a>, rồi dùng <a href="https://github.com/paulsonder/patient-app-web/issues/new?template=translation.yml">biểu mẫu dịch thuật</a>. Bạn cũng có thể đề xuất thêm ngôn ngữ mới tại đó.</p>
+
+<h2>Chuyên gia thuật ngữ</h2>
+<p>Ứng dụng hiển thị mã từ SNOMED CT, LOINC, WHO ATC, CVX và UCUM. Hãy giúp kiểm tra xem các mã có được hiển thị và nhóm đúng không, và thông báo giấy phép của từng hệ thống mã có phù hợp với các quốc gia nơi ứng dụng được sử dụng không.</p>
+<p><a href="https://github.com/paulsonder/patient-app-web#terminology-licences">README</a> của ứng dụng giải thích cách từng hệ thống mã đang được sử dụng.</p>
+
+<h2>Người triển khai trong hệ thống y tế</h2>
+<p>Nếu bạn vận hành một máy chủ FHIR và muốn cho bệnh nhân truy cập hồ sơ của họ, bạn có thể triển khai ứng dụng miễn phí. Một dự án thí điểm với hệ thống y tế thực là một trong những bước trước phiên bản 1.0, vì vậy những đơn vị áp dụng sớm có thể góp phần định hướng chặng tiếp theo.</p>
+<p>Hãy đọc <a href="{{base}}/faq">những câu hỏi các hệ thống y tế thường đặt ra</a>, rồi liên hệ bằng cách <a href="https://github.com/paulsonder/patient-app-web/issues/new/choose">mở một issue</a>.</p>
+
+<h2>Trước khi bắt đầu</h2>
+<p>Tuyệt đối không chia sẻ thông tin bệnh nhân thật ở bất kỳ đâu trong dự án: không trong issue, ảnh chụp màn hình hay tệp kiểm thử. Hãy dùng nhà cung cấp demo hoặc sandbox SMART Health IT, nơi chỉ có người hư cấu. Nếu bạn phát hiện vấn đề bảo mật, hãy báo cáo riêng theo <a href="https://github.com/paulsonder/patient-app-web/security/policy">chính sách bảo mật</a>, không báo trong issue công khai.</p>
+<p>Mọi người tham gia đều tuân theo <a href="https://github.com/paulsonder/patient-app-web/blob/main/CODE_OF_CONDUCT.md">quy tắc ứng xử</a>.</p>

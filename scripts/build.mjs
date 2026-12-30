@@ -42,7 +42,7 @@ const shot = (name, alt, opts) => {
 
 // News articles: src/news/<slug>.html, a short header (title, date, summary) then the HTML body.
 // They're written in English; other languages show them with translated page chrome and a note.
-const readFolder = (dir) => readdirSync(`${root}${dir}`).filter((f) => f.endsWith(".html")).map((f) => {
+const readFolder = (dir, file = (f) => /^[\w-]+\.html$/.test(f)) => readdirSync(`${root}${dir}`).filter(file).map((f) => {
   const [, head, body] = read(`${dir}/${f}`).match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const meta = Object.fromEntries(head.split("\n").map((l) => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()]));
   return { slug: f.replace(/\.html$/, ""), ...meta, body: body.trim() };
@@ -50,6 +50,8 @@ const readFolder = (dir) => readdirSync(`${root}${dir}`).filter((f) => f.endsWit
 const articles = readFolder("src/news").sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 // Pages such as Get involved and Privacy: src/docs/<slug>.html becomes /<slug>, in English with translated chrome.
 const docs = readFolder("src/docs");
+// Translations sit beside the English page as <slug>.<code>.html; a language without one shows English.
+const docTranslations = new Map(readFolder("src/docs", (f) => /^[\w-]+\.[a-z]{2}\.html$/.test(f)).map((d) => [d.slug, d]));
 const docTemplate = read("src/templates/doc.html");
 const articleTemplate = read("src/templates/article.html");
 mkdirSync(`${root}news`, { recursive: true });
@@ -157,12 +159,15 @@ for (const lang of languages) {
   };
 
   for (const file of pages) render(read(`src/pages/${file}`), file === "index.html" ? "" : file.replace(/\.html$/, ""), file, `src/pages/${file}`);
-  for (const d of docs) {
+  for (const english of docs) {
+    const translated = lang.code === "en" ? null : docTranslations.get(`${english.slug}.${lang.code}`);
+    const d = translated ?? english;
     const page = docTemplate.replace(/\{\{article:(lang|title|summary|note|body)\}\}/g, (_, k) => ({
-      lang: inEnglish, title: d.title, summary: d.summary, body: d.body,
-      note: lang.code === "en" ? "" : `<p class="news-note" lang="${lang.tag}" dir="${lang.dir ?? "ltr"}">${t("docs.inEnglish")}</p>`,
+      lang: translated ? "" : inEnglish, title: d.title, summary: d.summary, body: d.body,
+      note: lang.code === "en" || translated ? "" : `<p class="news-note" lang="${lang.tag}" dir="${lang.dir ?? "ltr"}">${t("docs.inEnglish")}</p>`,
     })[k]);
-    render(page, d.slug, `${d.slug}.html`, `src/docs/${d.slug}.html`, { title: `${d.title} · Patient App`, description: d.summary });
+    const source = translated ? `src/docs/${english.slug}.${lang.code}.html` : `src/docs/${english.slug}.html`;
+    render(page, english.slug, `${english.slug}.html`, source, { title: `${d.title} · Patient App`, description: d.summary });
   }
   for (const a of articles) {
     // Article text may contain {{base}}; the rest of the template is filled by render().
