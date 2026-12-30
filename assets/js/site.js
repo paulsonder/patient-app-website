@@ -1,5 +1,6 @@
 // Light/dark switch, screenshots that follow the theme, and the language menu.
-// The theme follows the device until the visitor picks one; the choice is kept in localStorage.
+// The theme follows the device until the visitor picks one; the choice is kept in localStorage,
+// as is a language picked from the menu (the head of English pages reads it).
 (() => {
   const root = document.documentElement;
   const media = matchMedia("(prefers-color-scheme: dark)");
@@ -26,6 +27,9 @@
       try { localStorage.setItem("theme", root.dataset.theme); } catch {}
       apply();
     }
+    // Remember a language picked from the menu, so English pages stop redirecting to the browser's language.
+    const pick = e.target.closest("a[data-lang]");
+    if (pick) { try { localStorage.setItem("lang", pick.dataset.lang); } catch {} }
     // Close the language menu when clicking anywhere else.
     const menu = document.querySelector(".lang-menu[open]");
     if (menu && !menu.contains(e.target)) menu.open = false;

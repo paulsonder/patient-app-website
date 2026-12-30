@@ -13,7 +13,7 @@ It's a static site: plain HTML, CSS and one small script, with no CMS and no bac
 
 ## Languages and themes
 
-The site is in the app's 18 languages. English is at the root and every other language has its own folder (`/de/`, `/ar/` and so on), with a language menu in the header. Arabic, Persian and Urdu are laid out right to left. Screenshots of the app stay in English.
+The site is in the app's 18 languages. English is at the root and every other language has its own folder (`/de/`, `/ar/` and so on), with a language menu in the header. On a first visit to an English page, visitors whose browser prefers another of these languages (before English) are taken to the same page in that language. Choosing a language from the menu is remembered in the browser, and from then on nobody is redirected. Arabic, Persian and Urdu are laid out right to left. Screenshots of the app stay in English.
 
 Visitors can switch between light and dark in the header; by default the site follows their device. App screenshots switch with it.
 

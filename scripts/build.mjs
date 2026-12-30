@@ -50,6 +50,20 @@ const articles = readdirSync(`${root}src/news`).filter((f) => f.endsWith(".html"
 const articleTemplate = read("src/templates/article.html");
 mkdirSync(`${root}news`, { recursive: true });
 
+// On English pages only: a first-time visitor whose browser prefers another language the site has
+// is sent to the same page in that language. Choosing a language in the menu saves it (site.js),
+// and from then on nobody is redirected. English in the browser's list before any other wins.
+const others = languages.filter((l) => l.code !== "en").map((l) => l.code);
+const langDetect = `<script>(function () {
+    try { if (localStorage.getItem("lang")) return; } catch (e) { return; }
+    var have = ${JSON.stringify(others)}, prefs = navigator.languages || [navigator.language];
+    for (var i = 0; i < prefs.length; i++) {
+      var code = String(prefs[i] || "").toLowerCase().split("-")[0];
+      if (code === "en") return;
+      if (have.indexOf(code) > -1) { location.replace("/" + code + location.pathname + location.search + location.hash); return; }
+    }
+  })();</script>`;
+
 const missing = new Map(); // language → keys shown in English
 for (const lang of languages) {
   const dict = lang.code === "en" ? en : JSON.parse(read(`src/i18n/${lang.code}.json`));
@@ -99,7 +113,7 @@ for (const lang of languages) {
   const render = (source, slug, out, label, head) => {
     const langLinks = languages.map((l) => {
       const href = `${l.code === "en" ? "" : `/${l.code}`}/${slug}`;
-      return `<li><a href="${href}" lang="${l.tag}" hreflang="${l.tag}"${l.code === lang.code ? ' aria-current="true"' : ""}>${l.name}</a></li>`;
+      return `<li><a href="${href}" lang="${l.tag}" hreflang="${l.tag}" data-lang="${l.code}"${l.code === lang.code ? ' aria-current="true"' : ""}>${l.name}</a></li>`;
     }).join("");
     const alternates = languages.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}${l.code === "en" ? "" : `/${l.code}`}/${slug}">`).join("\n  ") +
       `\n  <link rel="alternate" hreflang="x-default" href="${SITE}/${slug}">`;
@@ -117,6 +131,7 @@ for (const lang of languages) {
       .replace(/\{\{header:([\w-]+)\}\}/, (_, page) => partials.header.replace(new RegExp(`(data-page="${page}")`), '$1 aria-current="page"'))
       .replace("{{footer}}", partials.footer)
       .replace("{{langlinks}}", langLinks)
+      .replace("{{langdetect}}", () => base ? "" : langDetect)
       .replace(/\{\{langname\}\}/g, lang.name)
       .replace("{{newsnote}}", () => lang.code === "en" ? "" : `<p class="news-note">${t("news.inEnglish")}</p>`)
       .replace("{{newslist}}", () => articles.map((a) => `
